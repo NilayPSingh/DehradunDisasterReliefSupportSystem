@@ -1,0 +1,1201 @@
+Year,Month,District,Locality,Rainfall_mm,Landslide_Incidents,Flood_Risk,Record_Type
+2002,10,Dehradun,Suddhowala,87.8,0,Low,synthetic-expansion
+2008,1,Dehradun,Clock Tower,0,3,Moderate,synthetic-expansion
+2023,10,Dehradun,Ballupur,57.3,1,Moderate,synthetic-expansion
+2023,6,Dehradun,Kandoli,46.7,2,Moderate,synthetic-expansion
+2020,1,Dehradun,Clock Tower,34.3,2,Low,synthetic-expansion
+2008,8,Dehradun,ISBT,0,0,High,synthetic-expansion
+2023,11,Dehradun,Prem Nagar,98.2,1,Low,synthetic-expansion
+2003,2,Dehradun,Rajpur Road,0,3,High,synthetic-expansion
+2022,9,Dehradun,Dalanwala,13.2,3,Low,synthetic-expansion
+2023,12,Dehradun,Clement Town,91.6,1,Low,synthetic-expansion
+2012,11,Dehradun,Sahastradhara,73.9,3,Moderate,synthetic-expansion
+2005,1,Dehradun,Bidholi,31.9,0,Moderate,synthetic-expansion
+2022,5,Dehradun,Rishikesh,32.4,2,Low,synthetic-expansion
+2007,12,Dehradun,Vikas Nagar,55.9,0,High,synthetic-expansion
+2001,10,Dehradun,Doiwala,0,1,High,synthetic-expansion
+2023,1,Dehradun,Clock Tower,0,2,Low,synthetic-expansion
+2019,6,Dehradun,Vikas Nagar,46.3,2,High,synthetic-expansion
+2011,12,Dehradun,Clement Town,0,2,High,synthetic-expansion
+2020,6,Dehradun,Doiwala,43.0,3,Moderate,synthetic-expansion
+2024,5,Dehradun,Clement Town,62.5,3,High,synthetic-expansion
+2017,7,Dehradun,Raipur,93.6,2,Low,synthetic-expansion
+2010,6,Dehradun,Vikas Nagar,17.4,3,High,synthetic-expansion
+2021,3,Dehradun,Bidholi,0,1,High,synthetic-expansion
+2010,9,Dehradun,Ballupur,105.8,1,Low,synthetic-expansion
+2022,7,Dehradun,Kandoli,116.3,0,High,synthetic-expansion
+2003,10,Dehradun,Prem Nagar,0,2,High,synthetic-expansion
+2021,3,Dehradun,Rajpur Road,0,3,Low,synthetic-expansion
+2010,12,Dehradun,Raipur,0,3,High,synthetic-expansion
+2021,7,Dehradun,Rajpur Road,8.7,0,Low,synthetic-expansion
+2020,11,Dehradun,Vikas Nagar,0,1,High,synthetic-expansion
+2024,4,Dehradun,Prem Nagar,115.0,0,Moderate,synthetic-expansion
+2004,2,Dehradun,Clock Tower,0,1,Moderate,synthetic-expansion
+2009,4,Dehradun,Suddhowala,50.0,0,Low,synthetic-expansion
+2009,2,Dehradun,ISBT,13.2,1,High,synthetic-expansion
+2002,2,Dehradun,Dalanwala,0.3,2,High,synthetic-expansion
+2012,1,Dehradun,Clock Tower,28.6,2,Moderate,synthetic-expansion
+2011,4,Dehradun,Clock Tower,0,3,High,synthetic-expansion
+2019,10,Dehradun,Bidholi,48.1,3,Low,synthetic-expansion
+2015,6,Dehradun,Raipur,90.6,3,High,synthetic-expansion
+2024,2,Dehradun,Doiwala,35.5,2,High,synthetic-expansion
+2015,1,Dehradun,Sahastradhara,72.5,0,Moderate,synthetic-expansion
+2008,9,Dehradun,Kandoli,34.5,0,Low,synthetic-expansion
+2023,12,Dehradun,Suddhowala,0,1,High,synthetic-expansion
+2015,1,Dehradun,Mussoorie Diversion,43.0,2,High,synthetic-expansion
+2024,12,Dehradun,Vikas Nagar,31.7,0,High,synthetic-expansion
+2004,10,Dehradun,Prem Nagar,67.3,3,Low,synthetic-expansion
+2016,3,Dehradun,Vikas Nagar,13.0,0,Moderate,synthetic-expansion
+2018,2,Dehradun,Rishikesh,79.4,1,Moderate,synthetic-expansion
+2009,3,Dehradun,Bidholi,11.9,0,High,synthetic-expansion
+2004,2,Dehradun,ISBT,61.1,3,Moderate,synthetic-expansion
+2007,1,Dehradun,Sahastradhara,35.1,1,Moderate,synthetic-expansion
+2001,5,Dehradun,Ballupur,0,1,Moderate,synthetic-expansion
+2021,10,Dehradun,Rishikesh,28.5,0,Low,synthetic-expansion
+2005,3,Dehradun,Clement Town,70.4,0,Moderate,synthetic-expansion
+2015,6,Dehradun,Doiwala,76.5,2,High,synthetic-expansion
+2017,2,Dehradun,Doiwala,29.1,3,Low,synthetic-expansion
+2008,7,Dehradun,Doiwala,92.6,2,Moderate,synthetic-expansion
+2012,9,Dehradun,Rajpur Road,29.9,1,Low,synthetic-expansion
+2000,3,Dehradun,Kandoli,0,3,High,synthetic-expansion
+2017,6,Dehradun,Dalanwala,0,3,Low,synthetic-expansion
+2025,11,Dehradun,Ballupur,2.6,0,Low,synthetic-expansion
+2006,3,Dehradun,Clock Tower,11.0,1,High,synthetic-expansion
+2022,7,Dehradun,Prem Nagar,37.7,0,Low,synthetic-expansion
+2016,11,Dehradun,Dalanwala,60.8,0,Moderate,synthetic-expansion
+2025,3,Dehradun,Mussoorie Diversion,100.5,1,Low,synthetic-expansion
+2021,8,Dehradun,Rishikesh,32.3,3,Low,synthetic-expansion
+2003,3,Dehradun,Sahastradhara,0,0,Low,synthetic-expansion
+2021,3,Dehradun,Clement Town,1.3,0,Moderate,synthetic-expansion
+2016,2,Dehradun,Ballupur,23.4,2,Low,synthetic-expansion
+2008,7,Dehradun,Bidholi,150.3,3,Low,synthetic-expansion
+2010,7,Dehradun,Prem Nagar,100.6,2,Moderate,synthetic-expansion
+2014,10,Dehradun,Rajpur Road,89.8,1,Moderate,synthetic-expansion
+2019,9,Dehradun,Doiwala,0,1,Low,synthetic-expansion
+2019,9,Dehradun,Clock Tower,0,3,Low,synthetic-expansion
+2013,10,Dehradun,Prem Nagar,0,1,High,synthetic-expansion
+2001,6,Dehradun,Dalanwala,50.7,3,Moderate,synthetic-expansion
+2014,11,Dehradun,Mussoorie Diversion,3.6,2,Moderate,synthetic-expansion
+2015,9,Dehradun,Rishikesh,74.6,3,High,synthetic-expansion
+2018,12,Dehradun,Clement Town,2.7,3,Moderate,synthetic-expansion
+2017,9,Dehradun,Kandoli,25.8,2,High,synthetic-expansion
+2008,5,Dehradun,Clock Tower,0,2,Low,synthetic-expansion
+2018,4,Dehradun,Raipur,3.9,2,Low,synthetic-expansion
+2010,9,Dehradun,Doiwala,11.2,1,High,synthetic-expansion
+2025,3,Dehradun,Clock Tower,81.8,1,High,synthetic-expansion
+2021,6,Dehradun,Mussoorie Diversion,36.2,1,Low,synthetic-expansion
+2023,12,Dehradun,Clock Tower,70.1,1,Low,synthetic-expansion
+2019,11,Dehradun,Mussoorie Diversion,48.5,3,Moderate,synthetic-expansion
+2007,7,Dehradun,Rishikesh,134.3,2,High,synthetic-expansion
+2014,9,Dehradun,Mussoorie Diversion,59.2,2,Low,synthetic-expansion
+2012,9,Dehradun,Sahastradhara,70.8,0,Low,synthetic-expansion
+2006,5,Dehradun,Rishikesh,0,2,High,synthetic-expansion
+2018,7,Dehradun,ISBT,113.7,2,Low,synthetic-expansion
+2013,11,Dehradun,Rishikesh,0,3,Moderate,synthetic-expansion
+2003,3,Dehradun,Ballupur,0,0,Moderate,synthetic-expansion
+2024,1,Dehradun,Bidholi,42.8,2,Low,synthetic-expansion
+2025,2,Dehradun,Doiwala,0,1,Low,synthetic-expansion
+2021,10,Dehradun,Bidholi,62.8,2,Moderate,synthetic-expansion
+2013,4,Dehradun,Rajpur Road,24.5,1,High,synthetic-expansion
+2019,10,Dehradun,Dalanwala,59.8,1,Low,synthetic-expansion
+2000,9,Dehradun,Mussoorie Diversion,3.6,1,Low,synthetic-expansion
+2025,7,Dehradun,ISBT,66.8,1,Low,synthetic-expansion
+2018,12,Dehradun,Dalanwala,19.8,3,Low,synthetic-expansion
+2003,4,Dehradun,Doiwala,31.1,1,Low,synthetic-expansion
+2007,5,Dehradun,Suddhowala,71.1,0,Low,synthetic-expansion
+2021,5,Dehradun,Doiwala,0,3,Moderate,synthetic-expansion
+2006,4,Dehradun,Suddhowala,0,0,Moderate,synthetic-expansion
+2022,8,Dehradun,Vikas Nagar,130.2,3,Low,synthetic-expansion
+2017,5,Dehradun,ISBT,98.3,3,Moderate,synthetic-expansion
+2025,9,Dehradun,Mussoorie Diversion,0,3,Moderate,synthetic-expansion
+2019,4,Dehradun,Raipur,69.6,1,High,synthetic-expansion
+2002,10,Dehradun,Sahastradhara,44.5,1,Moderate,synthetic-expansion
+2011,7,Dehradun,Dalanwala,114.9,1,High,synthetic-expansion
+2009,4,Dehradun,Sahastradhara,0,0,High,synthetic-expansion
+2018,4,Dehradun,Kandoli,0,3,High,synthetic-expansion
+2025,1,Dehradun,Sahastradhara,0,0,Moderate,synthetic-expansion
+2013,12,Dehradun,Vikas Nagar,3.5,3,Low,synthetic-expansion
+2013,5,Dehradun,Raipur,27.8,2,Moderate,synthetic-expansion
+2005,3,Dehradun,Rajpur Road,64.6,1,Low,synthetic-expansion
+2012,6,Dehradun,Bidholi,23.3,1,Low,synthetic-expansion
+2019,12,Dehradun,Bidholi,2.5,2,Low,synthetic-expansion
+2016,5,Dehradun,Vikas Nagar,36.7,3,Moderate,synthetic-expansion
+2005,4,Dehradun,Doiwala,42.0,2,Low,synthetic-expansion
+2016,2,Dehradun,Rajpur Road,65.4,1,Moderate,synthetic-expansion
+2017,8,Dehradun,Doiwala,29.8,1,Low,synthetic-expansion
+2000,4,Dehradun,Kandoli,41.0,1,High,synthetic-expansion
+2003,8,Dehradun,Raipur,83.6,1,Low,synthetic-expansion
+2017,3,Dehradun,Rajpur Road,31.2,1,Moderate,synthetic-expansion
+2016,1,Dehradun,Bidholi,0,3,Low,synthetic-expansion
+2005,1,Dehradun,Rishikesh,35.4,2,High,synthetic-expansion
+2025,5,Dehradun,Vikas Nagar,41.9,1,Moderate,synthetic-expansion
+2005,12,Dehradun,Suddhowala,15.9,0,Low,synthetic-expansion
+2012,3,Dehradun,Prem Nagar,0,2,Moderate,synthetic-expansion
+2016,8,Dehradun,Sahastradhara,6.2,3,High,synthetic-expansion
+2016,6,Dehradun,Sahastradhara,0,2,High,synthetic-expansion
+2013,3,Dehradun,Rishikesh,30.6,0,High,synthetic-expansion
+2011,5,Dehradun,Suddhowala,30.7,3,Moderate,synthetic-expansion
+2012,5,Dehradun,Raipur,73.4,0,Low,synthetic-expansion
+2013,11,Dehradun,Clement Town,29.8,3,High,synthetic-expansion
+2025,12,Dehradun,Clement Town,0,1,Low,synthetic-expansion
+2000,4,Dehradun,Vikas Nagar,0,2,Moderate,synthetic-expansion
+2012,8,Dehradun,Vikas Nagar,53.9,1,Moderate,synthetic-expansion
+2001,4,Dehradun,Clement Town,44.0,0,Moderate,synthetic-expansion
+2011,1,Dehradun,Raipur,0,3,Low,synthetic-expansion
+2019,5,Dehradun,Raipur,31.7,3,Low,synthetic-expansion
+2015,2,Dehradun,Raipur,3.0,1,Low,synthetic-expansion
+2003,3,Dehradun,Dalanwala,55.8,0,Low,synthetic-expansion
+2016,4,Dehradun,Raipur,67.2,3,Moderate,synthetic-expansion
+2019,6,Dehradun,Clock Tower,28.9,2,Low,synthetic-expansion
+2025,9,Dehradun,Suddhowala,78.4,3,High,synthetic-expansion
+2001,11,Dehradun,Kandoli,0,1,Moderate,synthetic-expansion
+2010,11,Dehradun,Vikas Nagar,14.6,1,Low,synthetic-expansion
+2024,4,Dehradun,Kandoli,0,3,Moderate,synthetic-expansion
+2012,4,Dehradun,Bidholi,28.8,1,Low,synthetic-expansion
+2013,10,Dehradun,ISBT,23.9,3,Low,synthetic-expansion
+2013,9,Dehradun,Dalanwala,52.9,0,Low,synthetic-expansion
+2001,5,Dehradun,Rishikesh,20.1,0,Low,synthetic-expansion
+2014,3,Dehradun,Rishikesh,72.4,2,High,synthetic-expansion
+2023,6,Dehradun,Rishikesh,66.0,2,High,synthetic-expansion
+2017,9,Dehradun,Mussoorie Diversion,0,1,High,synthetic-expansion
+2021,12,Dehradun,Dalanwala,0,1,Low,synthetic-expansion
+2000,7,Dehradun,Rishikesh,60.2,2,Moderate,synthetic-expansion
+2023,7,Dehradun,Bidholi,180.7,2,Moderate,synthetic-expansion
+2003,3,Dehradun,Rajpur Road,39.7,1,Moderate,synthetic-expansion
+2004,2,Dehradun,Raipur,0,3,High,synthetic-expansion
+2012,7,Dehradun,Mussoorie Diversion,64.8,3,High,synthetic-expansion
+2002,6,Dehradun,Bidholi,54.0,3,Moderate,synthetic-expansion
+2013,3,Dehradun,Doiwala,10.9,2,Low,synthetic-expansion
+2009,4,Dehradun,Rishikesh,23.9,3,Moderate,synthetic-expansion
+2018,4,Dehradun,Sahastradhara,0,1,High,synthetic-expansion
+2025,3,Dehradun,Mussoorie Diversion,36.0,1,High,synthetic-expansion
+2010,10,Dehradun,Sahastradhara,34.5,0,High,synthetic-expansion
+2000,3,Dehradun,Doiwala,5.5,3,Low,synthetic-expansion
+2025,12,Dehradun,Clement Town,24.9,1,Low,synthetic-expansion
+2004,5,Dehradun,Raipur,21.9,2,High,synthetic-expansion
+2018,2,Dehradun,Bidholi,41.7,0,Low,synthetic-expansion
+2018,2,Dehradun,Bidholi,55.4,0,Low,synthetic-expansion
+2025,3,Dehradun,Sahastradhara,45.5,2,High,synthetic-expansion
+2009,10,Dehradun,Kandoli,0,2,Low,synthetic-expansion
+2002,8,Dehradun,Dalanwala,117.8,0,Moderate,synthetic-expansion
+2019,4,Dehradun,Clock Tower,87.0,0,Moderate,synthetic-expansion
+2010,11,Dehradun,Ballupur,0,2,High,synthetic-expansion
+2009,5,Dehradun,Sahastradhara,0,3,Low,synthetic-expansion
+2025,5,Dehradun,Mussoorie Diversion,34.3,1,Low,synthetic-expansion
+2002,1,Dehradun,Suddhowala,70.5,1,Low,synthetic-expansion
+2014,3,Dehradun,Clement Town,15.8,2,High,synthetic-expansion
+2010,10,Dehradun,Rajpur Road,0,3,Moderate,synthetic-expansion
+2013,2,Dehradun,Clock Tower,50.5,3,High,synthetic-expansion
+2001,6,Dehradun,Ballupur,10.2,3,Low,synthetic-expansion
+2011,2,Dehradun,Bidholi,108.4,2,Moderate,synthetic-expansion
+2005,8,Dehradun,Vikas Nagar,92.3,3,High,synthetic-expansion
+2010,8,Dehradun,Clement Town,104.9,3,High,synthetic-expansion
+2010,10,Dehradun,Ballupur,0,0,Low,synthetic-expansion
+2008,7,Dehradun,Kandoli,0,1,Low,synthetic-expansion
+2004,4,Dehradun,Rishikesh,33.0,2,Low,synthetic-expansion
+2023,3,Dehradun,Doiwala,27.9,2,High,synthetic-expansion
+2010,10,Dehradun,Raipur,23.5,2,Low,synthetic-expansion
+2003,8,Dehradun,ISBT,84.8,2,High,synthetic-expansion
+2012,9,Dehradun,ISBT,61.3,3,High,synthetic-expansion
+2025,1,Dehradun,Vikas Nagar,80.7,2,High,synthetic-expansion
+2024,8,Dehradun,Bidholi,61.6,2,Moderate,synthetic-expansion
+2000,7,Dehradun,Kandoli,0,3,High,synthetic-expansion
+2018,4,Dehradun,Mussoorie Diversion,36.7,1,Moderate,synthetic-expansion
+2008,5,Dehradun,Bidholi,49.2,2,Moderate,synthetic-expansion
+2008,1,Dehradun,Rajpur Road,0,0,Low,synthetic-expansion
+2014,4,Dehradun,Sahastradhara,36.1,0,Moderate,synthetic-expansion
+2017,9,Dehradun,Doiwala,22.2,0,High,synthetic-expansion
+2023,11,Dehradun,Clock Tower,29.9,3,High,synthetic-expansion
+2006,9,Dehradun,Clock Tower,0,0,Low,synthetic-expansion
+2012,9,Dehradun,Mussoorie Diversion,51.0,0,High,synthetic-expansion
+2013,2,Dehradun,Mussoorie Diversion,81.0,1,Moderate,synthetic-expansion
+2000,2,Dehradun,Clement Town,88.2,1,High,synthetic-expansion
+2009,11,Dehradun,Dalanwala,0,3,Low,synthetic-expansion
+2013,4,Dehradun,Ballupur,0,2,Moderate,synthetic-expansion
+2017,12,Dehradun,Kandoli,80.6,0,Low,synthetic-expansion
+2003,1,Dehradun,Rajpur Road,92.7,2,Low,synthetic-expansion
+2003,8,Dehradun,Mussoorie Diversion,106.1,0,High,synthetic-expansion
+2024,9,Dehradun,Vikas Nagar,0,2,Low,synthetic-expansion
+2011,2,Dehradun,Raipur,18.5,1,Moderate,synthetic-expansion
+2025,4,Dehradun,Dalanwala,6.7,0,Low,synthetic-expansion
+2005,3,Dehradun,Mussoorie Diversion,0,1,High,synthetic-expansion
+2022,9,Dehradun,ISBT,0,2,Low,synthetic-expansion
+2010,7,Dehradun,Doiwala,88.7,0,High,synthetic-expansion
+2024,7,Dehradun,ISBT,106.1,3,High,synthetic-expansion
+2023,12,Dehradun,Kandoli,76.5,1,High,synthetic-expansion
+2024,8,Dehradun,Vikas Nagar,26.0,1,Low,synthetic-expansion
+2001,8,Dehradun,ISBT,117.0,0,High,synthetic-expansion
+2011,1,Dehradun,Raipur,0,0,Moderate,synthetic-expansion
+2014,2,Dehradun,Clement Town,0,0,High,synthetic-expansion
+2016,9,Dehradun,Suddhowala,0,2,Low,synthetic-expansion
+2019,1,Dehradun,Mussoorie Diversion,0,1,Moderate,synthetic-expansion
+2017,7,Dehradun,Clock Tower,95.7,2,High,synthetic-expansion
+2004,12,Dehradun,Dalanwala,27.2,3,Low,synthetic-expansion
+2008,6,Dehradun,Doiwala,143.5,2,Low,synthetic-expansion
+2015,5,Dehradun,Clock Tower,7.7,3,Low,synthetic-expansion
+2000,5,Dehradun,Mussoorie Diversion,29.9,1,High,synthetic-expansion
+2019,10,Dehradun,Suddhowala,40.2,2,Low,synthetic-expansion
+2003,5,Dehradun,Mussoorie Diversion,12.4,1,High,synthetic-expansion
+2025,2,Dehradun,Rajpur Road,43.0,0,Moderate,synthetic-expansion
+2009,9,Dehradun,Kandoli,43.4,2,High,synthetic-expansion
+2021,5,Dehradun,Suddhowala,0,3,Low,synthetic-expansion
+2009,7,Dehradun,Kandoli,55.5,0,Low,synthetic-expansion
+2002,2,Dehradun,Prem Nagar,0,0,Moderate,synthetic-expansion
+2001,8,Dehradun,Raipur,57.2,1,High,synthetic-expansion
+2017,4,Dehradun,Kandoli,33.9,2,Low,synthetic-expansion
+2005,11,Dehradun,Suddhowala,16.4,1,High,synthetic-expansion
+2022,3,Dehradun,Ballupur,15.9,1,Moderate,synthetic-expansion
+2000,11,Dehradun,Dalanwala,0,1,Moderate,synthetic-expansion
+2017,4,Dehradun,Bidholi,0,3,Low,synthetic-expansion
+2019,11,Dehradun,Sahastradhara,41.5,2,Low,synthetic-expansion
+2012,10,Dehradun,Doiwala,73.6,2,Moderate,synthetic-expansion
+2007,10,Dehradun,Suddhowala,12.8,3,Low,synthetic-expansion
+2003,7,Dehradun,ISBT,41.7,2,High,synthetic-expansion
+2004,10,Dehradun,Ballupur,45.4,1,Low,synthetic-expansion
+2022,1,Dehradun,Rajpur Road,0,1,High,synthetic-expansion
+2001,12,Dehradun,Kandoli,12.3,1,Moderate,synthetic-expansion
+2003,10,Dehradun,Prem Nagar,0,1,High,synthetic-expansion
+2003,12,Dehradun,Prem Nagar,0,3,Low,synthetic-expansion
+2004,12,Dehradun,Suddhowala,43.3,2,Moderate,synthetic-expansion
+2013,7,Dehradun,Dalanwala,46.7,1,Low,synthetic-expansion
+2012,6,Dehradun,ISBT,32.5,1,Moderate,synthetic-expansion
+2015,5,Dehradun,Doiwala,25.4,3,Low,synthetic-expansion
+2001,1,Dehradun,Vikas Nagar,23.1,2,Low,synthetic-expansion
+2013,2,Dehradun,Clock Tower,45.1,3,Low,synthetic-expansion
+2015,9,Dehradun,Kandoli,50.2,3,Moderate,synthetic-expansion
+2009,11,Dehradun,Rajpur Road,0,2,Moderate,synthetic-expansion
+2012,5,Dehradun,Ballupur,43.5,3,Low,synthetic-expansion
+2014,3,Dehradun,Prem Nagar,34.5,3,Low,synthetic-expansion
+2017,9,Dehradun,Clement Town,0,0,Moderate,synthetic-expansion
+2023,6,Dehradun,Dalanwala,8.8,2,High,synthetic-expansion
+2012,1,Dehradun,Kandoli,0,0,Low,synthetic-expansion
+2009,5,Dehradun,Rajpur Road,25.2,1,High,synthetic-expansion
+2015,9,Dehradun,Prem Nagar,0,1,Low,synthetic-expansion
+2010,12,Dehradun,Doiwala,19.8,1,Low,synthetic-expansion
+2003,12,Dehradun,Clock Tower,21.0,3,Moderate,synthetic-expansion
+2022,5,Dehradun,ISBT,0,2,Low,synthetic-expansion
+2012,8,Dehradun,ISBT,26.5,1,Moderate,synthetic-expansion
+2001,6,Dehradun,Raipur,0,2,Moderate,synthetic-expansion
+2007,7,Dehradun,Prem Nagar,81.0,0,Low,synthetic-expansion
+2018,3,Dehradun,Rajpur Road,10.6,3,Moderate,synthetic-expansion
+2017,12,Dehradun,Kandoli,29.2,0,High,synthetic-expansion
+2017,8,Dehradun,Clement Town,80.7,2,Low,synthetic-expansion
+2001,5,Dehradun,Prem Nagar,52.7,3,Low,synthetic-expansion
+2008,11,Dehradun,Vikas Nagar,37.6,1,High,synthetic-expansion
+2003,2,Dehradun,Dalanwala,9.6,1,Low,synthetic-expansion
+2015,12,Dehradun,Dalanwala,0,0,Moderate,synthetic-expansion
+2006,7,Dehradun,Mussoorie Diversion,58.2,0,Low,synthetic-expansion
+2016,10,Dehradun,Rajpur Road,54.3,3,High,synthetic-expansion
+2011,6,Dehradun,Vikas Nagar,5.5,1,Low,synthetic-expansion
+2023,2,Dehradun,Prem Nagar,7.4,1,Low,synthetic-expansion
+2023,1,Dehradun,Ballupur,0,1,Low,synthetic-expansion
+2006,3,Dehradun,Clock Tower,0,1,High,synthetic-expansion
+2004,1,Dehradun,Suddhowala,38.1,1,Moderate,synthetic-expansion
+2020,5,Dehradun,Doiwala,31.2,1,Moderate,synthetic-expansion
+2012,1,Dehradun,Ballupur,35.4,2,Low,synthetic-expansion
+2017,3,Dehradun,Doiwala,81.4,1,Low,synthetic-expansion
+2004,7,Dehradun,Suddhowala,123.2,3,Low,synthetic-expansion
+2022,3,Dehradun,Dalanwala,5.9,2,Moderate,synthetic-expansion
+2005,10,Dehradun,ISBT,0,3,Moderate,synthetic-expansion
+2005,10,Dehradun,Vikas Nagar,15.6,1,High,synthetic-expansion
+2025,1,Dehradun,ISBT,56.4,3,Moderate,synthetic-expansion
+2012,9,Dehradun,Vikas Nagar,104.3,0,High,synthetic-expansion
+2004,1,Dehradun,Rajpur Road,0,0,High,synthetic-expansion
+2015,7,Dehradun,Clement Town,101.8,1,Low,synthetic-expansion
+2007,1,Dehradun,Kandoli,31.2,1,High,synthetic-expansion
+2017,2,Dehradun,Mussoorie Diversion,2.3,2,Moderate,synthetic-expansion
+2017,3,Dehradun,Ballupur,18.9,0,Moderate,synthetic-expansion
+2015,4,Dehradun,Clement Town,32.4,0,High,synthetic-expansion
+2004,10,Dehradun,Vikas Nagar,0,0,Moderate,synthetic-expansion
+2023,11,Dehradun,Kandoli,18.9,1,High,synthetic-expansion
+2008,6,Dehradun,Prem Nagar,0,0,Low,synthetic-expansion
+2024,1,Dehradun,Prem Nagar,69.0,0,Moderate,synthetic-expansion
+2005,12,Dehradun,Kandoli,0,0,High,synthetic-expansion
+2006,8,Dehradun,Suddhowala,0,2,Low,synthetic-expansion
+2025,11,Dehradun,Prem Nagar,57.7,1,Moderate,synthetic-expansion
+2010,7,Dehradun,Suddhowala,89.8,2,Moderate,synthetic-expansion
+2008,3,Dehradun,Kandoli,0,1,High,synthetic-expansion
+2021,10,Dehradun,Rishikesh,9.3,0,Low,synthetic-expansion
+2005,5,Dehradun,Bidholi,75.2,2,Moderate,synthetic-expansion
+2015,1,Dehradun,Doiwala,8.8,0,Low,synthetic-expansion
+2021,5,Dehradun,Rajpur Road,24.8,3,Moderate,synthetic-expansion
+2020,6,Dehradun,Kandoli,0,1,Moderate,synthetic-expansion
+2012,10,Dehradun,Suddhowala,63.4,1,Moderate,synthetic-expansion
+2004,5,Dehradun,Rajpur Road,65.2,0,Moderate,synthetic-expansion
+2009,3,Dehradun,Sahastradhara,19.5,0,High,synthetic-expansion
+2022,1,Dehradun,Rishikesh,51.0,3,High,synthetic-expansion
+2019,9,Dehradun,Vikas Nagar,32.1,2,Low,synthetic-expansion
+2024,10,Dehradun,Ballupur,33.2,0,Low,synthetic-expansion
+2012,5,Dehradun,Suddhowala,33.3,0,Moderate,synthetic-expansion
+2020,12,Dehradun,Dalanwala,84.8,3,Moderate,synthetic-expansion
+2007,9,Dehradun,ISBT,6.8,3,High,synthetic-expansion
+2024,4,Dehradun,Kandoli,0,0,Low,synthetic-expansion
+2022,7,Dehradun,Clock Tower,94.8,1,High,synthetic-expansion
+2018,11,Dehradun,Clock Tower,0,1,Moderate,synthetic-expansion
+2024,12,Dehradun,Clement Town,36.5,2,High,synthetic-expansion
+2023,9,Dehradun,Doiwala,30.7,2,Low,synthetic-expansion
+2014,1,Dehradun,Sahastradhara,59.7,2,High,synthetic-expansion
+2012,3,Dehradun,Raipur,63.1,2,Low,synthetic-expansion
+2005,7,Dehradun,Rajpur Road,60.5,2,Moderate,synthetic-expansion
+2017,11,Dehradun,Ballupur,0,0,High,synthetic-expansion
+2002,8,Dehradun,Sahastradhara,184.5,2,Moderate,synthetic-expansion
+2025,5,Dehradun,Clock Tower,0,0,Low,synthetic-expansion
+2023,2,Dehradun,Raipur,12.7,1,High,synthetic-expansion
+2022,9,Dehradun,Ballupur,39.5,1,Moderate,synthetic-expansion
+2019,12,Dehradun,Bidholi,0,2,Low,synthetic-expansion
+2009,11,Dehradun,Bidholi,59.3,1,Low,synthetic-expansion
+2006,6,Dehradun,ISBT,20.4,2,High,synthetic-expansion
+2010,12,Dehradun,Suddhowala,0,1,Low,synthetic-expansion
+2002,2,Dehradun,Vikas Nagar,41.6,3,High,synthetic-expansion
+2025,2,Dehradun,Bidholi,0,0,High,synthetic-expansion
+2021,4,Dehradun,Rishikesh,3.4,1,Low,synthetic-expansion
+2012,11,Dehradun,Mussoorie Diversion,34.7,3,Low,synthetic-expansion
+2023,2,Dehradun,Kandoli,22.0,3,Moderate,synthetic-expansion
+2012,2,Dehradun,Vikas Nagar,108.3,0,Low,synthetic-expansion
+2005,4,Dehradun,Prem Nagar,0.3,0,High,synthetic-expansion
+2003,6,Dehradun,Doiwala,39.9,0,Low,synthetic-expansion
+2022,7,Dehradun,Mussoorie Diversion,90.2,3,High,synthetic-expansion
+2022,8,Dehradun,Dalanwala,64.1,0,High,synthetic-expansion
+2013,1,Dehradun,ISBT,0,3,Moderate,synthetic-expansion
+2019,6,Dehradun,Clement Town,35.5,0,Low,synthetic-expansion
+2016,11,Dehradun,Clock Tower,10.2,0,High,synthetic-expansion
+2009,4,Dehradun,Rajpur Road,0,0,High,synthetic-expansion
+2004,7,Dehradun,ISBT,105.9,1,High,synthetic-expansion
+2005,4,Dehradun,Clement Town,66.1,2,Moderate,synthetic-expansion
+2013,2,Dehradun,Kandoli,44.0,2,Low,synthetic-expansion
+2022,12,Dehradun,Clock Tower,60.2,0,Moderate,synthetic-expansion
+2020,1,Dehradun,Mussoorie Diversion,62.7,1,Moderate,synthetic-expansion
+2012,7,Dehradun,Doiwala,147.6,0,Low,synthetic-expansion
+2023,3,Dehradun,Doiwala,6.4,0,Low,synthetic-expansion
+2006,1,Dehradun,ISBT,0,0,Low,synthetic-expansion
+2012,3,Dehradun,Vikas Nagar,56.7,0,Moderate,synthetic-expansion
+2023,4,Dehradun,Suddhowala,95.5,2,Moderate,synthetic-expansion
+2011,1,Dehradun,Doiwala,0,1,Moderate,synthetic-expansion
+2018,2,Dehradun,Rishikesh,0,1,High,synthetic-expansion
+2006,9,Dehradun,Dalanwala,0,2,High,synthetic-expansion
+2001,2,Dehradun,Rajpur Road,3.0,3,Low,synthetic-expansion
+2010,5,Dehradun,Rajpur Road,76.0,3,High,synthetic-expansion
+2017,12,Dehradun,Clement Town,0,2,High,synthetic-expansion
+2023,2,Dehradun,Bidholi,39.1,0,High,synthetic-expansion
+2011,8,Dehradun,Prem Nagar,63.9,2,High,synthetic-expansion
+2018,12,Dehradun,Kandoli,13.3,2,Moderate,synthetic-expansion
+2018,3,Dehradun,Prem Nagar,11.1,2,High,synthetic-expansion
+2025,3,Dehradun,Sahastradhara,0,3,High,synthetic-expansion
+2018,7,Dehradun,Clock Tower,106.2,3,Low,synthetic-expansion
+2016,5,Dehradun,Clement Town,0,2,High,synthetic-expansion
+2012,11,Dehradun,Rajpur Road,57.0,2,Low,synthetic-expansion
+2024,9,Dehradun,Clock Tower,68.3,1,Low,synthetic-expansion
+2006,2,Dehradun,Ballupur,65.4,1,Moderate,synthetic-expansion
+2024,3,Dehradun,Doiwala,0,3,High,synthetic-expansion
+2017,1,Dehradun,Doiwala,15.0,3,Low,synthetic-expansion
+2012,11,Dehradun,Suddhowala,15.3,3,Moderate,synthetic-expansion
+2000,11,Dehradun,Vikas Nagar,36.4,1,High,synthetic-expansion
+2019,4,Dehradun,Mussoorie Diversion,49.9,2,High,synthetic-expansion
+2007,9,Dehradun,Clement Town,0,0,Moderate,synthetic-expansion
+2000,6,Dehradun,Doiwala,0,0,Low,synthetic-expansion
+2022,10,Dehradun,Doiwala,0,1,Moderate,synthetic-expansion
+2018,6,Dehradun,Clement Town,69.7,3,High,synthetic-expansion
+2008,2,Dehradun,Sahastradhara,0,0,Low,synthetic-expansion
+2000,9,Dehradun,Rishikesh,3.7,3,Low,synthetic-expansion
+2021,11,Dehradun,Clement Town,30.4,2,High,synthetic-expansion
+2010,2,Dehradun,Dalanwala,0,1,Moderate,synthetic-expansion
+2012,9,Dehradun,Clement Town,26.7,2,High,synthetic-expansion
+2008,11,Dehradun,Bidholi,102.1,0,Low,synthetic-expansion
+2015,4,Dehradun,Prem Nagar,109.9,3,High,synthetic-expansion
+2012,7,Dehradun,Kandoli,78.6,0,Low,synthetic-expansion
+2024,7,Dehradun,ISBT,134.6,2,Low,synthetic-expansion
+2001,2,Dehradun,Sahastradhara,52.4,0,High,synthetic-expansion
+2020,5,Dehradun,Kandoli,5.6,2,Low,synthetic-expansion
+2014,7,Dehradun,Ballupur,134.2,1,High,synthetic-expansion
+2014,11,Dehradun,Doiwala,11.9,2,Low,synthetic-expansion
+2020,5,Dehradun,Dalanwala,11.7,0,Moderate,synthetic-expansion
+2014,8,Dehradun,Clock Tower,62.9,3,Low,synthetic-expansion
+2023,7,Dehradun,Doiwala,84.9,1,High,synthetic-expansion
+2004,6,Dehradun,Prem Nagar,3.4,3,High,synthetic-expansion
+2020,8,Dehradun,Sahastradhara,68.2,0,Low,synthetic-expansion
+2018,12,Dehradun,Kandoli,26.2,3,High,synthetic-expansion
+2021,9,Dehradun,Dalanwala,0,0,Low,synthetic-expansion
+2006,4,Dehradun,Vikas Nagar,33.9,2,Moderate,synthetic-expansion
+2022,3,Dehradun,ISBT,127.2,2,Moderate,synthetic-expansion
+2003,8,Dehradun,Kandoli,45.3,1,High,synthetic-expansion
+2003,2,Dehradun,Ballupur,28.8,0,Moderate,synthetic-expansion
+2003,4,Dehradun,Doiwala,26.1,2,Low,synthetic-expansion
+2014,8,Dehradun,Raipur,128.8,3,Low,synthetic-expansion
+2006,4,Dehradun,Vikas Nagar,81.7,2,Moderate,synthetic-expansion
+2008,10,Dehradun,Bidholi,52.1,1,High,synthetic-expansion
+2010,1,Dehradun,Clement Town,46.7,0,Low,synthetic-expansion
+2013,5,Dehradun,Clock Tower,0,0,Low,synthetic-expansion
+2014,4,Dehradun,Dalanwala,44.4,0,Low,synthetic-expansion
+2014,12,Dehradun,Rishikesh,0,1,Low,synthetic-expansion
+2002,1,Dehradun,Ballupur,0,1,Low,synthetic-expansion
+2020,4,Dehradun,Dalanwala,0,3,Low,synthetic-expansion
+2018,9,Dehradun,Mussoorie Diversion,16.9,3,Low,synthetic-expansion
+2024,7,Dehradun,Rajpur Road,22.9,1,Low,synthetic-expansion
+2016,3,Dehradun,Mussoorie Diversion,0,3,High,synthetic-expansion
+2000,8,Dehradun,Doiwala,97.3,3,High,synthetic-expansion
+2003,8,Dehradun,Rishikesh,60.9,3,Low,synthetic-expansion
+2012,9,Dehradun,Clement Town,0,0,Moderate,synthetic-expansion
+2024,1,Dehradun,Sahastradhara,3.7,1,Low,synthetic-expansion
+2007,11,Dehradun,Raipur,17.2,2,High,synthetic-expansion
+2005,2,Dehradun,Sahastradhara,0,0,Moderate,synthetic-expansion
+2017,8,Dehradun,Suddhowala,15.5,2,Moderate,synthetic-expansion
+2018,3,Dehradun,Kandoli,0,1,Low,synthetic-expansion
+2018,3,Dehradun,Mussoorie Diversion,11.0,3,Moderate,synthetic-expansion
+2024,10,Dehradun,Bidholi,0,2,Low,synthetic-expansion
+2013,10,Dehradun,Clock Tower,2.3,0,Low,synthetic-expansion
+2004,1,Dehradun,Mussoorie Diversion,55.1,1,High,synthetic-expansion
+2017,7,Dehradun,Dalanwala,0,2,High,synthetic-expansion
+2004,5,Dehradun,Mussoorie Diversion,57.1,0,High,synthetic-expansion
+2002,5,Dehradun,Raipur,0,3,High,synthetic-expansion
+2017,9,Dehradun,Vikas Nagar,95.0,0,High,synthetic-expansion
+2020,8,Dehradun,Kandoli,57.4,2,Low,synthetic-expansion
+2007,9,Dehradun,Sahastradhara,0,1,Low,synthetic-expansion
+2019,8,Dehradun,Dalanwala,91.6,3,Low,synthetic-expansion
+2019,2,Dehradun,Vikas Nagar,0,3,High,synthetic-expansion
+2004,10,Dehradun,Doiwala,23.8,3,High,synthetic-expansion
+2004,3,Dehradun,Mussoorie Diversion,0,0,High,synthetic-expansion
+2017,6,Dehradun,Prem Nagar,19.0,3,High,synthetic-expansion
+2005,11,Dehradun,Rajpur Road,0,0,High,synthetic-expansion
+2011,7,Dehradun,Sahastradhara,126.0,2,High,synthetic-expansion
+2014,10,Dehradun,Bidholi,44.8,2,High,synthetic-expansion
+2005,12,Dehradun,Mussoorie Diversion,26.4,2,Moderate,synthetic-expansion
+2008,3,Dehradun,Sahastradhara,0,1,Moderate,synthetic-expansion
+2019,5,Dehradun,Ballupur,33.0,1,High,synthetic-expansion
+2004,11,Dehradun,Dalanwala,42.8,1,Low,synthetic-expansion
+2017,10,Dehradun,Suddhowala,0,2,Moderate,synthetic-expansion
+2005,5,Dehradun,Kandoli,0,1,High,synthetic-expansion
+2024,6,Dehradun,Rishikesh,0,1,Moderate,synthetic-expansion
+2012,3,Dehradun,Ballupur,0,1,Moderate,synthetic-expansion
+2016,10,Dehradun,Raipur,56.2,0,Low,synthetic-expansion
+2016,2,Dehradun,Sahastradhara,15.0,3,High,synthetic-expansion
+2008,7,Dehradun,Mussoorie Diversion,82.5,0,High,synthetic-expansion
+2010,8,Dehradun,Clock Tower,89.5,1,Moderate,synthetic-expansion
+2020,10,Dehradun,Suddhowala,0,0,Low,synthetic-expansion
+2015,10,Dehradun,Rishikesh,37.3,2,High,synthetic-expansion
+2007,5,Dehradun,Bidholi,47.8,0,Moderate,synthetic-expansion
+2006,7,Dehradun,Clock Tower,106.9,0,Moderate,synthetic-expansion
+2010,4,Dehradun,Suddhowala,41.7,1,High,synthetic-expansion
+2005,6,Dehradun,ISBT,43.1,0,Low,synthetic-expansion
+2025,7,Dehradun,Vikas Nagar,28.4,2,Low,synthetic-expansion
+2000,10,Dehradun,Dalanwala,46.5,0,Moderate,synthetic-expansion
+2024,2,Dehradun,Bidholi,14.5,2,Low,synthetic-expansion
+2014,7,Dehradun,Suddhowala,56.8,0,High,synthetic-expansion
+2023,3,Dehradun,Rishikesh,0,0,Moderate,synthetic-expansion
+2011,3,Dehradun,Rajpur Road,52.9,2,Moderate,synthetic-expansion
+2005,3,Dehradun,Mussoorie Diversion,0,3,Moderate,synthetic-expansion
+2001,6,Dehradun,Doiwala,34.9,3,Moderate,synthetic-expansion
+2009,3,Dehradun,Clement Town,0,3,High,synthetic-expansion
+2010,9,Dehradun,Mussoorie Diversion,116.6,2,High,synthetic-expansion
+2020,6,Dehradun,Doiwala,11.9,2,Moderate,synthetic-expansion
+2025,12,Dehradun,Clock Tower,32.4,0,Low,synthetic-expansion
+2025,12,Dehradun,Doiwala,43.2,2,Low,synthetic-expansion
+2004,1,Dehradun,Bidholi,100.0,2,High,synthetic-expansion
+2007,10,Dehradun,Rajpur Road,43.5,0,Low,synthetic-expansion
+2004,11,Dehradun,Suddhowala,49.6,0,Low,synthetic-expansion
+2000,6,Dehradun,Mussoorie Diversion,0,3,Low,synthetic-expansion
+2016,4,Dehradun,Doiwala,0,0,Moderate,synthetic-expansion
+2009,5,Dehradun,Sahastradhara,12.2,3,High,synthetic-expansion
+2019,12,Dehradun,Rishikesh,93.4,1,Moderate,synthetic-expansion
+2014,11,Dehradun,Vikas Nagar,112.9,2,High,synthetic-expansion
+2013,3,Dehradun,Prem Nagar,81.7,1,Moderate,synthetic-expansion
+2009,4,Dehradun,Kandoli,85.3,1,Low,synthetic-expansion
+2022,9,Dehradun,Suddhowala,19.6,0,Low,synthetic-expansion
+2006,10,Dehradun,Clement Town,0,0,High,synthetic-expansion
+2009,10,Dehradun,Kandoli,90.7,0,High,synthetic-expansion
+2007,7,Dehradun,Dalanwala,101.7,3,Low,synthetic-expansion
+2006,12,Dehradun,Vikas Nagar,0,3,Moderate,synthetic-expansion
+2016,12,Dehradun,Kandoli,67.9,3,Low,synthetic-expansion
+2025,3,Dehradun,Raipur,0,2,High,synthetic-expansion
+2020,5,Dehradun,Rishikesh,26.9,1,Moderate,synthetic-expansion
+2004,10,Dehradun,Bidholi,0,3,Moderate,synthetic-expansion
+2021,9,Dehradun,Rajpur Road,77.6,0,Moderate,synthetic-expansion
+2001,9,Dehradun,Ballupur,0,3,Low,synthetic-expansion
+2002,8,Dehradun,ISBT,0,1,Moderate,synthetic-expansion
+2025,12,Dehradun,ISBT,80.7,1,Low,synthetic-expansion
+2010,3,Dehradun,Ballupur,0,1,High,synthetic-expansion
+2018,10,Dehradun,ISBT,16.7,0,High,synthetic-expansion
+2013,6,Dehradun,Kandoli,0,2,Low,synthetic-expansion
+2017,9,Dehradun,Clement Town,24.3,2,High,synthetic-expansion
+2007,10,Dehradun,ISBT,49.1,2,High,synthetic-expansion
+2009,5,Dehradun,Doiwala,74.0,3,High,synthetic-expansion
+2023,8,Dehradun,Rajpur Road,125.2,1,Moderate,synthetic-expansion
+2009,4,Dehradun,Prem Nagar,0,2,High,synthetic-expansion
+2025,8,Dehradun,Suddhowala,59.9,1,Moderate,synthetic-expansion
+2019,10,Dehradun,Vikas Nagar,80.5,3,Low,synthetic-expansion
+2005,1,Dehradun,Mussoorie Diversion,23.0,1,High,synthetic-expansion
+2019,8,Dehradun,Rishikesh,68.9,2,Low,synthetic-expansion
+2018,9,Dehradun,Rajpur Road,0,1,Low,synthetic-expansion
+2000,11,Dehradun,Suddhowala,50.4,0,High,synthetic-expansion
+2006,3,Dehradun,Bidholi,54.1,0,Moderate,synthetic-expansion
+2024,9,Dehradun,Rishikesh,0,3,High,synthetic-expansion
+2016,9,Dehradun,Vikas Nagar,0,2,High,synthetic-expansion
+2006,12,Dehradun,Raipur,1.0,1,High,synthetic-expansion
+2017,7,Dehradun,Bidholi,38.3,0,Low,synthetic-expansion
+2000,5,Dehradun,Clock Tower,25.8,0,High,synthetic-expansion
+2025,10,Dehradun,Mussoorie Diversion,66.4,0,Moderate,synthetic-expansion
+2002,6,Dehradun,Ballupur,109.5,0,Low,synthetic-expansion
+2024,3,Dehradun,Ballupur,0,2,High,synthetic-expansion
+2000,2,Dehradun,Clock Tower,33.5,1,Low,synthetic-expansion
+2019,4,Dehradun,Prem Nagar,56.4,3,Moderate,synthetic-expansion
+2002,4,Dehradun,Rishikesh,120.2,1,Moderate,synthetic-expansion
+2001,11,Dehradun,Clement Town,86.9,1,Low,synthetic-expansion
+2006,3,Dehradun,Suddhowala,90.4,3,Moderate,synthetic-expansion
+2014,11,Dehradun,Clement Town,0,0,Low,synthetic-expansion
+2019,12,Dehradun,Kandoli,55.0,0,Low,synthetic-expansion
+2005,1,Dehradun,Suddhowala,51.4,0,Moderate,synthetic-expansion
+2004,12,Dehradun,Mussoorie Diversion,0,3,Low,synthetic-expansion
+2006,10,Dehradun,ISBT,0,0,Moderate,synthetic-expansion
+2018,4,Dehradun,Doiwala,0,0,High,synthetic-expansion
+2005,8,Dehradun,Clock Tower,96.0,0,Low,synthetic-expansion
+2024,5,Dehradun,Ballupur,51.7,3,High,synthetic-expansion
+2016,3,Dehradun,Mussoorie Diversion,43.7,0,High,synthetic-expansion
+2021,6,Dehradun,Clement Town,43.7,1,Low,synthetic-expansion
+2018,4,Dehradun,Raipur,51.9,2,High,synthetic-expansion
+2012,2,Dehradun,Prem Nagar,32.7,2,Low,synthetic-expansion
+2024,12,Dehradun,Rishikesh,0,0,Low,synthetic-expansion
+2007,8,Dehradun,Suddhowala,93.4,2,High,synthetic-expansion
+2010,9,Dehradun,Raipur,44.8,3,Moderate,synthetic-expansion
+2024,3,Dehradun,ISBT,41.8,0,High,synthetic-expansion
+2024,3,Dehradun,Prem Nagar,0,1,Moderate,synthetic-expansion
+2001,7,Dehradun,Suddhowala,57.7,1,High,synthetic-expansion
+2015,5,Dehradun,Bidholi,42.4,1,High,synthetic-expansion
+2019,1,Dehradun,Vikas Nagar,0,3,Moderate,synthetic-expansion
+2018,1,Dehradun,Doiwala,0,1,Low,synthetic-expansion
+2004,5,Dehradun,Suddhowala,2.8,1,High,synthetic-expansion
+2020,11,Dehradun,Prem Nagar,51.3,1,High,synthetic-expansion
+2022,5,Dehradun,Bidholi,22.0,2,Moderate,synthetic-expansion
+2015,10,Dehradun,Vikas Nagar,45.2,2,Moderate,synthetic-expansion
+2025,5,Dehradun,Kandoli,0,2,Moderate,synthetic-expansion
+2009,7,Dehradun,Ballupur,118.6,1,Moderate,synthetic-expansion
+2015,2,Dehradun,Clement Town,39.7,3,Low,synthetic-expansion
+2003,1,Dehradun,Bidholi,0,0,High,synthetic-expansion
+2003,1,Dehradun,ISBT,119.7,3,High,synthetic-expansion
+2007,2,Dehradun,Vikas Nagar,38.5,3,Moderate,synthetic-expansion
+2024,2,Dehradun,Rishikesh,50.5,0,High,synthetic-expansion
+2003,12,Dehradun,Raipur,68.1,3,Low,synthetic-expansion
+2004,10,Dehradun,Prem Nagar,36.6,2,High,synthetic-expansion
+2001,8,Dehradun,Kandoli,59.2,1,High,synthetic-expansion
+2001,7,Dehradun,Vikas Nagar,87.0,1,Moderate,synthetic-expansion
+2002,1,Dehradun,Clock Tower,30.9,2,High,synthetic-expansion
+2008,8,Dehradun,Clock Tower,89.2,0,High,synthetic-expansion
+2006,1,Dehradun,Prem Nagar,65.3,3,Low,synthetic-expansion
+2011,9,Dehradun,Raipur,0,2,Moderate,synthetic-expansion
+2000,4,Dehradun,Suddhowala,45.0,0,Moderate,synthetic-expansion
+2006,11,Dehradun,ISBT,1.4,3,Moderate,synthetic-expansion
+2013,7,Dehradun,Doiwala,58.6,1,Low,synthetic-expansion
+2011,10,Dehradun,Kandoli,0,3,Low,synthetic-expansion
+2001,1,Dehradun,Dalanwala,8.9,3,Moderate,synthetic-expansion
+2013,2,Dehradun,Clock Tower,83.7,0,Low,synthetic-expansion
+2025,2,Dehradun,Bidholi,8.2,3,High,synthetic-expansion
+2015,11,Dehradun,Vikas Nagar,46.4,0,High,synthetic-expansion
+2020,5,Dehradun,Rajpur Road,46.2,0,High,synthetic-expansion
+2018,12,Dehradun,Dalanwala,0,0,Moderate,synthetic-expansion
+2025,3,Dehradun,Bidholi,4.4,2,High,synthetic-expansion
+2019,9,Dehradun,Bidholi,35.4,3,Moderate,synthetic-expansion
+2025,10,Dehradun,Rishikesh,0,1,High,synthetic-expansion
+2002,4,Dehradun,Vikas Nagar,0,3,Moderate,synthetic-expansion
+2019,9,Dehradun,Clock Tower,0,0,Moderate,synthetic-expansion
+2012,2,Dehradun,Clement Town,29.8,0,Moderate,synthetic-expansion
+2015,10,Dehradun,Dalanwala,58.2,1,Low,synthetic-expansion
+2005,6,Dehradun,Doiwala,52.0,2,High,synthetic-expansion
+2018,2,Dehradun,Vikas Nagar,89.1,0,Low,synthetic-expansion
+2022,5,Dehradun,Ballupur,87.0,1,Low,synthetic-expansion
+2006,8,Dehradun,Bidholi,16.6,3,High,synthetic-expansion
+2005,2,Dehradun,Kandoli,0,0,High,synthetic-expansion
+2025,11,Dehradun,Dalanwala,67.9,0,High,synthetic-expansion
+2025,2,Dehradun,Rajpur Road,0,3,Low,synthetic-expansion
+2003,2,Dehradun,Vikas Nagar,73.2,0,High,synthetic-expansion
+2017,9,Dehradun,Clock Tower,70.2,0,High,synthetic-expansion
+2012,5,Dehradun,Clock Tower,0,1,Low,synthetic-expansion
+2024,2,Dehradun,Vikas Nagar,110.1,1,High,synthetic-expansion
+2014,9,Dehradun,Raipur,0,3,Low,synthetic-expansion
+2017,3,Dehradun,Bidholi,35.2,0,Moderate,synthetic-expansion
+2015,6,Dehradun,Rishikesh,0,0,Low,synthetic-expansion
+2006,7,Dehradun,Kandoli,61.0,0,Low,synthetic-expansion
+2016,8,Dehradun,Dalanwala,118.5,1,High,synthetic-expansion
+2021,7,Dehradun,Clement Town,1.8,3,High,synthetic-expansion
+2020,1,Dehradun,Dalanwala,39.2,0,High,synthetic-expansion
+2011,4,Dehradun,Suddhowala,17.7,3,Low,synthetic-expansion
+2011,7,Dehradun,Bidholi,154.4,3,High,synthetic-expansion
+2020,4,Dehradun,Ballupur,0,1,Moderate,synthetic-expansion
+2023,7,Dehradun,Raipur,80.3,0,Moderate,synthetic-expansion
+2018,11,Dehradun,Sahastradhara,48.8,3,High,synthetic-expansion
+2020,5,Dehradun,Sahastradhara,80.5,3,High,synthetic-expansion
+2007,12,Dehradun,Dalanwala,65.8,2,Moderate,synthetic-expansion
+2016,5,Dehradun,Clement Town,3.2,0,Moderate,synthetic-expansion
+2000,3,Dehradun,Mussoorie Diversion,42.0,2,High,synthetic-expansion
+2024,4,Dehradun,Doiwala,36.9,2,High,synthetic-expansion
+2017,3,Dehradun,Prem Nagar,0,1,Moderate,synthetic-expansion
+2017,7,Dehradun,Rajpur Road,74.1,0,Moderate,synthetic-expansion
+2004,5,Dehradun,Sahastradhara,0,3,High,synthetic-expansion
+2018,2,Dehradun,Doiwala,39.6,0,High,synthetic-expansion
+2002,2,Dehradun,Clock Tower,168.8,0,High,synthetic-expansion
+2024,12,Dehradun,Rajpur Road,95.5,2,High,synthetic-expansion
+2024,10,Dehradun,Ballupur,113.4,3,Low,synthetic-expansion
+2007,4,Dehradun,Rishikesh,21.2,3,Low,synthetic-expansion
+2010,3,Dehradun,Rajpur Road,55.2,0,Moderate,synthetic-expansion
+2010,12,Dehradun,Prem Nagar,31.4,1,Moderate,synthetic-expansion
+2008,5,Dehradun,Rishikesh,36.3,0,Moderate,synthetic-expansion
+2010,11,Dehradun,Bidholi,40.3,1,High,synthetic-expansion
+2009,5,Dehradun,Prem Nagar,33.0,0,Moderate,synthetic-expansion
+2024,12,Dehradun,Rishikesh,0,0,High,synthetic-expansion
+2004,12,Dehradun,Dalanwala,0,0,High,synthetic-expansion
+2017,12,Dehradun,Prem Nagar,0,3,Moderate,synthetic-expansion
+2017,3,Dehradun,Suddhowala,15.4,3,High,synthetic-expansion
+2003,4,Dehradun,Mussoorie Diversion,70.2,1,Moderate,synthetic-expansion
+2020,7,Dehradun,Dalanwala,15.3,1,High,synthetic-expansion
+2018,7,Dehradun,Vikas Nagar,57.3,2,High,synthetic-expansion
+2012,10,Dehradun,Clock Tower,0,2,Moderate,synthetic-expansion
+2018,5,Dehradun,Mussoorie Diversion,0,0,Low,synthetic-expansion
+2003,10,Dehradun,Clement Town,10.3,0,High,synthetic-expansion
+2024,8,Dehradun,Raipur,8.1,1,High,synthetic-expansion
+2012,12,Dehradun,Bidholi,11.8,0,Moderate,synthetic-expansion
+2021,12,Dehradun,Bidholi,35.8,1,High,synthetic-expansion
+2017,9,Dehradun,Sahastradhara,32.4,3,High,synthetic-expansion
+2020,3,Dehradun,Suddhowala,59.7,2,Moderate,synthetic-expansion
+2011,10,Dehradun,Bidholi,18.0,0,High,synthetic-expansion
+2020,11,Dehradun,Clock Tower,25.9,1,Moderate,synthetic-expansion
+2016,10,Dehradun,Dalanwala,38.2,3,Moderate,synthetic-expansion
+2021,5,Dehradun,Doiwala,55.8,3,Moderate,synthetic-expansion
+2013,1,Dehradun,Mussoorie Diversion,30.6,0,Moderate,synthetic-expansion
+2010,7,Dehradun,Raipur,41.0,3,Moderate,synthetic-expansion
+2010,9,Dehradun,Prem Nagar,0,2,Moderate,synthetic-expansion
+2007,4,Dehradun,Prem Nagar,0,3,Low,synthetic-expansion
+2007,6,Dehradun,Dalanwala,49.8,1,High,synthetic-expansion
+2005,7,Dehradun,Mussoorie Diversion,0,2,Low,synthetic-expansion
+2003,7,Dehradun,Mussoorie Diversion,42.0,0,Low,synthetic-expansion
+2022,11,Dehradun,Doiwala,0,1,Low,synthetic-expansion
+2003,3,Dehradun,Clement Town,0,3,Moderate,synthetic-expansion
+2015,12,Dehradun,Rishikesh,133.3,2,Moderate,synthetic-expansion
+2004,6,Dehradun,Kandoli,5.8,1,Moderate,synthetic-expansion
+2022,2,Dehradun,Kandoli,35.4,2,High,synthetic-expansion
+2008,9,Dehradun,Sahastradhara,27.0,0,Low,synthetic-expansion
+2015,10,Dehradun,Sahastradhara,21.8,3,High,synthetic-expansion
+2015,9,Dehradun,Clement Town,28.1,2,Moderate,synthetic-expansion
+2025,1,Dehradun,Dalanwala,39.2,3,Low,synthetic-expansion
+2022,7,Dehradun,Dalanwala,113.6,3,Low,synthetic-expansion
+2004,12,Dehradun,Suddhowala,0,1,Low,synthetic-expansion
+2006,9,Dehradun,Dalanwala,32.1,3,Moderate,synthetic-expansion
+2007,7,Dehradun,Raipur,150.3,3,High,synthetic-expansion
+2001,8,Dehradun,Raipur,138.1,2,Moderate,synthetic-expansion
+2016,3,Dehradun,Clock Tower,11.5,1,Low,synthetic-expansion
+2021,9,Dehradun,Rajpur Road,0,2,Moderate,synthetic-expansion
+2001,1,Dehradun,Doiwala,20.0,2,Moderate,synthetic-expansion
+2020,6,Dehradun,Clock Tower,0,1,Low,synthetic-expansion
+2002,2,Dehradun,Clement Town,0,1,Low,synthetic-expansion
+2022,8,Dehradun,Clock Tower,82.7,3,High,synthetic-expansion
+2019,12,Dehradun,Kandoli,0,3,Moderate,synthetic-expansion
+2024,7,Dehradun,ISBT,76.7,1,Moderate,synthetic-expansion
+2005,1,Dehradun,ISBT,59.5,3,High,synthetic-expansion
+2005,2,Dehradun,Rishikesh,17.7,0,Low,synthetic-expansion
+2019,7,Dehradun,Rajpur Road,80.7,0,Moderate,synthetic-expansion
+2010,12,Dehradun,ISBT,82.3,1,Moderate,synthetic-expansion
+2023,9,Dehradun,Clement Town,34.8,2,High,synthetic-expansion
+2007,6,Dehradun,Rajpur Road,27.1,0,High,synthetic-expansion
+2002,12,Dehradun,Sahastradhara,17.3,3,Moderate,synthetic-expansion
+2016,5,Dehradun,Kandoli,44.8,1,Moderate,synthetic-expansion
+2008,5,Dehradun,Raipur,0,2,Moderate,synthetic-expansion
+2013,1,Dehradun,ISBT,61.1,0,Moderate,synthetic-expansion
+2019,10,Dehradun,ISBT,0,3,High,synthetic-expansion
+2025,9,Dehradun,Suddhowala,90.2,2,Low,synthetic-expansion
+2020,10,Dehradun,Suddhowala,28.7,1,High,synthetic-expansion
+2014,9,Dehradun,Dalanwala,73.6,3,High,synthetic-expansion
+2016,9,Dehradun,Clement Town,0,0,Moderate,synthetic-expansion
+2010,8,Dehradun,Clement Town,86.1,3,High,synthetic-expansion
+2004,5,Dehradun,Sahastradhara,4.0,1,Low,synthetic-expansion
+2025,2,Dehradun,Sahastradhara,15.1,1,Low,synthetic-expansion
+2017,11,Dehradun,Rajpur Road,0,3,Low,synthetic-expansion
+2016,4,Dehradun,Rajpur Road,2.9,0,High,synthetic-expansion
+2021,9,Dehradun,Rishikesh,13.3,0,Moderate,synthetic-expansion
+2005,10,Dehradun,ISBT,76.0,0,High,synthetic-expansion
+2018,9,Dehradun,ISBT,16.3,1,Low,synthetic-expansion
+2003,1,Dehradun,Suddhowala,54.4,0,Low,synthetic-expansion
+2002,12,Dehradun,Sahastradhara,25.0,3,Moderate,synthetic-expansion
+2012,2,Dehradun,Bidholi,67.3,3,High,synthetic-expansion
+2012,2,Dehradun,Prem Nagar,0,0,Moderate,synthetic-expansion
+2006,6,Dehradun,Sahastradhara,32.8,1,High,synthetic-expansion
+2009,6,Dehradun,Rajpur Road,0,0,High,synthetic-expansion
+2016,1,Dehradun,Rishikesh,9.0,1,Low,synthetic-expansion
+2010,5,Dehradun,Doiwala,99.6,2,High,synthetic-expansion
+2025,2,Dehradun,Bidholi,95.1,0,Moderate,synthetic-expansion
+2024,7,Dehradun,Ballupur,76.7,0,Moderate,synthetic-expansion
+2008,6,Dehradun,Sahastradhara,5.6,0,High,synthetic-expansion
+2001,7,Dehradun,Doiwala,81.8,3,Moderate,synthetic-expansion
+2008,2,Dehradun,Kandoli,86.7,2,Moderate,synthetic-expansion
+2002,12,Dehradun,Kandoli,27.3,1,Moderate,synthetic-expansion
+2000,8,Dehradun,Mussoorie Diversion,125.1,2,High,synthetic-expansion
+2015,1,Dehradun,Prem Nagar,58.7,2,High,synthetic-expansion
+2024,4,Dehradun,Doiwala,0,1,Moderate,synthetic-expansion
+2017,12,Dehradun,Sahastradhara,36.6,1,Moderate,synthetic-expansion
+2019,8,Dehradun,Prem Nagar,19.8,0,Moderate,synthetic-expansion
+2016,11,Dehradun,Rishikesh,12.2,0,Moderate,synthetic-expansion
+2000,6,Dehradun,Doiwala,42.9,0,High,synthetic-expansion
+2014,7,Dehradun,Prem Nagar,119.8,1,Low,synthetic-expansion
+2000,2,Dehradun,Clement Town,0,2,Moderate,synthetic-expansion
+2020,9,Dehradun,Ballupur,51.2,3,Low,synthetic-expansion
+2009,2,Dehradun,Prem Nagar,30.8,2,Low,synthetic-expansion
+2002,8,Dehradun,Raipur,0,2,High,synthetic-expansion
+2010,2,Dehradun,Vikas Nagar,0,0,High,synthetic-expansion
+2023,3,Dehradun,Rishikesh,25.1,2,Moderate,synthetic-expansion
+2019,3,Dehradun,Kandoli,77.3,1,Moderate,synthetic-expansion
+2002,10,Dehradun,Sahastradhara,60.4,1,Moderate,synthetic-expansion
+2008,3,Dehradun,Ballupur,90.2,2,High,synthetic-expansion
+2018,2,Dehradun,Vikas Nagar,105.4,0,High,synthetic-expansion
+2008,12,Dehradun,Raipur,19.5,2,High,synthetic-expansion
+2009,6,Dehradun,Rishikesh,45.8,0,Moderate,synthetic-expansion
+2013,9,Dehradun,Clement Town,81.1,1,Moderate,synthetic-expansion
+2015,1,Dehradun,Prem Nagar,23.1,0,Low,synthetic-expansion
+2020,7,Dehradun,Rajpur Road,160.9,3,Moderate,synthetic-expansion
+2001,8,Dehradun,Ballupur,31.5,1,Low,synthetic-expansion
+2008,8,Dehradun,Ballupur,0,2,High,synthetic-expansion
+2025,5,Dehradun,Prem Nagar,20.0,0,Low,synthetic-expansion
+2015,9,Dehradun,Ballupur,40.6,3,Low,synthetic-expansion
+2002,3,Dehradun,Doiwala,51.7,0,Moderate,synthetic-expansion
+2017,6,Dehradun,Prem Nagar,6.4,2,High,synthetic-expansion
+2020,12,Dehradun,Bidholi,23.8,0,Low,synthetic-expansion
+2018,6,Dehradun,Prem Nagar,0,0,High,synthetic-expansion
+2002,6,Dehradun,Ballupur,0,3,Low,synthetic-expansion
+2023,1,Dehradun,Raipur,33.7,3,Low,synthetic-expansion
+2018,3,Dehradun,ISBT,104.1,0,Low,synthetic-expansion
+2014,2,Dehradun,Doiwala,0,0,Moderate,synthetic-expansion
+2008,12,Dehradun,Kandoli,0,2,High,synthetic-expansion
+2022,6,Dehradun,Clock Tower,31.3,3,Moderate,synthetic-expansion
+2018,9,Dehradun,ISBT,86.2,3,Moderate,synthetic-expansion
+2004,10,Dehradun,Dalanwala,12.8,0,Moderate,synthetic-expansion
+2023,2,Dehradun,Clement Town,72.0,3,Low,synthetic-expansion
+2025,5,Dehradun,Kandoli,39.7,0,Low,synthetic-expansion
+2008,6,Dehradun,Bidholi,97.2,1,Moderate,synthetic-expansion
+2024,9,Dehradun,Sahastradhara,27.0,3,Moderate,synthetic-expansion
+2006,12,Dehradun,Raipur,50.2,3,Moderate,synthetic-expansion
+2016,4,Dehradun,Mussoorie Diversion,39.8,0,Moderate,synthetic-expansion
+2008,9,Dehradun,Doiwala,3.4,0,High,synthetic-expansion
+2013,8,Dehradun,ISBT,48.1,2,Moderate,synthetic-expansion
+2017,9,Dehradun,ISBT,5.3,2,Low,synthetic-expansion
+2010,4,Dehradun,Sahastradhara,92.8,2,Moderate,synthetic-expansion
+2004,9,Dehradun,Bidholi,0,2,Moderate,synthetic-expansion
+2001,8,Dehradun,Vikas Nagar,138.0,3,Moderate,synthetic-expansion
+2014,10,Dehradun,Mussoorie Diversion,0,2,Low,synthetic-expansion
+2011,7,Dehradun,Ballupur,82.8,0,High,synthetic-expansion
+2001,9,Dehradun,Mussoorie Diversion,49.5,2,Low,synthetic-expansion
+2001,8,Dehradun,Clock Tower,66.9,0,Low,synthetic-expansion
+2003,2,Dehradun,Suddhowala,0,3,High,synthetic-expansion
+2012,2,Dehradun,Prem Nagar,73.0,3,High,synthetic-expansion
+2012,1,Dehradun,Ballupur,85.5,1,High,synthetic-expansion
+2000,7,Dehradun,Raipur,109.2,2,High,synthetic-expansion
+2002,11,Dehradun,Ballupur,3.0,0,Low,synthetic-expansion
+2021,3,Dehradun,Ballupur,0,2,Low,synthetic-expansion
+2000,3,Dehradun,Doiwala,36.9,0,Low,synthetic-expansion
+2010,2,Dehradun,Mussoorie Diversion,37.8,1,Moderate,synthetic-expansion
+2025,11,Dehradun,Dalanwala,92.0,3,High,synthetic-expansion
+2019,6,Dehradun,Bidholi,9.5,3,Low,synthetic-expansion
+2024,8,Dehradun,ISBT,80.1,1,Moderate,synthetic-expansion
+2019,9,Dehradun,Bidholi,86.1,2,High,synthetic-expansion
+2000,4,Dehradun,Kandoli,0,0,Low,synthetic-expansion
+2012,5,Dehradun,ISBT,98.1,0,Low,synthetic-expansion
+2022,10,Dehradun,Suddhowala,7.4,0,Moderate,synthetic-expansion
+2011,3,Dehradun,Bidholi,56.3,2,Low,synthetic-expansion
+2002,9,Dehradun,Clock Tower,0,0,Low,synthetic-expansion
+2020,6,Dehradun,Ballupur,63.1,1,Moderate,synthetic-expansion
+2021,10,Dehradun,Mussoorie Diversion,11.4,1,Low,synthetic-expansion
+2011,7,Dehradun,Kandoli,120.0,3,High,synthetic-expansion
+2018,1,Dehradun,Prem Nagar,31.6,3,High,synthetic-expansion
+2013,9,Dehradun,Bidholi,61.8,3,Moderate,synthetic-expansion
+2008,1,Dehradun,Rajpur Road,41.9,3,High,synthetic-expansion
+2008,12,Dehradun,Clement Town,0,1,High,synthetic-expansion
+2009,5,Dehradun,Raipur,0,1,Low,synthetic-expansion
+2000,7,Dehradun,Rishikesh,1.7,1,Moderate,synthetic-expansion
+2010,1,Dehradun,ISBT,41.6,1,High,synthetic-expansion
+2011,1,Dehradun,Kandoli,0,2,Moderate,synthetic-expansion
+2004,7,Dehradun,Ballupur,80.6,2,Low,synthetic-expansion
+2014,9,Dehradun,Dalanwala,28.5,1,High,synthetic-expansion
+2018,12,Dehradun,Clement Town,36.6,1,Low,synthetic-expansion
+2009,6,Dehradun,Suddhowala,88.6,0,High,synthetic-expansion
+2001,11,Dehradun,Doiwala,53.2,0,Moderate,synthetic-expansion
+2007,1,Dehradun,Doiwala,0,1,Low,synthetic-expansion
+2002,7,Dehradun,Sahastradhara,72.8,3,Low,synthetic-expansion
+2025,3,Dehradun,Prem Nagar,8.6,3,Moderate,synthetic-expansion
+2024,10,Dehradun,Vikas Nagar,88.4,2,High,synthetic-expansion
+2005,2,Dehradun,Ballupur,0,3,Moderate,synthetic-expansion
+2005,7,Dehradun,Bidholi,41.6,1,Low,synthetic-expansion
+2013,11,Dehradun,Ballupur,49.4,1,Moderate,synthetic-expansion
+2011,6,Dehradun,Ballupur,0,0,Moderate,synthetic-expansion
+2014,8,Dehradun,Prem Nagar,67.1,3,Low,synthetic-expansion
+2002,6,Dehradun,Ballupur,0.0,1,High,synthetic-expansion
+2024,9,Dehradun,Prem Nagar,42.1,1,Low,synthetic-expansion
+2020,10,Dehradun,Ballupur,65.4,0,Moderate,synthetic-expansion
+2016,2,Dehradun,Rishikesh,10.3,0,Moderate,synthetic-expansion
+2003,2,Dehradun,Doiwala,0,1,High,synthetic-expansion
+2011,6,Dehradun,Kandoli,10.6,3,High,synthetic-expansion
+2015,3,Dehradun,Suddhowala,0,3,High,synthetic-expansion
+2016,1,Dehradun,Bidholi,22.2,1,Moderate,synthetic-expansion
+2017,12,Dehradun,ISBT,0,0,High,synthetic-expansion
+2012,10,Dehradun,Clement Town,0,1,High,synthetic-expansion
+2008,6,Dehradun,Clock Tower,18.8,0,High,synthetic-expansion
+2003,9,Dehradun,Clement Town,59.1,1,Low,synthetic-expansion
+2001,3,Dehradun,ISBT,87.6,2,High,synthetic-expansion
+2004,11,Dehradun,Rajpur Road,93.7,0,Moderate,synthetic-expansion
+2002,5,Dehradun,Dalanwala,103.6,3,Moderate,synthetic-expansion
+2020,4,Dehradun,Clement Town,101.4,0,Low,synthetic-expansion
+2013,6,Dehradun,ISBT,0,0,High,synthetic-expansion
+2004,12,Dehradun,Prem Nagar,66.4,0,Moderate,synthetic-expansion
+2022,12,Dehradun,Clement Town,67.8,1,Low,synthetic-expansion
+2004,12,Dehradun,Vikas Nagar,0,1,High,synthetic-expansion
+2003,4,Dehradun,Raipur,23.1,1,Low,synthetic-expansion
+2024,3,Dehradun,Kandoli,0,3,Moderate,synthetic-expansion
+2012,4,Dehradun,Prem Nagar,68.3,0,Moderate,synthetic-expansion
+2022,10,Dehradun,Rajpur Road,66.5,3,Moderate,synthetic-expansion
+2012,10,Dehradun,Suddhowala,2.7,1,Low,synthetic-expansion
+2024,2,Dehradun,Prem Nagar,0,0,Moderate,synthetic-expansion
+2021,11,Dehradun,Kandoli,0,3,Moderate,synthetic-expansion
+2012,10,Dehradun,Bidholi,39.0,1,Low,synthetic-expansion
+2025,1,Dehradun,Dalanwala,1.7,1,High,synthetic-expansion
+2017,5,Dehradun,Kandoli,0,1,High,synthetic-expansion
+2002,4,Dehradun,Suddhowala,0,3,Moderate,synthetic-expansion
+2000,9,Dehradun,Bidholi,0,2,Moderate,synthetic-expansion
+2012,8,Dehradun,Bidholi,117.6,3,Low,synthetic-expansion
+2022,7,Dehradun,Clement Town,121.6,3,Moderate,synthetic-expansion
+2011,1,Dehradun,Clock Tower,49.2,2,Moderate,synthetic-expansion
+2009,11,Dehradun,Bidholi,0,1,High,synthetic-expansion
+2009,10,Dehradun,ISBT,39.3,1,High,synthetic-expansion
+2013,6,Dehradun,Prem Nagar,2.2,1,Moderate,synthetic-expansion
+2006,3,Dehradun,Ballupur,80.0,3,Low,synthetic-expansion
+2013,2,Dehradun,Kandoli,14.8,1,Moderate,synthetic-expansion
+2021,3,Dehradun,Mussoorie Diversion,46.3,2,Moderate,synthetic-expansion
+2021,3,Dehradun,Suddhowala,0,0,High,synthetic-expansion
+2023,8,Dehradun,Suddhowala,0,3,Low,synthetic-expansion
+2020,4,Dehradun,Clock Tower,81.3,3,Moderate,synthetic-expansion
+2007,4,Dehradun,Mussoorie Diversion,0,1,Low,synthetic-expansion
+2023,5,Dehradun,Vikas Nagar,50.5,2,High,synthetic-expansion
+2001,6,Dehradun,Rajpur Road,17.3,1,Low,synthetic-expansion
+2008,4,Dehradun,Bidholi,34.1,0,High,synthetic-expansion
+2011,11,Dehradun,Rishikesh,0,3,Low,synthetic-expansion
+2011,12,Dehradun,Dalanwala,0,3,High,synthetic-expansion
+2018,11,Dehradun,Dalanwala,58.8,3,Moderate,synthetic-expansion
+2025,8,Dehradun,Sahastradhara,0,2,High,synthetic-expansion
+2024,11,Dehradun,Mussoorie Diversion,0,1,Moderate,synthetic-expansion
+2007,7,Dehradun,Raipur,0,2,Moderate,synthetic-expansion
+2012,12,Dehradun,Sahastradhara,0,0,Moderate,synthetic-expansion
+2006,5,Dehradun,Clement Town,58.3,2,Low,synthetic-expansion
+2017,12,Dehradun,Prem Nagar,41.7,2,High,synthetic-expansion
+2009,9,Dehradun,Kandoli,33.4,3,High,synthetic-expansion
+2004,6,Dehradun,Raipur,0,3,Moderate,synthetic-expansion
+2009,8,Dehradun,Ballupur,152.3,0,Moderate,synthetic-expansion
+2008,3,Dehradun,Rajpur Road,88.3,2,High,synthetic-expansion
+2018,2,Dehradun,Dalanwala,31.6,2,Low,synthetic-expansion
+2021,5,Dehradun,ISBT,42.9,1,Low,synthetic-expansion
+2013,2,Dehradun,Clock Tower,37.7,1,High,synthetic-expansion
+2025,1,Dehradun,Vikas Nagar,0,3,Low,synthetic-expansion
+2021,8,Dehradun,Rajpur Road,152.9,0,Low,synthetic-expansion
+2017,11,Dehradun,Suddhowala,81.8,3,High,synthetic-expansion
+2011,3,Dehradun,Clement Town,38.7,3,Low,synthetic-expansion
+2017,5,Dehradun,Mussoorie Diversion,14.4,1,Low,synthetic-expansion
+2011,11,Dehradun,Dalanwala,20.1,3,Moderate,synthetic-expansion
+2008,11,Dehradun,Rishikesh,0,0,Low,synthetic-expansion
+2015,4,Dehradun,Ballupur,93.6,0,High,synthetic-expansion
+2016,7,Dehradun,Mussoorie Diversion,0,1,Low,synthetic-expansion
+2014,8,Dehradun,Vikas Nagar,107.2,2,Moderate,synthetic-expansion
+2006,4,Dehradun,Vikas Nagar,57.2,0,Low,synthetic-expansion
+2008,1,Dehradun,Bidholi,78.5,2,Low,synthetic-expansion
+2014,9,Dehradun,Kandoli,0,0,Moderate,synthetic-expansion
+2010,11,Dehradun,Bidholi,120.7,3,High,synthetic-expansion
+2005,12,Dehradun,Clement Town,45.0,0,Moderate,synthetic-expansion
+2005,6,Dehradun,Vikas Nagar,0,0,Moderate,synthetic-expansion
+2000,10,Dehradun,Clock Tower,0,1,High,synthetic-expansion
+2022,2,Dehradun,ISBT,26.5,0,Moderate,synthetic-expansion
+2005,1,Dehradun,ISBT,0,0,Low,synthetic-expansion
+2012,10,Dehradun,Raipur,6.6,3,Low,synthetic-expansion
+2023,1,Dehradun,Ballupur,43.0,3,Low,synthetic-expansion
+2011,3,Dehradun,Raipur,63.0,1,Low,synthetic-expansion
+2004,3,Dehradun,Clement Town,13.2,3,Low,synthetic-expansion
+2022,10,Dehradun,ISBT,70.0,1,Low,synthetic-expansion
+2009,6,Dehradun,Rishikesh,0,1,Moderate,synthetic-expansion
+2007,3,Dehradun,Rajpur Road,5.0,2,Low,synthetic-expansion
+2015,7,Dehradun,Kandoli,83.9,0,High,synthetic-expansion
+2014,1,Dehradun,Ballupur,0,0,High,synthetic-expansion
+2025,3,Dehradun,ISBT,55.9,3,Low,synthetic-expansion
+2003,1,Dehradun,Rishikesh,54.0,2,High,synthetic-expansion
+2017,4,Dehradun,Ballupur,53.9,0,Moderate,synthetic-expansion
+2021,11,Dehradun,Doiwala,89.5,2,Moderate,synthetic-expansion
+2015,4,Dehradun,Mussoorie Diversion,0,3,Moderate,synthetic-expansion
+2004,3,Dehradun,ISBT,137.2,1,Low,synthetic-expansion
+2005,12,Dehradun,Prem Nagar,7.2,0,High,synthetic-expansion
+2009,5,Dehradun,Clement Town,0,1,High,synthetic-expansion
+2021,11,Dehradun,Ballupur,134.9,1,High,synthetic-expansion
+2011,7,Dehradun,Bidholi,15.2,2,Low,synthetic-expansion
+2011,11,Dehradun,Bidholi,80.3,3,Low,synthetic-expansion
+2020,12,Dehradun,Rishikesh,44.2,0,High,synthetic-expansion
+2001,5,Dehradun,Sahastradhara,0,3,Moderate,synthetic-expansion
+2003,4,Dehradun,Prem Nagar,0,2,Low,synthetic-expansion
+2020,9,Dehradun,Mussoorie Diversion,25.5,1,Low,synthetic-expansion
+2021,2,Dehradun,Rajpur Road,26.3,0,High,synthetic-expansion
+2025,5,Dehradun,Sahastradhara,0,1,High,synthetic-expansion
+2023,8,Dehradun,Raipur,45.5,2,Moderate,synthetic-expansion
+2001,6,Dehradun,Mussoorie Diversion,47.6,2,High,synthetic-expansion
+2002,3,Dehradun,Kandoli,0,2,Low,synthetic-expansion
+2002,10,Dehradun,Mussoorie Diversion,57.0,2,Moderate,synthetic-expansion
+2008,1,Dehradun,Kandoli,0,1,High,synthetic-expansion
+2010,8,Dehradun,Rishikesh,54.9,2,Low,synthetic-expansion
+2001,8,Dehradun,Prem Nagar,78.2,1,Moderate,synthetic-expansion
+2005,11,Dehradun,Prem Nagar,14.0,0,High,synthetic-expansion
+2020,8,Dehradun,Suddhowala,118.5,1,Moderate,synthetic-expansion
+2002,4,Dehradun,Rajpur Road,72.0,3,High,synthetic-expansion
+2012,8,Dehradun,Vikas Nagar,26.7,3,Low,synthetic-expansion
+2002,3,Dehradun,Doiwala,54.4,3,Moderate,synthetic-expansion
+2007,2,Dehradun,Ballupur,66.2,0,Moderate,synthetic-expansion
+2010,12,Dehradun,Rishikesh,70.2,3,Moderate,synthetic-expansion
+2007,11,Dehradun,ISBT,85.7,2,Low,synthetic-expansion
+2003,10,Dehradun,Kandoli,0,3,Moderate,synthetic-expansion
+2009,4,Dehradun,Prem Nagar,86.4,2,Low,synthetic-expansion
+2007,2,Dehradun,Clement Town,2.8,0,Low,synthetic-expansion
+2003,10,Dehradun,Kandoli,16.1,2,Moderate,synthetic-expansion
+2025,7,Dehradun,Dalanwala,82.9,2,High,synthetic-expansion
+2020,8,Dehradun,Clock Tower,4.7,0,Low,synthetic-expansion
+2013,9,Dehradun,Vikas Nagar,30.9,3,Moderate,synthetic-expansion
+2009,9,Dehradun,Doiwala,0,3,High,synthetic-expansion
+2014,5,Dehradun,Kandoli,22.9,3,Low,synthetic-expansion
+2012,6,Dehradun,Doiwala,17.7,2,Low,synthetic-expansion
+2000,7,Dehradun,Rajpur Road,64.0,2,Moderate,synthetic-expansion
+2022,4,Dehradun,Rishikesh,40.8,3,Moderate,synthetic-expansion
+2018,7,Dehradun,Ballupur,132.0,3,Moderate,synthetic-expansion
+2002,2,Dehradun,Raipur,67.1,1,Moderate,synthetic-expansion
+2006,1,Dehradun,Raipur,74.8,3,High,synthetic-expansion
+2000,3,Dehradun,Raipur,6.3,1,Moderate,synthetic-expansion
+2013,11,Dehradun,ISBT,43.6,3,Moderate,synthetic-expansion
+2007,2,Dehradun,Mussoorie Diversion,0,2,High,synthetic-expansion
+2012,6,Dehradun,Clock Tower,0,3,High,synthetic-expansion
+2013,4,Dehradun,Clock Tower,96.2,2,High,synthetic-expansion
+2007,5,Dehradun,Dalanwala,9.0,0,Moderate,synthetic-expansion
+2019,2,Dehradun,Sahastradhara,0,1,High,synthetic-expansion
+2007,12,Dehradun,Dalanwala,0,2,High,synthetic-expansion
+2014,5,Dehradun,Rajpur Road,0,3,Moderate,synthetic-expansion
+2000,9,Dehradun,Ballupur,5.8,1,Low,synthetic-expansion
+2001,10,Dehradun,Mussoorie Diversion,0,3,High,synthetic-expansion
+2006,10,Dehradun,Dalanwala,21.9,0,Low,synthetic-expansion
+2005,2,Dehradun,Prem Nagar,98.0,3,Low,synthetic-expansion
+2001,12,Dehradun,Ballupur,20.9,0,Moderate,synthetic-expansion
+2024,1,Dehradun,Rishikesh,0,2,Low,synthetic-expansion
+2009,11,Dehradun,Doiwala,107.4,2,Moderate,synthetic-expansion
+2015,10,Dehradun,Clement Town,36.8,1,Low,synthetic-expansion
+2001,5,Dehradun,Dalanwala,4.0,3,Moderate,synthetic-expansion
+2012,2,Dehradun,Clement Town,16.7,0,Low,synthetic-expansion
+2004,12,Dehradun,Raipur,0,0,Low,synthetic-expansion
+2024,2,Dehradun,ISBT,16.9,3,Moderate,synthetic-expansion
+2016,12,Dehradun,Sahastradhara,0,1,Moderate,synthetic-expansion
+2018,6,Dehradun,Rishikesh,77.8,3,Low,synthetic-expansion
+2018,10,Dehradun,ISBT,9.1,0,Moderate,synthetic-expansion
+2022,6,Dehradun,Clock Tower,47.9,3,Moderate,synthetic-expansion
+2007,2,Dehradun,Kandoli,86.4,1,High,synthetic-expansion
+2017,6,Dehradun,Bidholi,50.3,1,Low,synthetic-expansion
+2013,3,Dehradun,Clement Town,0,0,Low,synthetic-expansion
+2006,5,Dehradun,Vikas Nagar,12.6,1,High,synthetic-expansion
+2003,1,Dehradun,Clock Tower,56.1,1,High,synthetic-expansion
+2014,12,Dehradun,Doiwala,0,3,High,synthetic-expansion
+2000,1,Dehradun,Mussoorie Diversion,20.1,1,High,synthetic-expansion
+2008,7,Dehradun,Bidholi,121.6,0,High,synthetic-expansion
+2021,8,Dehradun,Vikas Nagar,141.7,2,Low,synthetic-expansion
+2014,5,Dehradun,ISBT,60.1,2,Low,synthetic-expansion
+2004,4,Dehradun,Raipur,20.5,0,Low,synthetic-expansion
+2005,9,Dehradun,Dalanwala,0,3,Moderate,synthetic-expansion
+2023,3,Dehradun,ISBT,41.2,1,Low,synthetic-expansion
+2016,3,Dehradun,Rajpur Road,30.1,2,Moderate,synthetic-expansion
+2018,2,Dehradun,ISBT,22.5,1,Low,synthetic-expansion
+2007,1,Dehradun,Rajpur Road,37.0,3,Low,synthetic-expansion
+2023,12,Dehradun,Suddhowala,65.6,3,Moderate,synthetic-expansion
+2011,1,Dehradun,Vikas Nagar,37.4,3,High,synthetic-expansion
+2019,6,Dehradun,Mussoorie Diversion,2.4,1,High,synthetic-expansion
+2001,3,Dehradun,Dalanwala,2.5,0,Low,synthetic-expansion
+2007,12,Dehradun,Dalanwala,0,3,Low,synthetic-expansion
+2007,1,Dehradun,ISBT,8.9,1,Low,synthetic-expansion
+2004,9,Dehradun,Clock Tower,121.8,3,Low,synthetic-expansion
+2025,10,Dehradun,Prem Nagar,82.2,1,High,synthetic-expansion
+2025,3,Dehradun,Clock Tower,60.7,0,Moderate,synthetic-expansion
+2001,8,Dehradun,Doiwala,105.1,3,High,synthetic-expansion
+2024,2,Dehradun,Rishikesh,4.5,3,Moderate,synthetic-expansion
+2008,7,Dehradun,Suddhowala,13.8,1,Moderate,synthetic-expansion
+2001,7,Dehradun,Raipur,15.9,1,High,synthetic-expansion
+2014,3,Dehradun,Rishikesh,0,0,Low,synthetic-expansion
+2004,6,Dehradun,Bidholi,0,2,Moderate,synthetic-expansion
+2012,9,Dehradun,Clock Tower,0,1,Low,synthetic-expansion
+2015,4,Dehradun,ISBT,0,3,High,synthetic-expansion
+2024,2,Dehradun,Ballupur,37.3,0,Low,synthetic-expansion
+2016,8,Dehradun,Bidholi,86.1,1,High,synthetic-expansion
+2011,12,Dehradun,Doiwala,48.1,0,High,synthetic-expansion
+2002,8,Dehradun,Bidholi,5.6,3,Moderate,synthetic-expansion
+2022,1,Dehradun,Rajpur Road,0,2,High,synthetic-expansion
+2011,3,Dehradun,Mussoorie Diversion,0,0,Moderate,synthetic-expansion
+2003,3,Dehradun,Ballupur,54.9,3,High,synthetic-expansion
+2008,4,Dehradun,Rajpur Road,62.8,3,Low,synthetic-expansion
+2005,1,Dehradun,Raipur,38.0,0,Moderate,synthetic-expansion
+2005,7,Dehradun,Mussoorie Diversion,55.0,2,High,synthetic-expansion
+2020,7,Dehradun,ISBT,137.1,0,High,synthetic-expansion
+2017,4,Dehradun,ISBT,0,2,Moderate,synthetic-expansion
+2009,8,Dehradun,Prem Nagar,45.9,3,High,synthetic-expansion
+2019,10,Dehradun,Mussoorie Diversion,103.2,0,Moderate,synthetic-expansion
+2014,1,Dehradun,Ballupur,65.5,3,High,synthetic-expansion
+2021,6,Dehradun,Kandoli,24.8,2,Low,synthetic-expansion
+2025,11,Dehradun,Vikas Nagar,0,1,Moderate,synthetic-expansion
+2013,11,Dehradun,ISBT,23.3,1,High,synthetic-expansion
+2023,6,Dehradun,Doiwala,25.0,3,Moderate,synthetic-expansion
+2010,3,Dehradun,Ballupur,50.6,2,High,synthetic-expansion
+2004,1,Dehradun,Doiwala,61.7,0,Low,synthetic-expansion
+2025,10,Dehradun,Clement Town,44.0,0,High,synthetic-expansion
+2011,10,Dehradun,Ballupur,43.5,0,Moderate,synthetic-expansion
+2024,7,Dehradun,ISBT,105.0,0,Low,synthetic-expansion
+2018,6,Dehradun,Mussoorie Diversion,25.3,3,Low,synthetic-expansion
+2013,4,Dehradun,Vikas Nagar,0,1,High,synthetic-expansion
+2013,3,Dehradun,Clock Tower,0,0,Moderate,synthetic-expansion
+2012,2,Dehradun,Mussoorie Diversion,0,2,High,synthetic-expansion
+2016,1,Dehradun,Mussoorie Diversion,47.0,0,Low,synthetic-expansion
+2020,9,Dehradun,Bidholi,39.5,0,Moderate,synthetic-expansion
+2018,9,Dehradun,Rajpur Road,14.6,0,Low,synthetic-expansion
+2004,2,Dehradun,Ballupur,0,0,Moderate,synthetic-expansion
+2023,5,Dehradun,Suddhowala,8.5,3,High,synthetic-expansion
+2013,9,Dehradun,Rishikesh,0,3,Moderate,synthetic-expansion
+2000,2,Dehradun,Suddhowala,0,0,Moderate,synthetic-expansion
+2009,5,Dehradun,Clement Town,15.2,0,Low,synthetic-expansion
+2025,7,Dehradun,Ballupur,26.9,3,Moderate,synthetic-expansion
+2020,9,Dehradun,Rishikesh,0,1,Moderate,synthetic-expansion
+2016,6,Dehradun,Sahastradhara,0,3,High,synthetic-expansion
+2009,12,Dehradun,Suddhowala,0,3,High,synthetic-expansion
+2004,4,Dehradun,Clock Tower,10.1,1,High,synthetic-expansion
+2013,3,Dehradun,Ballupur,3.6,0,Low,synthetic-expansion
+2005,1,Dehradun,Clock Tower,17.0,1,High,synthetic-expansion
+2008,9,Dehradun,ISBT,9.2,0,Moderate,synthetic-expansion
+2023,8,Dehradun,Suddhowala,150.7,3,Low,synthetic-expansion
+2024,7,Dehradun,Dalanwala,123.1,0,High,synthetic-expansion
+2005,9,Dehradun,ISBT,65.6,0,Low,synthetic-expansion
+2013,7,Dehradun,Doiwala,111.5,0,High,synthetic-expansion
+2022,12,Dehradun,Ballupur,17.6,2,Low,synthetic-expansion
+2023,3,Dehradun,Mussoorie Diversion,6.5,1,High,synthetic-expansion
+2012,4,Dehradun,Suddhowala,85.6,2,Low,synthetic-expansion
+2008,4,Dehradun,Rajpur Road,23.5,0,Moderate,synthetic-expansion
+2017,12,Dehradun,Ballupur,99.1,1,High,synthetic-expansion
+2024,10,Dehradun,Bidholi,0,0,Moderate,synthetic-expansion
+2012,9,Dehradun,Doiwala,47.6,3,Low,synthetic-expansion
+2007,3,Dehradun,ISBT,64.7,3,High,synthetic-expansion
+2025,4,Dehradun,ISBT,40.2,0,High,synthetic-expansion
+2010,11,Dehradun,Suddhowala,0,3,Low,synthetic-expansion
+2012,8,Dehradun,Suddhowala,75.8,0,Low,synthetic-expansion
+2002,4,Dehradun,Clement Town,79.0,1,Low,synthetic-expansion
+2007,12,Dehradun,Clement Town,67.6,1,Moderate,synthetic-expansion
+2005,8,Dehradun,Kandoli,107.7,3,Moderate,synthetic-expansion
+2022,12,Dehradun,Prem Nagar,0,3,Moderate,synthetic-expansion
+2003,11,Dehradun,Bidholi,75.2,3,High,synthetic-expansion
+2023,6,Dehradun,Ballupur,118.3,0,High,synthetic-expansion
+2008,4,Dehradun,Kandoli,25.8,1,Moderate,synthetic-expansion
+2019,8,Dehradun,Doiwala,149.8,0,Moderate,synthetic-expansion
+2018,7,Dehradun,Rajpur Road,142.4,2,Moderate,synthetic-expansion
+2021,8,Dehradun,Ballupur,74.2,1,High,synthetic-expansion
+2012,7,Dehradun,Raipur,66.8,3,High,synthetic-expansion
+2012,3,Dehradun,Raipur,4.1,2,Moderate,synthetic-expansion
+2006,5,Dehradun,Ballupur,12.9,2,Moderate,synthetic-expansion
+2007,10,Dehradun,Dalanwala,0,0,Moderate,synthetic-expansion
+2023,5,Dehradun,Clement Town,0,0,Moderate,synthetic-expansion
+2008,11,Dehradun,Rishikesh,60.9,3,High,synthetic-expansion
+2009,2,Dehradun,Vikas Nagar,70.7,3,Moderate,synthetic-expansion
+2000,9,Dehradun,Prem Nagar,0,2,High,synthetic-expansion
+2021,8,Dehradun,Dalanwala,55.1,2,High,synthetic-expansion
+2019,10,Dehradun,Clock Tower,7.2,1,High,synthetic-expansion
+2025,9,Dehradun,Clock Tower,31.9,0,Moderate,synthetic-expansion
+2014,4,Dehradun,Clock Tower,50.9,2,Low,synthetic-expansion
+2012,12,Dehradun,Suddhowala,0,3,Moderate,synthetic-expansion
+2024,10,Dehradun,Prem Nagar,18.3,1,High,synthetic-expansion
+2020,9,Dehradun,Sahastradhara,61.0,0,Moderate,synthetic-expansion
+2005,2,Dehradun,Bidholi,34.7,3,Low,synthetic-expansion
+2012,7,Dehradun,Clock Tower,96.2,0,Low,synthetic-expansion
+2017,3,Dehradun,Dalanwala,0,0,Low,synthetic-expansion
+2000,9,Dehradun,ISBT,14.6,0,Moderate,synthetic-expansion
+2015,5,Dehradun,Rajpur Road,0,2,High,synthetic-expansion
+2003,9,Dehradun,Raipur,0,3,Low,synthetic-expansion
+2000,3,Dehradun,Vikas Nagar,45.8,0,Low,synthetic-expansion
+2006,1,Dehradun,Raipur,0,3,High,synthetic-expansion
+2012,2,Dehradun,Raipur,16.9,2,Moderate,synthetic-expansion
+2009,2,Dehradun,Dalanwala,15.4,1,Moderate,synthetic-expansion
+2017,11,Dehradun,Clock Tower,0,3,High,synthetic-expansion
+2000,11,Dehradun,Suddhowala,46.2,3,Low,synthetic-expansion
+2013,11,Dehradun,Bidholi,84.3,1,Moderate,synthetic-expansion
+2011,12,Dehradun,Suddhowala,34.4,0,Low,synthetic-expansion
+2008,5,Dehradun,Clock Tower,54.6,0,Moderate,synthetic-expansion
+2015,5,Dehradun,Mussoorie Diversion,11.3,3,High,synthetic-expansion
+2012,6,Dehradun,Ballupur,18.0,1,Low,synthetic-expansion
+2003,6,Dehradun,Raipur,34.0,3,Moderate,synthetic-expansion
+2004,6,Dehradun,Doiwala,25.3,1,Low,synthetic-expansion
+2019,1,Dehradun,Mussoorie Diversion,0,1,Low,synthetic-expansion
+2020,11,Dehradun,Clock Tower,11.8,3,Moderate,synthetic-expansion
+2015,7,Dehradun,Clock Tower,79.1,2,High,synthetic-expansion
+2025,6,Dehradun,Raipur,0,2,Low,synthetic-expansion
+2003,4,Dehradun,Rajpur Road,0,2,Low,synthetic-expansion
+2015,2,Dehradun,Clement Town,5.0,1,Low,synthetic-expansion
+2005,12,Dehradun,Bidholi,92.7,0,High,synthetic-expansion
+2007,7,Dehradun,Clement Town,15.7,0,High,synthetic-expansion
+2024,8,Dehradun,Rajpur Road,0,1,High,synthetic-expansion
+2014,8,Dehradun,Ballupur,43.1,1,High,synthetic-expansion
+2011,9,Dehradun,Mussoorie Diversion,38.1,2,High,synthetic-expansion
+2010,3,Dehradun,Ballupur,0,2,Low,synthetic-expansion
+2022,6,Dehradun,Suddhowala,2.6,3,Low,synthetic-expansion
+2016,6,Dehradun,Rishikesh,9.2,0,Low,synthetic-expansion
+2010,1,Dehradun,Bidholi,35.9,2,Moderate,synthetic-expansion
+2019,2,Dehradun,Dalanwala,0,3,Low,synthetic-expansion
+2024,6,Dehradun,ISBT,34.3,2,Low,synthetic-expansion
+2009,8,Dehradun,Clock Tower,135.5,3,Low,synthetic-expansion
+2011,10,Dehradun,Clock Tower,73.5,3,Low,synthetic-expansion
+2008,5,Dehradun,ISBT,53.8,0,Low,synthetic-expansion
+2006,2,Dehradun,ISBT,29.5,3,Low,synthetic-expansion
+2025,2,Dehradun,ISBT,26.2,1,Moderate,synthetic-expansion
+2001,9,Dehradun,Rishikesh,86.6,1,High,synthetic-expansion
+2002,6,Dehradun,Ballupur,0,0,Moderate,synthetic-expansion
+2017,7,Dehradun,Ballupur,81.4,2,High,synthetic-expansion
+2002,6,Dehradun,Ballupur,71.6,3,Moderate,synthetic-expansion
+2021,4,Dehradun,Mussoorie Diversion,69.9,1,Moderate,synthetic-expansion
+2025,9,Dehradun,Bidholi,68.6,0,Moderate,synthetic-expansion
+2013,11,Dehradun,Rishikesh,56.6,1,Moderate,synthetic-expansion
+2008,7,Dehradun,Rishikesh,118.8,3,Low,synthetic-expansion
+2018,7,Dehradun,Kandoli,101.9,2,Low,synthetic-expansion
+2006,7,Dehradun,Clement Town,24.8,3,High,synthetic-expansion
+2025,7,Dehradun,Dalanwala,44.2,2,Low,synthetic-expansion
+2019,10,Dehradun,Prem Nagar,13.9,2,Moderate,synthetic-expansion
+2007,10,Dehradun,Prem Nagar,1.6,1,High,synthetic-expansion
+2022,6,Dehradun,Ballupur,37.7,3,High,synthetic-expansion
+2016,5,Dehradun,Clock Tower,32.7,1,High,synthetic-expansion
+2009,7,Dehradun,Dalanwala,70.3,2,High,synthetic-expansion
+2024,11,Dehradun,Vikas Nagar,0,2,Moderate,synthetic-expansion
+2005,9,Dehradun,Raipur,64.3,2,High,synthetic-expansion
+2022,10,Dehradun,Raipur,0,1,High,synthetic-expansion
+2023,2,Dehradun,Bidholi,29.5,3,High,synthetic-expansion
+2017,10,Dehradun,Kandoli,37.6,1,Moderate,synthetic-expansion
+2016,9,Dehradun,ISBT,0,3,Low,synthetic-expansion
+2014,1,Dehradun,Mussoorie Diversion,0,2,Moderate,synthetic-expansion
+2010,2,Dehradun,Dalanwala,30.5,3,Low,synthetic-expansion
+2016,7,Dehradun,Suddhowala,45.6,0,Low,synthetic-expansion
+2023,4,Dehradun,Prem Nagar,35.3,3,High,synthetic-expansion
+2003,2,Dehradun,Rajpur Road,73.5,3,High,synthetic-expansion
+2002,5,Dehradun,Mussoorie Diversion,0,0,High,synthetic-expansion
+2025,10,Dehradun,Ballupur,0,0,Moderate,synthetic-expansion
+2014,10,Dehradun,Bidholi,4.5,3,Moderate,synthetic-expansion
+2018,4,Dehradun,Rajpur Road,40.5,2,Low,synthetic-expansion
+2020,11,Dehradun,Mussoorie Diversion,20.1,0,High,synthetic-expansion
+2014,12,Dehradun,Prem Nagar,0,2,Low,synthetic-expansion
+2004,11,Dehradun,Sahastradhara,95.7,0,High,synthetic-expansion
+2007,10,Dehradun,Kandoli,31.3,0,Low,synthetic-expansion
+2017,3,Dehradun,Rishikesh,0,2,Moderate,synthetic-expansion
+2003,4,Dehradun,Doiwala,82.7,0,High,synthetic-expansion
+2001,12,Dehradun,Mussoorie Diversion,59.1,0,Low,synthetic-expansion
+2009,6,Dehradun,Bidholi,0,1,Moderate,synthetic-expansion
+2006,12,Dehradun,Vikas Nagar,26.6,2,High,synthetic-expansion
+2025,9,Dehradun,Rishikesh,38.5,1,Moderate,synthetic-expansion
+2024,7,Dehradun,Clement Town,90.7,2,High,synthetic-expansion
+2023,10,Dehradun,Sahastradhara,12.7,1,Low,synthetic-expansion
+2011,4,Dehradun,Bidholi,4.1,2,Moderate,synthetic-expansion
+2002,6,Dehradun,Clock Tower,0,3,High,synthetic-expansion
+2007,2,Dehradun,Mussoorie Diversion,75.5,1,High,synthetic-expansion
+2015,10,Dehradun,Ballupur,0,2,Moderate,synthetic-expansion
+2025,2,Dehradun,Suddhowala,0,0,High,synthetic-expansion
+2004,9,Dehradun,Rajpur Road,45.2,3,Moderate,synthetic-expansion
+2005,8,Dehradun,Prem Nagar,109.7,3,High,synthetic-expansion
+2012,7,Dehradun,Prem Nagar,30.5,2,Low,synthetic-expansion
+2009,3,Dehradun,Kandoli,0,0,High,synthetic-expansion
+2021,7,Dehradun,Kandoli,99.0,0,Low,synthetic-expansion
+2019,12,Dehradun,Vikas Nagar,60.5,1,Moderate,synthetic-expansion
+2017,11,Dehradun,Clock Tower,11.8,3,Moderate,synthetic-expansion
+2001,6,Dehradun,Suddhowala,87.1,0,Low,synthetic-expansion
+2015,4,Dehradun,Prem Nagar,37.6,2,Low,synthetic-expansion

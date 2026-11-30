@@ -1,0 +1,1201 @@
+Origin,Destination,Distance_km,Road_Condition,Risk_Factor,Max_Vehicle_Capacity,Record_Type
+Suddhowala,Raipur,16.15,Open,0.18,12,synthetic-expansion
+Bidholi,Rishikesh,10.46,Open,0.31,12,synthetic-expansion
+Vikas Nagar,Clock Tower,19.54,Open,0.92,4,synthetic-expansion
+ISBT,Kandoli,2.61,Blocked,0.26,2,synthetic-expansion
+Doiwala,Dalanwala,1.22,Open,0.01,12,synthetic-expansion
+Vikas Nagar,Raipur,10.2,Open,0.74,12,synthetic-expansion
+Clock Tower,Rishikesh,19.66,Open,0.69,12,synthetic-expansion
+Clock Tower,Bidholi,3.7,Open,0.11,2,synthetic-expansion
+ISBT,Doiwala,1.42,Open,0.15,4,synthetic-expansion
+Doiwala,Rishikesh,15.32,Damaged,0.19,8,synthetic-expansion
+Vikas Nagar,Kandoli,11.8,Open,0.17,4,synthetic-expansion
+Vikas Nagar,Rajpur Road,11.74,Damaged,0.59,4,synthetic-expansion
+Clock Tower,Rishikesh,20.04,Open,0.33,2,synthetic-expansion
+Doiwala,ISBT,20.49,Damaged,0.6,20,synthetic-expansion
+Clock Tower,Prem Nagar,12.11,Open,0.59,20,synthetic-expansion
+Rishikesh,Suddhowala,17.37,Open,0.42,8,synthetic-expansion
+Kandoli,Clement Town,21.51,Open,0.47,12,synthetic-expansion
+Raipur,Rajpur Road,16.98,Open,0.29,4,synthetic-expansion
+Rishikesh,Ballupur,10.96,Open,0.59,8,synthetic-expansion
+Vikas Nagar,Kandoli,21.29,Damaged,0.39,12,synthetic-expansion
+Raipur,Sahastradhara,11.76,Blocked,0.16,4,synthetic-expansion
+Clock Tower,Raipur,18.18,Open,0.13,4,synthetic-expansion
+Ballupur,Clock Tower,12.22,Damaged,0.94,12,synthetic-expansion
+Clock Tower,Suddhowala,5.66,Open,0.02,8,synthetic-expansion
+Raipur,Mussoorie Diversion,4.48,Damaged,0.89,2,synthetic-expansion
+Kandoli,Ballupur,10.79,Open,0.12,4,synthetic-expansion
+Rishikesh,Clement Town,23.85,Damaged,0.77,20,synthetic-expansion
+Dalanwala,Vikas Nagar,4.31,Open,0.52,2,synthetic-expansion
+Bidholi,Vikas Nagar,22.75,Damaged,0.96,2,synthetic-expansion
+Suddhowala,Sahastradhara,14.97,Damaged,0.95,20,synthetic-expansion
+Bidholi,Dalanwala,3.25,Open,0.87,8,synthetic-expansion
+Ballupur,Raipur,7.58,Open,0.51,2,synthetic-expansion
+Clement Town,Mussoorie Diversion,9.24,Damaged,0.12,4,synthetic-expansion
+Vikas Nagar,ISBT,18.65,Open,0.83,12,synthetic-expansion
+Mussoorie Diversion,Clement Town,12.52,Open,0.37,12,synthetic-expansion
+Raipur,Mussoorie Diversion,16.23,Open,0.75,12,synthetic-expansion
+Rajpur Road,Kandoli,19.4,Open,0.41,12,synthetic-expansion
+Raipur,Prem Nagar,11.07,Damaged,0.72,20,synthetic-expansion
+Kandoli,Bidholi,8.65,Open,0.77,12,synthetic-expansion
+Bidholi,ISBT,18.41,Open,0.64,20,synthetic-expansion
+Bidholi,Mussoorie Diversion,23.54,Damaged,0.88,8,synthetic-expansion
+Doiwala,ISBT,21.35,Open,0.87,8,synthetic-expansion
+Raipur,Prem Nagar,19.99,Damaged,0.61,4,synthetic-expansion
+Sahastradhara,Rajpur Road,15.74,Damaged,0.62,20,synthetic-expansion
+Vikas Nagar,Raipur,8.81,Damaged,0.65,4,synthetic-expansion
+Clock Tower,Bidholi,1.66,Open,0.73,4,synthetic-expansion
+Clock Tower,Suddhowala,2.95,Open,0.52,4,synthetic-expansion
+Prem Nagar,Rishikesh,21.46,Open,0.26,8,synthetic-expansion
+Doiwala,Dalanwala,3.36,Open,0.37,20,synthetic-expansion
+Raipur,Bidholi,1.91,Open,0.12,8,synthetic-expansion
+Prem Nagar,Rajpur Road,8.66,Open,0.75,20,synthetic-expansion
+Rajpur Road,Ballupur,7.74,Open,0.82,20,synthetic-expansion
+Clement Town,Raipur,9.56,Damaged,0.11,20,synthetic-expansion
+ISBT,Doiwala,18.86,Open,0.15,12,synthetic-expansion
+Doiwala,Bidholi,2.94,Open,0.13,4,synthetic-expansion
+Vikas Nagar,Bidholi,9.37,Open,0.59,20,synthetic-expansion
+Sahastradhara,Doiwala,6.92,Open,0.42,12,synthetic-expansion
+Rishikesh,Raipur,23.38,Damaged,0.14,4,synthetic-expansion
+Rishikesh,Raipur,11.42,Blocked,0.51,20,synthetic-expansion
+Suddhowala,Raipur,5.73,Open,0.75,20,synthetic-expansion
+Raipur,Vikas Nagar,22.88,Open,0.41,2,synthetic-expansion
+Raipur,Clock Tower,7.52,Open,0.12,8,synthetic-expansion
+Raipur,Clement Town,7.62,Open,0.14,20,synthetic-expansion
+Doiwala,Prem Nagar,22.53,Open,0.28,4,synthetic-expansion
+Rishikesh,Prem Nagar,3.64,Open,0.87,12,synthetic-expansion
+Rishikesh,Clock Tower,7.99,Open,0.34,12,synthetic-expansion
+Rishikesh,Doiwala,17.5,Open,0.76,20,synthetic-expansion
+Vikas Nagar,Sahastradhara,11.24,Open,0.87,8,synthetic-expansion
+Kandoli,Sahastradhara,15.29,Open,0.39,12,synthetic-expansion
+Mussoorie Diversion,Dalanwala,1.86,Open,0.44,8,synthetic-expansion
+Kandoli,Doiwala,4.64,Open,0.63,8,synthetic-expansion
+Suddhowala,Mussoorie Diversion,13.78,Open,0.62,20,synthetic-expansion
+Bidholi,Clock Tower,12.9,Damaged,0.5,2,synthetic-expansion
+Suddhowala,Mussoorie Diversion,22.52,Open,0.02,4,synthetic-expansion
+Rajpur Road,Doiwala,17.17,Damaged,0.44,20,synthetic-expansion
+Mussoorie Diversion,ISBT,14.46,Open,0.93,8,synthetic-expansion
+Doiwala,Kandoli,10.43,Damaged,0.32,8,synthetic-expansion
+Kandoli,Bidholi,23.53,Open,0.29,4,synthetic-expansion
+Dalanwala,Sahastradhara,2.88,Open,0.41,4,synthetic-expansion
+Bidholi,Clock Tower,23.1,Open,0.71,8,synthetic-expansion
+Sahastradhara,Bidholi,8.22,Open,0.32,12,synthetic-expansion
+Suddhowala,Prem Nagar,5.5,Damaged,0.59,12,synthetic-expansion
+Sahastradhara,Bidholi,7.05,Open,0.55,2,synthetic-expansion
+Rishikesh,Prem Nagar,10.25,Open,0.89,8,synthetic-expansion
+Suddhowala,Rishikesh,18.5,Open,0.13,20,synthetic-expansion
+Doiwala,Rajpur Road,2.75,Open,0.2,4,synthetic-expansion
+Raipur,Dalanwala,23.66,Damaged,0.54,12,synthetic-expansion
+Vikas Nagar,Prem Nagar,0.82,Open,0.83,8,synthetic-expansion
+Ballupur,Prem Nagar,2.2,Damaged,0.27,8,synthetic-expansion
+Sahastradhara,Ballupur,20.34,Open,0.84,8,synthetic-expansion
+Bidholi,Kandoli,17.95,Open,0.3,12,synthetic-expansion
+Suddhowala,Doiwala,4.04,Open,0.28,12,synthetic-expansion
+ISBT,Clock Tower,12.51,Damaged,0.88,8,synthetic-expansion
+Dalanwala,Sahastradhara,17.22,Open,0.66,8,synthetic-expansion
+Mussoorie Diversion,Suddhowala,11.47,Open,0.02,4,synthetic-expansion
+Prem Nagar,Clock Tower,11.86,Damaged,0.67,12,synthetic-expansion
+Rishikesh,Sahastradhara,9.91,Open,0.88,2,synthetic-expansion
+Prem Nagar,Vikas Nagar,20.1,Open,0.67,8,synthetic-expansion
+Sahastradhara,Doiwala,14.75,Open,0.84,2,synthetic-expansion
+Suddhowala,Rajpur Road,9.4,Open,0.01,2,synthetic-expansion
+Dalanwala,Mussoorie Diversion,22.18,Open,0.09,20,synthetic-expansion
+Clock Tower,Sahastradhara,17.45,Open,0.49,8,synthetic-expansion
+Bidholi,Clement Town,12.23,Open,0.61,2,synthetic-expansion
+ISBT,Doiwala,15.61,Open,0.28,20,synthetic-expansion
+Rishikesh,Kandoli,13.6,Open,0.57,20,synthetic-expansion
+Ballupur,Bidholi,14.45,Damaged,0.13,20,synthetic-expansion
+Rajpur Road,Vikas Nagar,12.94,Damaged,0.19,2,synthetic-expansion
+Dalanwala,Mussoorie Diversion,13.79,Open,0.94,2,synthetic-expansion
+Mussoorie Diversion,ISBT,20.39,Open,0.12,20,synthetic-expansion
+Vikas Nagar,Rajpur Road,9.19,Damaged,0.88,4,synthetic-expansion
+Bidholi,Clement Town,22.11,Open,0.32,12,synthetic-expansion
+ISBT,Ballupur,2.7,Open,0.03,4,synthetic-expansion
+Doiwala,Bidholi,22.07,Open,0.33,2,synthetic-expansion
+Suddhowala,Prem Nagar,11.94,Damaged,0.59,8,synthetic-expansion
+Dalanwala,Suddhowala,3.3,Open,0.34,2,synthetic-expansion
+Mussoorie Diversion,Dalanwala,19.22,Blocked,0.78,20,synthetic-expansion
+Vikas Nagar,Sahastradhara,3.02,Open,0.12,2,synthetic-expansion
+Bidholi,ISBT,8.07,Damaged,0.07,4,synthetic-expansion
+Bidholi,Vikas Nagar,19.42,Open,0.61,12,synthetic-expansion
+Kandoli,Bidholi,16.52,Open,0.29,12,synthetic-expansion
+Sahastradhara,Bidholi,15.12,Open,0.86,20,synthetic-expansion
+Prem Nagar,Rajpur Road,9.71,Damaged,0.88,20,synthetic-expansion
+Suddhowala,Ballupur,15.9,Open,0.03,20,synthetic-expansion
+Mussoorie Diversion,Clock Tower,5.27,Open,0.6,2,synthetic-expansion
+ISBT,Vikas Nagar,14.1,Open,0.26,12,synthetic-expansion
+Rishikesh,Raipur,15.2,Open,0.14,2,synthetic-expansion
+Bidholi,Kandoli,8.03,Open,0.96,8,synthetic-expansion
+Clock Tower,Rishikesh,21.34,Damaged,0.15,8,synthetic-expansion
+Mussoorie Diversion,Clement Town,9.36,Open,0.59,4,synthetic-expansion
+Bidholi,Suddhowala,12.56,Damaged,0.86,12,synthetic-expansion
+Raipur,Suddhowala,23.46,Open,0.2,2,synthetic-expansion
+Mussoorie Diversion,Suddhowala,16.29,Open,0.98,20,synthetic-expansion
+Mussoorie Diversion,Doiwala,14.22,Blocked,0.62,12,synthetic-expansion
+Mussoorie Diversion,Kandoli,3.23,Damaged,0.91,12,synthetic-expansion
+Rajpur Road,Vikas Nagar,0.89,Open,0.23,20,synthetic-expansion
+ISBT,Suddhowala,11.95,Damaged,0.81,12,synthetic-expansion
+ISBT,Rishikesh,5.07,Blocked,0.36,2,synthetic-expansion
+Raipur,Prem Nagar,13.67,Open,0.44,20,synthetic-expansion
+Raipur,Prem Nagar,23.43,Open,0.28,4,synthetic-expansion
+Dalanwala,Raipur,4.84,Damaged,0.25,4,synthetic-expansion
+Prem Nagar,Kandoli,20.35,Damaged,0.02,4,synthetic-expansion
+Sahastradhara,Mussoorie Diversion,19.07,Open,0.94,8,synthetic-expansion
+Vikas Nagar,Suddhowala,9.38,Open,0.17,20,synthetic-expansion
+Doiwala,Vikas Nagar,17.29,Open,0.88,4,synthetic-expansion
+ISBT,Suddhowala,13.16,Open,0.32,12,synthetic-expansion
+Rajpur Road,Vikas Nagar,1.87,Open,0.19,20,synthetic-expansion
+Clock Tower,Sahastradhara,4.25,Open,0.63,8,synthetic-expansion
+Clement Town,Doiwala,12.59,Open,0.49,2,synthetic-expansion
+Rishikesh,Sahastradhara,16.19,Open,0.51,20,synthetic-expansion
+Raipur,Rajpur Road,12.84,Open,0.71,20,synthetic-expansion
+Rishikesh,Raipur,22.97,Open,0.58,20,synthetic-expansion
+Bidholi,Suddhowala,5.89,Open,0.86,12,synthetic-expansion
+ISBT,Clement Town,10.66,Open,0.16,8,synthetic-expansion
+Dalanwala,Rishikesh,2.77,Damaged,0.3,20,synthetic-expansion
+Raipur,Suddhowala,14.35,Open,0.62,12,synthetic-expansion
+Vikas Nagar,Rajpur Road,10.83,Open,0.5,8,synthetic-expansion
+Sahastradhara,Prem Nagar,4.97,Open,0.65,8,synthetic-expansion
+Kandoli,Clement Town,20.35,Open,0.64,8,synthetic-expansion
+Rajpur Road,Bidholi,3.55,Open,0.55,8,synthetic-expansion
+ISBT,Mussoorie Diversion,8.44,Open,0.82,8,synthetic-expansion
+ISBT,Raipur,14.81,Open,0.85,20,synthetic-expansion
+Dalanwala,Prem Nagar,18.67,Open,0.35,12,synthetic-expansion
+Sahastradhara,Doiwala,14.25,Open,0.47,20,synthetic-expansion
+Clement Town,Doiwala,10.02,Open,0.75,12,synthetic-expansion
+Rajpur Road,Dalanwala,14.42,Open,0.47,12,synthetic-expansion
+Mussoorie Diversion,Sahastradhara,2.79,Damaged,0.43,12,synthetic-expansion
+ISBT,Rajpur Road,11.24,Open,0.37,20,synthetic-expansion
+Clement Town,Rishikesh,22.69,Open,0.81,8,synthetic-expansion
+Mussoorie Diversion,Suddhowala,10.52,Open,0.4,20,synthetic-expansion
+Clock Tower,Ballupur,14.42,Open,0.03,4,synthetic-expansion
+Clement Town,Ballupur,13.98,Damaged,0.91,20,synthetic-expansion
+Sahastradhara,ISBT,5.54,Open,0.53,4,synthetic-expansion
+Rishikesh,Bidholi,8.43,Blocked,0.64,8,synthetic-expansion
+Kandoli,Rishikesh,3.22,Open,0.03,20,synthetic-expansion
+Rishikesh,Prem Nagar,5.13,Open,0.96,8,synthetic-expansion
+ISBT,Suddhowala,7.55,Open,0.45,8,synthetic-expansion
+Prem Nagar,Kandoli,8.38,Damaged,0.39,2,synthetic-expansion
+Clement Town,Dalanwala,10.51,Damaged,0.39,4,synthetic-expansion
+Clement Town,Doiwala,5.57,Open,0.71,12,synthetic-expansion
+Ballupur,Clock Tower,14.14,Open,0.2,12,synthetic-expansion
+Dalanwala,Suddhowala,0.97,Open,0.06,12,synthetic-expansion
+Rajpur Road,Dalanwala,8.43,Open,0.49,12,synthetic-expansion
+Bidholi,Raipur,2.91,Open,0.92,8,synthetic-expansion
+Clock Tower,ISBT,15.02,Damaged,0.18,4,synthetic-expansion
+Ballupur,Vikas Nagar,15.13,Open,0.38,4,synthetic-expansion
+Suddhowala,ISBT,17.01,Open,0.89,4,synthetic-expansion
+Dalanwala,Vikas Nagar,15.37,Open,0.92,4,synthetic-expansion
+Rishikesh,ISBT,23.82,Open,1.0,2,synthetic-expansion
+Suddhowala,Dalanwala,18.58,Open,0.45,8,synthetic-expansion
+ISBT,Dalanwala,1.84,Open,0.64,12,synthetic-expansion
+Sahastradhara,Ballupur,18.11,Damaged,0.4,2,synthetic-expansion
+Dalanwala,Bidholi,17.25,Open,0.67,12,synthetic-expansion
+Rishikesh,Rajpur Road,2.38,Open,0.24,12,synthetic-expansion
+Clement Town,Rajpur Road,19.83,Damaged,0.17,2,synthetic-expansion
+Suddhowala,Kandoli,7.62,Open,0.39,2,synthetic-expansion
+Prem Nagar,Mussoorie Diversion,7.14,Open,0.18,2,synthetic-expansion
+ISBT,Rajpur Road,16.96,Damaged,0.81,2,synthetic-expansion
+Sahastradhara,Raipur,7.95,Open,0.0,12,synthetic-expansion
+ISBT,Vikas Nagar,6.59,Damaged,0.2,2,synthetic-expansion
+Doiwala,Prem Nagar,23.75,Open,0.19,2,synthetic-expansion
+Rajpur Road,Vikas Nagar,3.04,Damaged,0.66,4,synthetic-expansion
+Bidholi,ISBT,12.69,Damaged,0.32,4,synthetic-expansion
+ISBT,Vikas Nagar,13.37,Damaged,0.12,4,synthetic-expansion
+Suddhowala,Ballupur,8.3,Open,0.65,2,synthetic-expansion
+Sahastradhara,Suddhowala,11.44,Open,0.82,20,synthetic-expansion
+Raipur,Prem Nagar,2.36,Open,0.3,20,synthetic-expansion
+Rishikesh,Bidholi,17.33,Damaged,0.92,20,synthetic-expansion
+Ballupur,Clement Town,23.05,Open,0.98,12,synthetic-expansion
+Clement Town,Ballupur,4.87,Damaged,0.69,12,synthetic-expansion
+Kandoli,Ballupur,1.21,Damaged,0.45,20,synthetic-expansion
+Rajpur Road,Dalanwala,14.43,Blocked,0.23,20,synthetic-expansion
+Suddhowala,Clement Town,6.28,Open,0.24,2,synthetic-expansion
+Bidholi,Kandoli,9.49,Open,0.15,4,synthetic-expansion
+Bidholi,Suddhowala,22.22,Open,0.95,8,synthetic-expansion
+Clement Town,Rishikesh,8.17,Damaged,0.04,12,synthetic-expansion
+Clock Tower,Sahastradhara,1.35,Damaged,0.33,4,synthetic-expansion
+ISBT,Dalanwala,2.05,Damaged,0.99,4,synthetic-expansion
+Sahastradhara,Dalanwala,8.26,Open,0.01,12,synthetic-expansion
+Kandoli,Suddhowala,2.01,Blocked,0.94,4,synthetic-expansion
+Kandoli,Rishikesh,14.55,Damaged,0.93,4,synthetic-expansion
+Kandoli,ISBT,17.62,Open,0.72,4,synthetic-expansion
+Doiwala,Kandoli,14.86,Open,0.58,4,synthetic-expansion
+Dalanwala,Doiwala,18.93,Open,0.97,12,synthetic-expansion
+Sahastradhara,Kandoli,11.72,Open,0.61,12,synthetic-expansion
+Clement Town,Doiwala,22.93,Open,0.76,12,synthetic-expansion
+Kandoli,Sahastradhara,21.83,Open,0.54,20,synthetic-expansion
+Ballupur,Clement Town,9.63,Open,0.28,20,synthetic-expansion
+Rishikesh,Bidholi,8.53,Open,0.2,4,synthetic-expansion
+Prem Nagar,Rishikesh,20.79,Damaged,0.37,12,synthetic-expansion
+Doiwala,ISBT,23.32,Open,0.49,20,synthetic-expansion
+Kandoli,ISBT,21.33,Blocked,0.12,20,synthetic-expansion
+Ballupur,Suddhowala,18.5,Blocked,0.77,8,synthetic-expansion
+Rishikesh,Mussoorie Diversion,16.77,Open,0.65,12,synthetic-expansion
+Rajpur Road,Suddhowala,11.88,Damaged,0.36,2,synthetic-expansion
+Clement Town,Rishikesh,14.85,Blocked,0.15,4,synthetic-expansion
+Ballupur,Prem Nagar,3.51,Open,0.71,12,synthetic-expansion
+Sahastradhara,Raipur,14.4,Damaged,0.52,4,synthetic-expansion
+Doiwala,Kandoli,20.05,Open,0.3,20,synthetic-expansion
+Sahastradhara,Clock Tower,7.95,Open,0.88,2,synthetic-expansion
+Suddhowala,Mussoorie Diversion,14.08,Damaged,0.81,8,synthetic-expansion
+ISBT,Vikas Nagar,18.16,Open,0.01,4,synthetic-expansion
+Rishikesh,Prem Nagar,3.05,Damaged,0.42,12,synthetic-expansion
+Clock Tower,Raipur,10.8,Open,0.19,4,synthetic-expansion
+ISBT,Rajpur Road,5.02,Blocked,0.45,4,synthetic-expansion
+Ballupur,Suddhowala,2.17,Open,0.76,8,synthetic-expansion
+Doiwala,Rajpur Road,15.34,Open,0.87,4,synthetic-expansion
+Kandoli,Clement Town,2.79,Open,0.06,2,synthetic-expansion
+Rajpur Road,Rishikesh,12.06,Damaged,0.01,8,synthetic-expansion
+Prem Nagar,Mussoorie Diversion,14.31,Blocked,0.1,20,synthetic-expansion
+Prem Nagar,ISBT,14.79,Blocked,0.76,12,synthetic-expansion
+Rishikesh,Sahastradhara,8.62,Open,0.37,8,synthetic-expansion
+Mussoorie Diversion,Doiwala,6.36,Open,0.4,20,synthetic-expansion
+Bidholi,Ballupur,21.06,Damaged,0.0,12,synthetic-expansion
+Clement Town,Prem Nagar,14.76,Damaged,0.28,4,synthetic-expansion
+Raipur,Rajpur Road,15.15,Open,0.48,12,synthetic-expansion
+ISBT,Prem Nagar,23.68,Blocked,0.81,2,synthetic-expansion
+Raipur,Doiwala,1.86,Damaged,0.33,12,synthetic-expansion
+Rajpur Road,Clock Tower,12.04,Damaged,0.79,8,synthetic-expansion
+Doiwala,Vikas Nagar,22.64,Open,0.66,2,synthetic-expansion
+Sahastradhara,Clement Town,14.89,Open,0.87,20,synthetic-expansion
+Bidholi,Kandoli,12.35,Open,0.83,20,synthetic-expansion
+Vikas Nagar,Kandoli,21.6,Blocked,0.48,20,synthetic-expansion
+Rajpur Road,Suddhowala,5.71,Damaged,0.66,2,synthetic-expansion
+Suddhowala,ISBT,23.85,Open,0.93,8,synthetic-expansion
+Sahastradhara,Rishikesh,7.3,Open,0.67,2,synthetic-expansion
+Clement Town,Vikas Nagar,13.2,Damaged,0.09,8,synthetic-expansion
+Rajpur Road,Vikas Nagar,14.16,Damaged,0.06,8,synthetic-expansion
+Sahastradhara,Vikas Nagar,17.44,Damaged,0.38,20,synthetic-expansion
+Doiwala,Sahastradhara,6.21,Open,0.29,2,synthetic-expansion
+Kandoli,Ballupur,17.98,Damaged,0.74,2,synthetic-expansion
+Raipur,Kandoli,20.6,Blocked,0.58,2,synthetic-expansion
+Clock Tower,Prem Nagar,14.49,Open,0.39,12,synthetic-expansion
+Mussoorie Diversion,Sahastradhara,9.27,Open,0.8,20,synthetic-expansion
+Rajpur Road,Bidholi,9.97,Open,0.46,4,synthetic-expansion
+Clock Tower,Doiwala,5.88,Open,0.15,8,synthetic-expansion
+Clement Town,Raipur,16.24,Damaged,0.7,20,synthetic-expansion
+Mussoorie Diversion,Clement Town,12.46,Open,0.27,20,synthetic-expansion
+Rishikesh,Mussoorie Diversion,20.03,Open,0.7,12,synthetic-expansion
+Bidholi,Sahastradhara,8.53,Damaged,0.21,4,synthetic-expansion
+Bidholi,Vikas Nagar,20.88,Open,0.49,12,synthetic-expansion
+Clock Tower,Doiwala,16.09,Damaged,0.99,20,synthetic-expansion
+Sahastradhara,Ballupur,10.6,Open,0.35,12,synthetic-expansion
+Sahastradhara,Bidholi,13.05,Open,0.7,4,synthetic-expansion
+Sahastradhara,Bidholi,3.84,Damaged,0.58,2,synthetic-expansion
+Clock Tower,Rajpur Road,15.99,Open,0.44,12,synthetic-expansion
+Clock Tower,Vikas Nagar,4.16,Open,0.75,2,synthetic-expansion
+Raipur,Rishikesh,20.66,Open,0.79,4,synthetic-expansion
+Sahastradhara,ISBT,16.56,Open,0.06,8,synthetic-expansion
+Rishikesh,Kandoli,22.73,Open,0.52,8,synthetic-expansion
+Doiwala,Kandoli,15.35,Open,0.03,4,synthetic-expansion
+Sahastradhara,Rajpur Road,7.82,Open,0.17,12,synthetic-expansion
+Kandoli,Sahastradhara,11.56,Damaged,0.38,12,synthetic-expansion
+Raipur,Prem Nagar,3.58,Open,0.49,20,synthetic-expansion
+Rajpur Road,Prem Nagar,14.41,Blocked,0.48,2,synthetic-expansion
+Ballupur,ISBT,12.03,Open,0.43,20,synthetic-expansion
+Clement Town,Bidholi,8.35,Open,0.86,20,synthetic-expansion
+Ballupur,ISBT,19.66,Open,0.56,20,synthetic-expansion
+Rishikesh,Bidholi,12.84,Open,0.71,2,synthetic-expansion
+ISBT,Mussoorie Diversion,21.62,Open,0.6,4,synthetic-expansion
+Prem Nagar,Dalanwala,11.18,Open,0.04,20,synthetic-expansion
+ISBT,Mussoorie Diversion,4.54,Open,0.85,2,synthetic-expansion
+Kandoli,Bidholi,12.54,Open,0.54,12,synthetic-expansion
+Prem Nagar,Suddhowala,7.77,Blocked,0.52,8,synthetic-expansion
+Vikas Nagar,Kandoli,14.19,Open,0.52,8,synthetic-expansion
+ISBT,Raipur,3.1,Damaged,0.24,4,synthetic-expansion
+Clement Town,Rishikesh,20.66,Open,0.13,20,synthetic-expansion
+ISBT,Clock Tower,9.13,Open,0.62,2,synthetic-expansion
+Dalanwala,Clement Town,9.66,Damaged,0.4,2,synthetic-expansion
+Dalanwala,Mussoorie Diversion,10.67,Open,0.54,2,synthetic-expansion
+Dalanwala,Mussoorie Diversion,16.97,Open,0.37,20,synthetic-expansion
+Ballupur,ISBT,19.86,Open,0.79,12,synthetic-expansion
+Prem Nagar,Clock Tower,6.54,Open,0.53,20,synthetic-expansion
+Doiwala,Bidholi,8.44,Open,0.91,8,synthetic-expansion
+Clement Town,Doiwala,19.32,Open,0.1,4,synthetic-expansion
+Sahastradhara,Bidholi,18.96,Open,0.53,8,synthetic-expansion
+Rishikesh,Bidholi,13.07,Open,0.87,20,synthetic-expansion
+Dalanwala,Clock Tower,3.1,Open,0.32,12,synthetic-expansion
+Ballupur,Rishikesh,19.5,Open,0.79,20,synthetic-expansion
+Sahastradhara,Rajpur Road,14.54,Open,0.69,4,synthetic-expansion
+Clement Town,Kandoli,9.59,Damaged,0.05,8,synthetic-expansion
+Rajpur Road,Mussoorie Diversion,14.92,Open,0.18,8,synthetic-expansion
+Vikas Nagar,Dalanwala,7.45,Blocked,0.52,4,synthetic-expansion
+Clock Tower,Mussoorie Diversion,20.7,Blocked,0.41,8,synthetic-expansion
+Kandoli,Mussoorie Diversion,2.64,Damaged,0.94,4,synthetic-expansion
+Bidholi,Rishikesh,18.05,Open,0.49,2,synthetic-expansion
+Doiwala,Mussoorie Diversion,12.6,Damaged,0.48,20,synthetic-expansion
+Suddhowala,ISBT,1.12,Open,0.83,2,synthetic-expansion
+Doiwala,Raipur,13.2,Open,0.99,20,synthetic-expansion
+Bidholi,Clock Tower,11.21,Open,0.93,20,synthetic-expansion
+Rajpur Road,Kandoli,2.54,Damaged,0.51,2,synthetic-expansion
+Doiwala,Rajpur Road,9.59,Open,0.11,4,synthetic-expansion
+Suddhowala,Clement Town,7.74,Open,0.21,20,synthetic-expansion
+Sahastradhara,Suddhowala,22.21,Damaged,0.96,20,synthetic-expansion
+Bidholi,Vikas Nagar,11.54,Open,0.49,8,synthetic-expansion
+Prem Nagar,Clock Tower,11.48,Open,0.11,8,synthetic-expansion
+Ballupur,ISBT,9.03,Open,0.49,2,synthetic-expansion
+Clement Town,ISBT,3.67,Open,0.16,8,synthetic-expansion
+Rajpur Road,Rishikesh,9.97,Open,0.43,4,synthetic-expansion
+Dalanwala,Bidholi,23.75,Open,0.44,4,synthetic-expansion
+Raipur,Rishikesh,10.87,Open,0.87,4,synthetic-expansion
+Suddhowala,Rishikesh,7.41,Open,0.42,8,synthetic-expansion
+Bidholi,Kandoli,16.26,Blocked,0.96,8,synthetic-expansion
+Suddhowala,ISBT,12.15,Open,0.68,4,synthetic-expansion
+Mussoorie Diversion,Sahastradhara,18.53,Damaged,0.5,12,synthetic-expansion
+Clement Town,Bidholi,23.02,Damaged,0.13,8,synthetic-expansion
+Prem Nagar,Sahastradhara,16.68,Open,0.83,12,synthetic-expansion
+Prem Nagar,ISBT,11.94,Open,0.08,12,synthetic-expansion
+Rajpur Road,Clock Tower,4.34,Open,0.25,2,synthetic-expansion
+Dalanwala,Raipur,6.54,Damaged,0.2,2,synthetic-expansion
+Ballupur,Suddhowala,23.83,Open,0.63,4,synthetic-expansion
+Suddhowala,Kandoli,10.11,Open,0.19,4,synthetic-expansion
+Doiwala,Prem Nagar,15.1,Open,0.05,12,synthetic-expansion
+Clock Tower,Raipur,15.49,Open,0.34,12,synthetic-expansion
+Bidholi,Dalanwala,10.71,Open,0.11,8,synthetic-expansion
+Dalanwala,Ballupur,17.31,Open,0.9,4,synthetic-expansion
+Bidholi,Prem Nagar,2.01,Damaged,0.21,12,synthetic-expansion
+Dalanwala,Vikas Nagar,14.87,Open,0.25,12,synthetic-expansion
+Raipur,Ballupur,7.86,Open,0.01,20,synthetic-expansion
+Clement Town,Ballupur,9.17,Damaged,0.74,20,synthetic-expansion
+Raipur,Suddhowala,15.89,Open,0.38,2,synthetic-expansion
+Clement Town,Mussoorie Diversion,18.03,Open,0.59,4,synthetic-expansion
+ISBT,Raipur,11.14,Open,0.94,20,synthetic-expansion
+Mussoorie Diversion,Clement Town,17.63,Blocked,0.2,4,synthetic-expansion
+Bidholi,Kandoli,5.25,Open,0.25,20,synthetic-expansion
+Raipur,Vikas Nagar,9.29,Open,0.12,12,synthetic-expansion
+Kandoli,Rajpur Road,10.52,Damaged,0.5,2,synthetic-expansion
+Ballupur,Clock Tower,7.16,Blocked,0.29,20,synthetic-expansion
+Bidholi,Sahastradhara,23.36,Open,0.81,12,synthetic-expansion
+Kandoli,Rishikesh,10.96,Open,0.56,12,synthetic-expansion
+Sahastradhara,Clock Tower,7.1,Open,0.16,4,synthetic-expansion
+Prem Nagar,Vikas Nagar,22.34,Open,0.5,20,synthetic-expansion
+Dalanwala,Clement Town,20.58,Open,0.27,2,synthetic-expansion
+Ballupur,Suddhowala,1.86,Open,0.04,4,synthetic-expansion
+Dalanwala,Vikas Nagar,3.88,Damaged,0.05,4,synthetic-expansion
+ISBT,Dalanwala,3.5,Open,0.63,8,synthetic-expansion
+Mussoorie Diversion,Bidholi,22.76,Damaged,0.26,4,synthetic-expansion
+Doiwala,Vikas Nagar,14.99,Open,0.06,2,synthetic-expansion
+Raipur,Suddhowala,17.75,Open,0.26,2,synthetic-expansion
+Suddhowala,Raipur,18.1,Open,0.65,20,synthetic-expansion
+ISBT,Doiwala,11.06,Open,0.2,12,synthetic-expansion
+Clement Town,Rajpur Road,6.18,Damaged,0.37,12,synthetic-expansion
+Kandoli,Rajpur Road,5.01,Open,0.86,4,synthetic-expansion
+Rishikesh,Raipur,4.99,Open,0.31,4,synthetic-expansion
+Sahastradhara,Mussoorie Diversion,14.9,Open,0.07,4,synthetic-expansion
+Vikas Nagar,Rishikesh,15.77,Open,0.72,4,synthetic-expansion
+Prem Nagar,Clock Tower,3.11,Open,0.11,2,synthetic-expansion
+Bidholi,Kandoli,6.56,Open,0.14,20,synthetic-expansion
+Prem Nagar,Sahastradhara,23.22,Blocked,0.11,8,synthetic-expansion
+Kandoli,Suddhowala,4.03,Damaged,0.89,4,synthetic-expansion
+Clock Tower,Ballupur,11.91,Open,0.54,8,synthetic-expansion
+Suddhowala,Prem Nagar,19.94,Open,0.3,20,synthetic-expansion
+Doiwala,Kandoli,0.83,Open,0.23,12,synthetic-expansion
+Clement Town,Ballupur,16.0,Open,0.88,12,synthetic-expansion
+Suddhowala,Rajpur Road,4.73,Open,0.1,8,synthetic-expansion
+Raipur,Bidholi,15.08,Open,0.92,2,synthetic-expansion
+Bidholi,Clock Tower,4.31,Open,0.33,4,synthetic-expansion
+Doiwala,Kandoli,21.52,Open,0.62,8,synthetic-expansion
+Raipur,Vikas Nagar,3.21,Damaged,0.66,8,synthetic-expansion
+Kandoli,Sahastradhara,0.85,Damaged,0.15,4,synthetic-expansion
+Mussoorie Diversion,Kandoli,9.86,Damaged,0.79,12,synthetic-expansion
+Kandoli,Bidholi,14.21,Blocked,0.28,2,synthetic-expansion
+Mussoorie Diversion,Kandoli,5.02,Open,0.32,12,synthetic-expansion
+Rishikesh,Raipur,23.37,Open,0.64,4,synthetic-expansion
+Rajpur Road,ISBT,10.51,Open,0.53,20,synthetic-expansion
+Rajpur Road,ISBT,2.74,Open,0.53,4,synthetic-expansion
+Kandoli,Suddhowala,9.19,Open,0.85,8,synthetic-expansion
+Rishikesh,Kandoli,22.16,Open,0.35,4,synthetic-expansion
+Clock Tower,Rajpur Road,4.14,Damaged,0.97,12,synthetic-expansion
+Rajpur Road,Suddhowala,20.01,Open,0.14,4,synthetic-expansion
+Sahastradhara,Raipur,1.41,Blocked,0.37,2,synthetic-expansion
+Kandoli,Rajpur Road,20.23,Damaged,0.03,8,synthetic-expansion
+Clement Town,Bidholi,6.49,Open,0.83,12,synthetic-expansion
+Clement Town,Sahastradhara,5.03,Damaged,0.75,8,synthetic-expansion
+Rishikesh,ISBT,17.56,Open,0.64,2,synthetic-expansion
+Clock Tower,Bidholi,4.42,Damaged,0.03,4,synthetic-expansion
+Ballupur,Prem Nagar,10.0,Open,0.95,12,synthetic-expansion
+Dalanwala,Vikas Nagar,14.07,Open,0.23,4,synthetic-expansion
+Dalanwala,Bidholi,12.9,Blocked,0.13,4,synthetic-expansion
+Sahastradhara,Clock Tower,2.1,Open,0.82,20,synthetic-expansion
+Kandoli,Doiwala,16.86,Open,0.65,12,synthetic-expansion
+Sahastradhara,Kandoli,2.07,Open,0.42,8,synthetic-expansion
+Suddhowala,Bidholi,2.61,Open,0.85,2,synthetic-expansion
+Rajpur Road,Clement Town,4.58,Open,0.21,2,synthetic-expansion
+Clock Tower,Suddhowala,13.6,Open,0.03,8,synthetic-expansion
+Kandoli,Clock Tower,13.9,Open,0.79,2,synthetic-expansion
+Bidholi,Ballupur,2.96,Open,0.98,8,synthetic-expansion
+Sahastradhara,Dalanwala,5.32,Damaged,0.73,4,synthetic-expansion
+Suddhowala,Ballupur,10.25,Damaged,0.1,4,synthetic-expansion
+Prem Nagar,Clock Tower,19.27,Open,0.87,2,synthetic-expansion
+Clock Tower,Kandoli,4.32,Open,0.89,2,synthetic-expansion
+Rajpur Road,Vikas Nagar,5.8,Open,0.14,4,synthetic-expansion
+Mussoorie Diversion,Rajpur Road,19.02,Open,0.36,12,synthetic-expansion
+Bidholi,Vikas Nagar,17.34,Open,0.24,20,synthetic-expansion
+Kandoli,Rishikesh,13.95,Blocked,0.1,2,synthetic-expansion
+Clement Town,Sahastradhara,20.99,Open,0.97,2,synthetic-expansion
+Rishikesh,Bidholi,11.35,Open,0.3,2,synthetic-expansion
+Dalanwala,Clock Tower,9.23,Open,0.18,12,synthetic-expansion
+Dalanwala,Rajpur Road,23.5,Damaged,0.44,4,synthetic-expansion
+Suddhowala,Clock Tower,12.13,Open,0.29,12,synthetic-expansion
+Clement Town,Rajpur Road,9.31,Damaged,0.95,8,synthetic-expansion
+Kandoli,Mussoorie Diversion,10.39,Open,0.88,2,synthetic-expansion
+Bidholi,Raipur,19.14,Open,0.56,4,synthetic-expansion
+Suddhowala,Clement Town,9.52,Open,0.85,4,synthetic-expansion
+Sahastradhara,Doiwala,11.52,Open,0.47,20,synthetic-expansion
+Vikas Nagar,Bidholi,2.79,Damaged,0.92,12,synthetic-expansion
+Doiwala,Suddhowala,10.12,Open,0.34,20,synthetic-expansion
+Rishikesh,Suddhowala,17.09,Open,0.28,2,synthetic-expansion
+Clement Town,Rajpur Road,4.18,Open,0.57,20,synthetic-expansion
+Sahastradhara,Prem Nagar,22.53,Open,0.43,12,synthetic-expansion
+ISBT,Prem Nagar,5.71,Open,0.76,12,synthetic-expansion
+Dalanwala,Clement Town,15.55,Open,0.07,12,synthetic-expansion
+Kandoli,Clement Town,21.07,Open,0.42,4,synthetic-expansion
+Dalanwala,Kandoli,20.07,Open,0.9,8,synthetic-expansion
+Clock Tower,Kandoli,5.41,Blocked,0.48,20,synthetic-expansion
+Ballupur,Raipur,10.93,Damaged,0.57,2,synthetic-expansion
+ISBT,Bidholi,17.57,Open,0.14,8,synthetic-expansion
+Prem Nagar,Kandoli,21.6,Damaged,0.5,8,synthetic-expansion
+Suddhowala,Sahastradhara,23.3,Open,0.52,2,synthetic-expansion
+Vikas Nagar,Doiwala,20.69,Open,0.64,20,synthetic-expansion
+Suddhowala,Prem Nagar,5.87,Blocked,0.42,20,synthetic-expansion
+Ballupur,Clock Tower,9.56,Open,0.95,20,synthetic-expansion
+Prem Nagar,Ballupur,19.68,Open,0.9,20,synthetic-expansion
+Suddhowala,Raipur,12.38,Blocked,0.41,8,synthetic-expansion
+Raipur,Doiwala,13.39,Open,0.77,2,synthetic-expansion
+Ballupur,Rajpur Road,10.74,Open,0.59,20,synthetic-expansion
+Doiwala,ISBT,7.41,Open,0.68,8,synthetic-expansion
+Suddhowala,Bidholi,19.5,Open,0.65,20,synthetic-expansion
+Doiwala,Bidholi,12.32,Damaged,0.93,2,synthetic-expansion
+Vikas Nagar,Dalanwala,14.28,Open,0.29,12,synthetic-expansion
+ISBT,Suddhowala,18.82,Open,0.11,12,synthetic-expansion
+Suddhowala,Ballupur,23.25,Damaged,0.41,12,synthetic-expansion
+Prem Nagar,Ballupur,18.95,Open,0.27,8,synthetic-expansion
+Clock Tower,Doiwala,21.74,Damaged,0.67,2,synthetic-expansion
+Doiwala,Prem Nagar,1.16,Open,0.37,20,synthetic-expansion
+Mussoorie Diversion,Ballupur,4.75,Open,0.43,20,synthetic-expansion
+Sahastradhara,Suddhowala,15.1,Open,0.05,20,synthetic-expansion
+Doiwala,Kandoli,22.59,Open,0.73,12,synthetic-expansion
+Mussoorie Diversion,Dalanwala,4.48,Open,0.71,4,synthetic-expansion
+Suddhowala,Mussoorie Diversion,14.18,Open,0.76,8,synthetic-expansion
+Ballupur,Rishikesh,5.53,Open,0.44,20,synthetic-expansion
+Clement Town,Prem Nagar,15.14,Open,0.97,20,synthetic-expansion
+Sahastradhara,Prem Nagar,18.02,Open,0.45,8,synthetic-expansion
+Ballupur,Suddhowala,15.94,Open,0.19,4,synthetic-expansion
+Sahastradhara,Rishikesh,6.84,Open,0.08,4,synthetic-expansion
+Prem Nagar,Mussoorie Diversion,23.65,Damaged,0.11,20,synthetic-expansion
+Suddhowala,Bidholi,4.09,Open,0.18,2,synthetic-expansion
+Rishikesh,Doiwala,9.18,Damaged,0.39,12,synthetic-expansion
+Prem Nagar,ISBT,2.51,Blocked,0.08,12,synthetic-expansion
+Sahastradhara,Vikas Nagar,8.08,Damaged,0.81,4,synthetic-expansion
+Clock Tower,Prem Nagar,21.76,Open,0.63,2,synthetic-expansion
+Suddhowala,Ballupur,23.85,Open,0.61,20,synthetic-expansion
+Prem Nagar,Kandoli,12.9,Open,0.12,20,synthetic-expansion
+Prem Nagar,Dalanwala,1.33,Open,0.15,8,synthetic-expansion
+Suddhowala,Vikas Nagar,5.83,Open,0.22,4,synthetic-expansion
+Dalanwala,Clement Town,11.97,Blocked,0.35,20,synthetic-expansion
+Clock Tower,Rajpur Road,18.09,Open,0.51,12,synthetic-expansion
+ISBT,Clement Town,4.81,Open,0.89,8,synthetic-expansion
+Sahastradhara,Bidholi,14.34,Damaged,0.31,4,synthetic-expansion
+Rishikesh,ISBT,21.28,Open,0.75,8,synthetic-expansion
+Suddhowala,Clock Tower,9.69,Open,0.35,2,synthetic-expansion
+Vikas Nagar,Kandoli,21.44,Blocked,0.25,12,synthetic-expansion
+Clock Tower,Rishikesh,19.98,Open,0.97,8,synthetic-expansion
+Sahastradhara,Prem Nagar,3.46,Damaged,0.43,4,synthetic-expansion
+Raipur,Suddhowala,2.49,Open,0.37,8,synthetic-expansion
+Suddhowala,Prem Nagar,8.19,Open,0.33,12,synthetic-expansion
+Mussoorie Diversion,Vikas Nagar,6.2,Open,0.28,4,synthetic-expansion
+ISBT,Bidholi,13.81,Open,0.95,2,synthetic-expansion
+Doiwala,Mussoorie Diversion,18.34,Open,0.32,4,synthetic-expansion
+Bidholi,Sahastradhara,12.26,Open,0.27,2,synthetic-expansion
+Suddhowala,Rajpur Road,4.77,Open,0.38,20,synthetic-expansion
+Prem Nagar,Clement Town,1.21,Damaged,0.58,2,synthetic-expansion
+Vikas Nagar,Clement Town,3.84,Blocked,0.04,20,synthetic-expansion
+Bidholi,Ballupur,15.76,Open,0.1,12,synthetic-expansion
+Clock Tower,Clement Town,8.16,Open,0.08,8,synthetic-expansion
+Rishikesh,Clock Tower,1.89,Open,0.98,12,synthetic-expansion
+Suddhowala,Doiwala,9.47,Open,0.03,2,synthetic-expansion
+Prem Nagar,Kandoli,3.24,Open,0.69,12,synthetic-expansion
+Rajpur Road,Kandoli,2.84,Damaged,0.81,20,synthetic-expansion
+Prem Nagar,Vikas Nagar,16.77,Open,0.88,2,synthetic-expansion
+Suddhowala,Prem Nagar,22.77,Open,0.33,20,synthetic-expansion
+Sahastradhara,Clement Town,17.01,Damaged,0.58,2,synthetic-expansion
+Clement Town,Ballupur,20.8,Damaged,0.89,12,synthetic-expansion
+Vikas Nagar,Mussoorie Diversion,3.64,Open,0.58,12,synthetic-expansion
+Dalanwala,Ballupur,18.73,Open,0.09,8,synthetic-expansion
+Kandoli,Ballupur,13.76,Damaged,0.66,4,synthetic-expansion
+Kandoli,Bidholi,23.34,Open,0.01,4,synthetic-expansion
+Vikas Nagar,Doiwala,9.73,Open,0.34,20,synthetic-expansion
+Mussoorie Diversion,Sahastradhara,22.71,Open,0.66,20,synthetic-expansion
+Suddhowala,Vikas Nagar,3.82,Damaged,0.39,12,synthetic-expansion
+ISBT,Sahastradhara,10.08,Open,0.42,8,synthetic-expansion
+Suddhowala,Kandoli,11.49,Open,0.11,2,synthetic-expansion
+Vikas Nagar,Kandoli,6.99,Open,0.53,8,synthetic-expansion
+Dalanwala,Bidholi,22.3,Open,0.43,4,synthetic-expansion
+Sahastradhara,Dalanwala,10.8,Open,0.44,8,synthetic-expansion
+Suddhowala,Prem Nagar,15.85,Damaged,0.42,8,synthetic-expansion
+ISBT,Rishikesh,4.9,Open,0.61,20,synthetic-expansion
+Doiwala,Bidholi,16.6,Open,0.96,4,synthetic-expansion
+Suddhowala,Prem Nagar,21.57,Open,0.24,20,synthetic-expansion
+Suddhowala,Clement Town,6.05,Open,0.72,12,synthetic-expansion
+Sahastradhara,Bidholi,5.9,Damaged,0.69,12,synthetic-expansion
+ISBT,Kandoli,19.03,Open,0.29,20,synthetic-expansion
+Clock Tower,Raipur,0.87,Open,0.91,20,synthetic-expansion
+Rishikesh,Raipur,7.88,Damaged,0.24,8,synthetic-expansion
+Kandoli,Rishikesh,5.15,Damaged,0.14,2,synthetic-expansion
+Rishikesh,ISBT,8.55,Open,0.26,2,synthetic-expansion
+Ballupur,Mussoorie Diversion,18.44,Open,0.35,12,synthetic-expansion
+Prem Nagar,Rajpur Road,21.06,Open,0.05,2,synthetic-expansion
+Clock Tower,Doiwala,6.1,Open,0.75,2,synthetic-expansion
+Suddhowala,Clement Town,19.45,Open,0.49,8,synthetic-expansion
+Dalanwala,Mussoorie Diversion,12.09,Open,0.01,8,synthetic-expansion
+Clock Tower,Raipur,8.54,Open,0.66,20,synthetic-expansion
+Rishikesh,Bidholi,7.06,Open,0.64,4,synthetic-expansion
+Doiwala,Rishikesh,5.91,Blocked,0.36,2,synthetic-expansion
+Rajpur Road,Clock Tower,17.99,Blocked,0.36,2,synthetic-expansion
+ISBT,Vikas Nagar,22.95,Open,0.97,20,synthetic-expansion
+Vikas Nagar,Rishikesh,13.02,Open,0.68,8,synthetic-expansion
+Sahastradhara,Clock Tower,10.48,Blocked,0.31,2,synthetic-expansion
+Mussoorie Diversion,Doiwala,15.01,Open,0.46,8,synthetic-expansion
+Clock Tower,Bidholi,23.29,Open,0.69,12,synthetic-expansion
+Clement Town,Dalanwala,23.23,Open,0.66,8,synthetic-expansion
+Rishikesh,Clement Town,2.3,Open,0.45,4,synthetic-expansion
+Clock Tower,Doiwala,14.56,Open,0.31,12,synthetic-expansion
+Raipur,Mussoorie Diversion,20.15,Open,0.14,8,synthetic-expansion
+Clement Town,Bidholi,17.35,Open,0.73,12,synthetic-expansion
+Kandoli,Clement Town,5.88,Open,0.35,12,synthetic-expansion
+Doiwala,ISBT,23.23,Open,0.26,8,synthetic-expansion
+Clock Tower,Kandoli,13.88,Open,0.32,20,synthetic-expansion
+Clement Town,Mussoorie Diversion,18.61,Open,0.42,4,synthetic-expansion
+Clock Tower,Clement Town,2.79,Open,0.63,20,synthetic-expansion
+Ballupur,ISBT,18.95,Damaged,0.1,20,synthetic-expansion
+Vikas Nagar,Raipur,8.07,Damaged,0.71,12,synthetic-expansion
+Raipur,ISBT,11.62,Blocked,0.46,20,synthetic-expansion
+Prem Nagar,Sahastradhara,10.57,Damaged,0.62,8,synthetic-expansion
+Rajpur Road,Clock Tower,12.68,Open,0.54,20,synthetic-expansion
+Clock Tower,Prem Nagar,18.32,Open,0.4,2,synthetic-expansion
+Vikas Nagar,Sahastradhara,18.5,Open,0.84,2,synthetic-expansion
+Bidholi,Clement Town,20.05,Open,0.33,2,synthetic-expansion
+Clock Tower,Rishikesh,11.97,Open,0.06,20,synthetic-expansion
+Bidholi,Raipur,5.56,Open,0.74,12,synthetic-expansion
+Clement Town,Suddhowala,21.57,Open,0.15,8,synthetic-expansion
+Prem Nagar,Sahastradhara,12.05,Open,0.11,2,synthetic-expansion
+Clement Town,Clock Tower,21.21,Open,0.25,2,synthetic-expansion
+Rishikesh,Prem Nagar,20.12,Open,0.06,2,synthetic-expansion
+Clock Tower,ISBT,12.02,Open,0.23,20,synthetic-expansion
+Dalanwala,Doiwala,15.02,Open,0.66,2,synthetic-expansion
+Doiwala,Kandoli,15.56,Open,0.82,4,synthetic-expansion
+Ballupur,Dalanwala,18.01,Open,0.48,8,synthetic-expansion
+Clock Tower,Mussoorie Diversion,3.12,Open,0.37,8,synthetic-expansion
+Sahastradhara,ISBT,16.99,Open,0.42,12,synthetic-expansion
+Clement Town,Prem Nagar,7.38,Open,0.39,20,synthetic-expansion
+Clock Tower,Prem Nagar,15.77,Damaged,0.62,2,synthetic-expansion
+Raipur,Kandoli,11.66,Damaged,0.28,4,synthetic-expansion
+Raipur,Dalanwala,20.66,Open,0.35,20,synthetic-expansion
+Sahastradhara,Dalanwala,2.26,Open,0.35,20,synthetic-expansion
+Mussoorie Diversion,Rajpur Road,17.39,Damaged,0.28,8,synthetic-expansion
+Sahastradhara,Bidholi,22.05,Open,0.38,12,synthetic-expansion
+Ballupur,Clock Tower,17.24,Open,0.66,8,synthetic-expansion
+Clement Town,Raipur,8.32,Blocked,0.35,20,synthetic-expansion
+Sahastradhara,Bidholi,1.84,Damaged,0.16,2,synthetic-expansion
+Suddhowala,Rajpur Road,22.47,Open,0.76,4,synthetic-expansion
+Suddhowala,Vikas Nagar,21.23,Damaged,0.38,12,synthetic-expansion
+Kandoli,Prem Nagar,15.0,Open,0.85,2,synthetic-expansion
+Vikas Nagar,Sahastradhara,9.48,Open,0.03,4,synthetic-expansion
+Mussoorie Diversion,Bidholi,17.01,Open,0.99,20,synthetic-expansion
+ISBT,Suddhowala,6.66,Open,0.29,4,synthetic-expansion
+Ballupur,ISBT,19.68,Damaged,0.19,20,synthetic-expansion
+Prem Nagar,Mussoorie Diversion,23.07,Open,0.03,4,synthetic-expansion
+Prem Nagar,Ballupur,18.77,Open,0.86,8,synthetic-expansion
+Ballupur,Mussoorie Diversion,17.74,Damaged,0.64,12,synthetic-expansion
+ISBT,Doiwala,5.61,Damaged,0.5,8,synthetic-expansion
+Clement Town,Sahastradhara,2.36,Open,0.38,2,synthetic-expansion
+Kandoli,Rishikesh,18.95,Open,0.12,4,synthetic-expansion
+Bidholi,Clock Tower,13.34,Open,0.82,8,synthetic-expansion
+Dalanwala,ISBT,17.12,Open,0.87,8,synthetic-expansion
+Kandoli,Dalanwala,14.15,Damaged,0.93,20,synthetic-expansion
+Clock Tower,ISBT,15.15,Open,0.89,20,synthetic-expansion
+Rishikesh,Vikas Nagar,22.08,Open,0.03,8,synthetic-expansion
+Doiwala,Clement Town,5.45,Damaged,0.06,4,synthetic-expansion
+Mussoorie Diversion,Vikas Nagar,18.37,Damaged,0.06,12,synthetic-expansion
+Kandoli,Sahastradhara,22.79,Damaged,0.7,2,synthetic-expansion
+Raipur,Bidholi,22.84,Open,0.61,2,synthetic-expansion
+Rishikesh,Kandoli,7.08,Open,0.04,20,synthetic-expansion
+Rajpur Road,Mussoorie Diversion,8.93,Open,0.78,4,synthetic-expansion
+Prem Nagar,Vikas Nagar,2.08,Damaged,0.81,20,synthetic-expansion
+Sahastradhara,Mussoorie Diversion,16.66,Open,0.48,12,synthetic-expansion
+Sahastradhara,Raipur,3.71,Open,0.55,2,synthetic-expansion
+Vikas Nagar,Bidholi,21.61,Blocked,0.37,4,synthetic-expansion
+Mussoorie Diversion,ISBT,22.1,Open,0.09,2,synthetic-expansion
+Rajpur Road,ISBT,18.14,Damaged,0.79,20,synthetic-expansion
+Bidholi,Sahastradhara,1.15,Open,0.81,2,synthetic-expansion
+Bidholi,Kandoli,10.97,Open,0.31,20,synthetic-expansion
+Rajpur Road,Clement Town,3.81,Open,0.66,2,synthetic-expansion
+Kandoli,Clement Town,22.57,Open,0.71,8,synthetic-expansion
+Rajpur Road,Rishikesh,17.34,Blocked,0.78,8,synthetic-expansion
+Rajpur Road,Dalanwala,21.52,Open,0.54,2,synthetic-expansion
+Bidholi,Ballupur,21.69,Open,0.62,8,synthetic-expansion
+Kandoli,Suddhowala,21.96,Damaged,0.52,8,synthetic-expansion
+ISBT,Bidholi,9.44,Damaged,0.14,4,synthetic-expansion
+Vikas Nagar,Mussoorie Diversion,18.53,Blocked,0.02,2,synthetic-expansion
+Dalanwala,Clement Town,14.45,Open,0.97,2,synthetic-expansion
+Dalanwala,Doiwala,14.95,Open,0.86,12,synthetic-expansion
+Vikas Nagar,Prem Nagar,6.01,Open,0.66,20,synthetic-expansion
+Bidholi,Mussoorie Diversion,7.88,Open,0.35,2,synthetic-expansion
+Mussoorie Diversion,Vikas Nagar,20.01,Open,0.75,4,synthetic-expansion
+Prem Nagar,Ballupur,17.64,Open,0.87,2,synthetic-expansion
+Suddhowala,Dalanwala,9.8,Damaged,0.68,20,synthetic-expansion
+Vikas Nagar,ISBT,14.08,Open,0.52,4,synthetic-expansion
+Sahastradhara,Rajpur Road,18.1,Damaged,0.13,2,synthetic-expansion
+Dalanwala,Sahastradhara,16.64,Open,1.0,20,synthetic-expansion
+Clock Tower,Ballupur,14.05,Open,0.27,8,synthetic-expansion
+Dalanwala,Sahastradhara,15.95,Damaged,0.01,8,synthetic-expansion
+Mussoorie Diversion,Doiwala,6.94,Open,0.46,12,synthetic-expansion
+Prem Nagar,Rajpur Road,1.66,Open,0.64,20,synthetic-expansion
+ISBT,Rishikesh,2.16,Damaged,0.28,20,synthetic-expansion
+Mussoorie Diversion,Bidholi,11.02,Open,0.79,8,synthetic-expansion
+Rishikesh,Kandoli,6.08,Open,0.87,2,synthetic-expansion
+Rajpur Road,Bidholi,15.99,Open,0.51,12,synthetic-expansion
+Mussoorie Diversion,Prem Nagar,13.64,Open,0.95,8,synthetic-expansion
+Dalanwala,Prem Nagar,16.54,Damaged,0.35,2,synthetic-expansion
+Rajpur Road,Ballupur,3.33,Open,0.11,2,synthetic-expansion
+Rajpur Road,Suddhowala,8.36,Open,0.82,12,synthetic-expansion
+Kandoli,Mussoorie Diversion,10.69,Open,0.02,20,synthetic-expansion
+Raipur,Ballupur,23.42,Damaged,0.37,8,synthetic-expansion
+Prem Nagar,Kandoli,9.34,Open,0.15,20,synthetic-expansion
+Prem Nagar,Bidholi,14.93,Damaged,0.51,20,synthetic-expansion
+Raipur,Suddhowala,9.59,Open,0.66,4,synthetic-expansion
+Sahastradhara,Rishikesh,23.95,Open,0.08,4,synthetic-expansion
+Doiwala,Dalanwala,17.81,Damaged,0.53,2,synthetic-expansion
+Rishikesh,Mussoorie Diversion,12.97,Open,0.27,20,synthetic-expansion
+Clock Tower,Vikas Nagar,6.46,Open,0.77,8,synthetic-expansion
+Rajpur Road,Rishikesh,8.1,Blocked,0.69,12,synthetic-expansion
+Doiwala,Ballupur,2.65,Open,0.08,8,synthetic-expansion
+Rishikesh,Clock Tower,6.14,Damaged,0.23,4,synthetic-expansion
+Rajpur Road,Sahastradhara,21.89,Open,0.67,20,synthetic-expansion
+Dalanwala,Sahastradhara,7.46,Open,0.08,12,synthetic-expansion
+Clement Town,Clock Tower,12.27,Damaged,0.2,4,synthetic-expansion
+Vikas Nagar,Prem Nagar,4.67,Open,0.77,12,synthetic-expansion
+Suddhowala,Kandoli,20.97,Damaged,0.02,4,synthetic-expansion
+Kandoli,Rishikesh,12.75,Open,0.39,12,synthetic-expansion
+Raipur,Kandoli,10.13,Open,0.71,2,synthetic-expansion
+Mussoorie Diversion,Vikas Nagar,19.93,Open,0.61,2,synthetic-expansion
+Bidholi,Rishikesh,17.94,Open,0.45,12,synthetic-expansion
+Vikas Nagar,Raipur,20.17,Open,0.48,4,synthetic-expansion
+Ballupur,Raipur,18.57,Damaged,0.94,2,synthetic-expansion
+Clement Town,Vikas Nagar,0.98,Open,0.67,12,synthetic-expansion
+Sahastradhara,Ballupur,10.98,Open,0.59,2,synthetic-expansion
+Rajpur Road,Clement Town,12.24,Open,0.52,20,synthetic-expansion
+Doiwala,Clement Town,8.29,Open,0.18,4,synthetic-expansion
+Bidholi,Doiwala,22.73,Damaged,0.73,12,synthetic-expansion
+Dalanwala,Clock Tower,21.21,Open,0.35,4,synthetic-expansion
+Suddhowala,Clement Town,7.15,Open,0.89,8,synthetic-expansion
+Dalanwala,Clock Tower,18.28,Damaged,0.67,4,synthetic-expansion
+Suddhowala,Rishikesh,13.61,Open,0.17,20,synthetic-expansion
+Bidholi,Vikas Nagar,13.32,Damaged,0.01,2,synthetic-expansion
+Raipur,Suddhowala,7.34,Blocked,0.43,12,synthetic-expansion
+Clement Town,Doiwala,11.33,Damaged,0.72,2,synthetic-expansion
+Vikas Nagar,Rishikesh,10.83,Open,0.86,8,synthetic-expansion
+Suddhowala,Ballupur,19.44,Damaged,0.22,2,synthetic-expansion
+Mussoorie Diversion,Kandoli,12.56,Open,0.63,20,synthetic-expansion
+Kandoli,Raipur,16.76,Damaged,0.04,2,synthetic-expansion
+Mussoorie Diversion,Suddhowala,20.32,Open,0.88,2,synthetic-expansion
+Prem Nagar,Suddhowala,3.98,Open,0.94,4,synthetic-expansion
+Dalanwala,Rajpur Road,4.31,Damaged,0.73,8,synthetic-expansion
+Clement Town,Suddhowala,15.53,Open,0.52,4,synthetic-expansion
+Prem Nagar,ISBT,2.36,Open,0.21,4,synthetic-expansion
+Bidholi,ISBT,16.76,Open,0.63,4,synthetic-expansion
+Raipur,Rajpur Road,13.11,Blocked,0.88,4,synthetic-expansion
+Clock Tower,Mussoorie Diversion,12.05,Damaged,0.39,8,synthetic-expansion
+Rishikesh,Clement Town,3.04,Open,0.88,8,synthetic-expansion
+Doiwala,Rajpur Road,8.35,Open,0.12,12,synthetic-expansion
+Mussoorie Diversion,Rishikesh,3.43,Open,0.7,12,synthetic-expansion
+Rishikesh,Clock Tower,10.36,Open,0.29,20,synthetic-expansion
+ISBT,Vikas Nagar,20.54,Open,0.56,8,synthetic-expansion
+Dalanwala,Mussoorie Diversion,8.17,Open,0.44,12,synthetic-expansion
+Dalanwala,Vikas Nagar,2.07,Open,0.22,2,synthetic-expansion
+Clock Tower,Rajpur Road,10.31,Open,0.17,4,synthetic-expansion
+Suddhowala,Clock Tower,14.97,Open,0.54,2,synthetic-expansion
+Sahastradhara,Bidholi,18.91,Open,0.35,20,synthetic-expansion
+Kandoli,Mussoorie Diversion,1.94,Open,0.54,4,synthetic-expansion
+Sahastradhara,Doiwala,17.45,Open,0.16,8,synthetic-expansion
+Mussoorie Diversion,ISBT,5.8,Damaged,0.94,2,synthetic-expansion
+Prem Nagar,Sahastradhara,22.62,Open,0.4,12,synthetic-expansion
+Bidholi,Kandoli,7.37,Open,0.63,4,synthetic-expansion
+Bidholi,Clement Town,18.2,Damaged,0.38,12,synthetic-expansion
+Clement Town,Doiwala,17.98,Open,0.08,2,synthetic-expansion
+Doiwala,Prem Nagar,1.14,Damaged,0.6,4,synthetic-expansion
+Suddhowala,Raipur,14.45,Open,0.83,8,synthetic-expansion
+Mussoorie Diversion,ISBT,12.69,Open,0.27,4,synthetic-expansion
+Suddhowala,Clement Town,23.29,Open,0.38,12,synthetic-expansion
+Kandoli,Suddhowala,23.23,Open,0.48,20,synthetic-expansion
+Rajpur Road,ISBT,1.2,Open,0.39,8,synthetic-expansion
+Suddhowala,Rajpur Road,6.0,Blocked,0.4,4,synthetic-expansion
+Vikas Nagar,Ballupur,11.86,Open,0.31,4,synthetic-expansion
+Kandoli,Bidholi,13.81,Open,0.94,20,synthetic-expansion
+Rajpur Road,Bidholi,4.08,Open,0.47,20,synthetic-expansion
+Rajpur Road,Prem Nagar,18.6,Open,0.31,8,synthetic-expansion
+Clement Town,Prem Nagar,8.26,Open,0.41,2,synthetic-expansion
+Dalanwala,Raipur,5.65,Open,0.49,12,synthetic-expansion
+Mussoorie Diversion,Rishikesh,6.27,Open,0.48,20,synthetic-expansion
+Kandoli,Vikas Nagar,3.24,Open,0.38,2,synthetic-expansion
+Ballupur,Dalanwala,18.16,Open,0.44,2,synthetic-expansion
+Bidholi,Vikas Nagar,10.64,Open,0.8,12,synthetic-expansion
+Clement Town,Raipur,21.08,Open,0.01,2,synthetic-expansion
+Doiwala,Clement Town,17.5,Damaged,0.27,8,synthetic-expansion
+Raipur,Clock Tower,15.89,Open,0.52,4,synthetic-expansion
+Raipur,Dalanwala,14.82,Open,0.21,8,synthetic-expansion
+Clement Town,Kandoli,12.97,Damaged,0.01,12,synthetic-expansion
+Ballupur,Kandoli,11.72,Blocked,0.01,4,synthetic-expansion
+ISBT,Raipur,2.98,Open,0.09,20,synthetic-expansion
+Vikas Nagar,Clock Tower,4.43,Open,0.56,4,synthetic-expansion
+Raipur,Mussoorie Diversion,1.13,Open,0.28,12,synthetic-expansion
+Clock Tower,Ballupur,15.29,Open,0.25,20,synthetic-expansion
+ISBT,Bidholi,14.55,Open,0.22,4,synthetic-expansion
+Dalanwala,Clock Tower,3.17,Damaged,0.59,12,synthetic-expansion
+Mussoorie Diversion,Clock Tower,18.71,Open,0.28,20,synthetic-expansion
+Rishikesh,Suddhowala,4.7,Damaged,0.99,2,synthetic-expansion
+Clement Town,Kandoli,4.62,Damaged,0.32,2,synthetic-expansion
+Clement Town,Dalanwala,19.53,Open,0.47,8,synthetic-expansion
+Suddhowala,Rishikesh,13.8,Open,0.39,12,synthetic-expansion
+Raipur,Clement Town,20.26,Open,0.08,20,synthetic-expansion
+ISBT,Kandoli,22.74,Damaged,0.71,12,synthetic-expansion
+Vikas Nagar,Rajpur Road,16.93,Open,0.12,12,synthetic-expansion
+Raipur,Kandoli,1.39,Open,0.47,8,synthetic-expansion
+Doiwala,Suddhowala,15.11,Damaged,0.92,4,synthetic-expansion
+Sahastradhara,Ballupur,4.95,Damaged,0.01,12,synthetic-expansion
+Raipur,Dalanwala,5.32,Open,0.33,8,synthetic-expansion
+Dalanwala,Rishikesh,22.18,Open,0.03,8,synthetic-expansion
+Rishikesh,ISBT,1.82,Open,0.25,2,synthetic-expansion
+Prem Nagar,Doiwala,17.46,Open,0.61,12,synthetic-expansion
+Rishikesh,Kandoli,11.78,Damaged,0.75,2,synthetic-expansion
+Bidholi,Ballupur,1.47,Damaged,0.15,4,synthetic-expansion
+Clement Town,Bidholi,10.53,Damaged,0.06,2,synthetic-expansion
+Mussoorie Diversion,Bidholi,20.7,Open,0.85,20,synthetic-expansion
+Prem Nagar,Ballupur,20.22,Damaged,0.32,4,synthetic-expansion
+Raipur,Dalanwala,1.13,Open,0.42,2,synthetic-expansion
+Kandoli,Suddhowala,19.94,Open,0.73,2,synthetic-expansion
+Ballupur,Rajpur Road,1.83,Open,0.69,12,synthetic-expansion
+Ballupur,Mussoorie Diversion,18.13,Damaged,0.0,8,synthetic-expansion
+Raipur,Bidholi,8.72,Open,0.7,20,synthetic-expansion
+Vikas Nagar,Bidholi,3.5,Open,0.73,4,synthetic-expansion
+Mussoorie Diversion,Clock Tower,15.34,Open,0.17,2,synthetic-expansion
+ISBT,Mussoorie Diversion,9.49,Open,0.72,4,synthetic-expansion
+Clock Tower,Doiwala,16.6,Blocked,0.86,4,synthetic-expansion
+Clock Tower,Prem Nagar,9.6,Open,0.28,20,synthetic-expansion
+Mussoorie Diversion,ISBT,6.04,Open,0.88,4,synthetic-expansion
+Clock Tower,Clement Town,16.98,Open,0.49,20,synthetic-expansion
+Raipur,Ballupur,18.72,Open,0.83,4,synthetic-expansion
+Bidholi,Doiwala,14.38,Open,0.57,12,synthetic-expansion
+Raipur,Mussoorie Diversion,19.61,Damaged,0.21,20,synthetic-expansion
+Dalanwala,Bidholi,12.71,Open,0.22,8,synthetic-expansion
+Bidholi,Vikas Nagar,3.47,Open,0.19,4,synthetic-expansion
+Vikas Nagar,Clock Tower,8.29,Open,0.66,2,synthetic-expansion
+Mussoorie Diversion,Raipur,3.23,Open,0.9,4,synthetic-expansion
+Doiwala,Rajpur Road,8.57,Open,0.1,8,synthetic-expansion
+Clock Tower,Kandoli,11.63,Open,0.02,20,synthetic-expansion
+Vikas Nagar,Clock Tower,14.16,Open,0.4,4,synthetic-expansion
+Dalanwala,Raipur,9.46,Open,0.68,8,synthetic-expansion
+Bidholi,Vikas Nagar,21.16,Damaged,0.9,20,synthetic-expansion
+Suddhowala,ISBT,10.68,Open,0.58,20,synthetic-expansion
+Prem Nagar,Kandoli,12.68,Damaged,0.89,20,synthetic-expansion
+ISBT,Clock Tower,18.24,Open,0.33,2,synthetic-expansion
+Kandoli,Clement Town,19.19,Open,0.35,12,synthetic-expansion
+Ballupur,Rajpur Road,0.82,Open,0.88,8,synthetic-expansion
+Clock Tower,Bidholi,5.08,Damaged,0.44,4,synthetic-expansion
+Clement Town,Mussoorie Diversion,13.68,Damaged,0.0,4,synthetic-expansion
+Raipur,Bidholi,11.72,Open,0.7,12,synthetic-expansion
+Sahastradhara,Doiwala,11.55,Open,0.92,12,synthetic-expansion
+Clement Town,Ballupur,18.5,Open,0.77,8,synthetic-expansion
+Doiwala,Clock Tower,9.94,Open,0.49,20,synthetic-expansion
+Prem Nagar,Suddhowala,21.35,Open,0.24,8,synthetic-expansion
+Mussoorie Diversion,Dalanwala,19.9,Open,0.75,2,synthetic-expansion
+Rajpur Road,Kandoli,12.4,Open,0.3,2,synthetic-expansion
+Mussoorie Diversion,ISBT,15.97,Open,0.28,12,synthetic-expansion
+Rishikesh,Prem Nagar,6.86,Blocked,0.18,12,synthetic-expansion
+Suddhowala,Rajpur Road,19.5,Open,0.73,12,synthetic-expansion
+Prem Nagar,Kandoli,8.2,Open,0.38,12,synthetic-expansion
+Prem Nagar,Rajpur Road,15.97,Open,0.42,2,synthetic-expansion
+Clock Tower,ISBT,6.8,Open,0.6,12,synthetic-expansion
+Raipur,Sahastradhara,11.79,Open,0.54,8,synthetic-expansion
+Suddhowala,Sahastradhara,4.95,Open,0.76,2,synthetic-expansion
+Clement Town,Prem Nagar,8.62,Damaged,0.59,4,synthetic-expansion
+Vikas Nagar,ISBT,1.93,Open,0.12,12,synthetic-expansion
+Vikas Nagar,Ballupur,1.96,Open,0.37,12,synthetic-expansion
+Mussoorie Diversion,Rishikesh,7.67,Damaged,0.54,4,synthetic-expansion
+Clock Tower,Ballupur,10.48,Open,0.3,2,synthetic-expansion
+Suddhowala,Ballupur,17.78,Open,0.4,4,synthetic-expansion
+Kandoli,Dalanwala,2.99,Damaged,0.63,12,synthetic-expansion
+Dalanwala,Ballupur,23.35,Open,0.24,20,synthetic-expansion
+Vikas Nagar,Prem Nagar,2.58,Open,0.15,2,synthetic-expansion
+Sahastradhara,Dalanwala,23.54,Open,0.93,8,synthetic-expansion
+Doiwala,ISBT,1.32,Blocked,0.26,2,synthetic-expansion
+Doiwala,Bidholi,19.21,Open,0.99,20,synthetic-expansion
+Rajpur Road,Raipur,19.34,Open,0.47,12,synthetic-expansion
+Dalanwala,Raipur,16.78,Open,0.5,2,synthetic-expansion
+Sahastradhara,Vikas Nagar,5.01,Open,0.01,4,synthetic-expansion
+Prem Nagar,Sahastradhara,10.41,Open,0.27,20,synthetic-expansion
+Mussoorie Diversion,Bidholi,5.93,Open,0.32,2,synthetic-expansion
+Clock Tower,Raipur,17.32,Damaged,0.59,20,synthetic-expansion
+Mussoorie Diversion,Dalanwala,9.83,Damaged,0.01,8,synthetic-expansion
+Mussoorie Diversion,Ballupur,19.88,Open,0.85,12,synthetic-expansion
+ISBT,Dalanwala,16.99,Open,0.26,2,synthetic-expansion
+Kandoli,Mussoorie Diversion,12.09,Blocked,0.08,20,synthetic-expansion
+Raipur,Clement Town,7.57,Open,0.67,2,synthetic-expansion
+Clement Town,Clock Tower,14.37,Open,0.56,12,synthetic-expansion
+Prem Nagar,Sahastradhara,23.38,Open,0.49,4,synthetic-expansion
+Sahastradhara,Vikas Nagar,13.27,Open,0.95,2,synthetic-expansion
+Suddhowala,ISBT,5.86,Blocked,0.57,4,synthetic-expansion
+Ballupur,Sahastradhara,18.84,Damaged,0.4,12,synthetic-expansion
+Raipur,Sahastradhara,5.85,Damaged,0.28,8,synthetic-expansion
+Suddhowala,Mussoorie Diversion,21.33,Blocked,0.76,8,synthetic-expansion
+Sahastradhara,Suddhowala,20.73,Open,0.46,12,synthetic-expansion
+Ballupur,Vikas Nagar,21.06,Open,0.0,8,synthetic-expansion
+Vikas Nagar,Mussoorie Diversion,4.8,Damaged,0.38,12,synthetic-expansion
+Doiwala,ISBT,5.18,Open,0.22,20,synthetic-expansion
+Kandoli,Clock Tower,14.04,Open,0.02,20,synthetic-expansion
+Rajpur Road,Kandoli,14.01,Open,0.09,8,synthetic-expansion
+Prem Nagar,Raipur,14.75,Damaged,0.39,20,synthetic-expansion
+ISBT,Doiwala,21.99,Open,0.72,4,synthetic-expansion
+Ballupur,Rajpur Road,22.54,Damaged,0.32,8,synthetic-expansion
+Kandoli,Vikas Nagar,1.52,Open,0.46,20,synthetic-expansion
+Vikas Nagar,Suddhowala,19.28,Blocked,0.5,2,synthetic-expansion
+Mussoorie Diversion,Doiwala,22.15,Open,0.46,2,synthetic-expansion
+Prem Nagar,Raipur,1.55,Open,0.87,12,synthetic-expansion
+Sahastradhara,Bidholi,18.97,Blocked,0.88,20,synthetic-expansion
+Suddhowala,Raipur,18.82,Open,0.53,2,synthetic-expansion
+Vikas Nagar,Rajpur Road,20.0,Open,0.81,2,synthetic-expansion
+Raipur,ISBT,17.43,Open,0.65,12,synthetic-expansion
+Suddhowala,Bidholi,4.19,Open,0.83,2,synthetic-expansion
+Ballupur,Rishikesh,10.38,Open,0.91,12,synthetic-expansion
+ISBT,Clement Town,3.05,Open,0.07,12,synthetic-expansion
+Rajpur Road,Sahastradhara,6.83,Open,0.44,12,synthetic-expansion
+Dalanwala,Clock Tower,7.19,Open,0.14,20,synthetic-expansion
+Clock Tower,Prem Nagar,5.93,Open,0.36,8,synthetic-expansion
+Clock Tower,Raipur,4.47,Open,0.48,12,synthetic-expansion
+Clock Tower,Kandoli,18.05,Open,0.15,8,synthetic-expansion
+Sahastradhara,Clement Town,15.57,Open,0.21,8,synthetic-expansion
+Clement Town,Clock Tower,1.08,Open,0.51,20,synthetic-expansion
+Sahastradhara,Rajpur Road,15.15,Open,0.34,4,synthetic-expansion
+Mussoorie Diversion,Dalanwala,9.49,Damaged,0.49,4,synthetic-expansion
+Rishikesh,Kandoli,12.03,Open,0.67,2,synthetic-expansion
+Mussoorie Diversion,Suddhowala,7.98,Open,0.28,2,synthetic-expansion
+ISBT,Ballupur,12.37,Open,0.64,2,synthetic-expansion
+Rajpur Road,Raipur,5.5,Open,0.4,2,synthetic-expansion
+Mussoorie Diversion,Dalanwala,2.36,Open,0.53,20,synthetic-expansion
+Kandoli,Sahastradhara,2.1,Open,0.25,8,synthetic-expansion
+Ballupur,Raipur,22.52,Damaged,0.23,12,synthetic-expansion
+Ballupur,Prem Nagar,23.52,Open,0.28,4,synthetic-expansion
+Kandoli,Vikas Nagar,21.75,Open,0.06,4,synthetic-expansion
+Rajpur Road,Clock Tower,18.47,Open,0.1,2,synthetic-expansion
+Mussoorie Diversion,Sahastradhara,15.51,Open,0.12,2,synthetic-expansion
+Rishikesh,Suddhowala,3.12,Open,0.6,8,synthetic-expansion
+Prem Nagar,Clock Tower,10.77,Damaged,0.72,12,synthetic-expansion
+ISBT,Clock Tower,19.49,Open,0.46,2,synthetic-expansion
+Dalanwala,Sahastradhara,10.25,Open,0.63,8,synthetic-expansion
+Rishikesh,Dalanwala,7.38,Open,0.26,20,synthetic-expansion
+Rajpur Road,Ballupur,7.19,Open,0.31,12,synthetic-expansion
+Suddhowala,Sahastradhara,22.74,Open,0.32,20,synthetic-expansion
+Rishikesh,Rajpur Road,4.58,Open,0.43,8,synthetic-expansion
+Suddhowala,Vikas Nagar,20.8,Open,0.69,4,synthetic-expansion
+ISBT,Sahastradhara,3.32,Open,0.31,8,synthetic-expansion
+Mussoorie Diversion,Sahastradhara,13.11,Open,0.3,20,synthetic-expansion
+ISBT,Clock Tower,16.39,Open,0.19,12,synthetic-expansion
+Ballupur,Doiwala,4.46,Open,0.33,20,synthetic-expansion
+Rishikesh,Mussoorie Diversion,14.61,Open,0.73,4,synthetic-expansion
+Dalanwala,Rajpur Road,22.48,Damaged,0.37,8,synthetic-expansion
+Mussoorie Diversion,Raipur,9.01,Damaged,0.45,12,synthetic-expansion
+Sahastradhara,Rishikesh,10.48,Damaged,0.4,12,synthetic-expansion
+Raipur,Mussoorie Diversion,19.48,Blocked,0.77,2,synthetic-expansion
+ISBT,Suddhowala,16.16,Open,0.83,2,synthetic-expansion
+Mussoorie Diversion,ISBT,19.15,Open,0.56,4,synthetic-expansion
+ISBT,Clock Tower,12.47,Damaged,0.11,4,synthetic-expansion
+Ballupur,Rishikesh,17.57,Blocked,0.59,2,synthetic-expansion
+Sahastradhara,Raipur,23.07,Open,0.25,20,synthetic-expansion
+Sahastradhara,Prem Nagar,3.15,Open,0.28,8,synthetic-expansion
+Vikas Nagar,Rishikesh,7.39,Open,0.88,2,synthetic-expansion
+Mussoorie Diversion,Sahastradhara,17.79,Damaged,0.87,20,synthetic-expansion
+Clock Tower,Rishikesh,5.44,Open,0.25,20,synthetic-expansion
+Dalanwala,Rishikesh,13.12,Open,0.02,2,synthetic-expansion
+Mussoorie Diversion,Doiwala,9.18,Damaged,0.75,4,synthetic-expansion
+Ballupur,Rishikesh,11.67,Open,0.33,8,synthetic-expansion
+Dalanwala,Clock Tower,18.15,Open,0.12,12,synthetic-expansion
+Doiwala,ISBT,19.5,Damaged,0.83,2,synthetic-expansion
+Raipur,Prem Nagar,13.92,Blocked,0.96,8,synthetic-expansion
+Rishikesh,Clement Town,14.14,Open,0.73,20,synthetic-expansion
+Kandoli,Dalanwala,18.91,Open,0.8,2,synthetic-expansion
+Vikas Nagar,Clock Tower,15.88,Open,0.07,12,synthetic-expansion
+Dalanwala,Rajpur Road,11.27,Damaged,0.74,8,synthetic-expansion
+Kandoli,Rishikesh,15.83,Open,0.53,12,synthetic-expansion
+Prem Nagar,ISBT,14.13,Open,0.83,2,synthetic-expansion
+Prem Nagar,Suddhowala,8.28,Open,0.86,20,synthetic-expansion
+Mussoorie Diversion,Dalanwala,11.42,Open,0.77,20,synthetic-expansion
+Raipur,Vikas Nagar,21.22,Damaged,0.15,4,synthetic-expansion
+ISBT,Clement Town,5.01,Open,0.6,2,synthetic-expansion
+Clement Town,Dalanwala,8.89,Open,0.87,4,synthetic-expansion
+ISBT,Suddhowala,7.83,Open,0.27,4,synthetic-expansion
+Raipur,Prem Nagar,3.99,Damaged,0.44,12,synthetic-expansion
+Prem Nagar,Rajpur Road,20.93,Damaged,0.21,2,synthetic-expansion
+Vikas Nagar,Rajpur Road,10.06,Open,0.38,2,synthetic-expansion
+Kandoli,Rishikesh,12.56,Open,0.52,4,synthetic-expansion
+ISBT,Bidholi,22.62,Damaged,0.36,8,synthetic-expansion
+Doiwala,Suddhowala,5.68,Open,0.51,12,synthetic-expansion
+Dalanwala,Rishikesh,3.4,Open,0.01,12,synthetic-expansion
+Sahastradhara,Doiwala,3.12,Open,0.31,2,synthetic-expansion
+Doiwala,Rishikesh,15.93,Open,0.7,12,synthetic-expansion
+Rishikesh,Prem Nagar,22.87,Open,0.65,8,synthetic-expansion
+Bidholi,Kandoli,20.46,Open,0.01,20,synthetic-expansion
+Clement Town,Kandoli,16.93,Damaged,0.06,4,synthetic-expansion
+Clock Tower,Ballupur,15.13,Damaged,0.42,4,synthetic-expansion
+Clement Town,Raipur,19.58,Open,0.37,2,synthetic-expansion
+Ballupur,Prem Nagar,12.34,Open,0.63,8,synthetic-expansion
+Mussoorie Diversion,Prem Nagar,18.97,Open,0.89,2,synthetic-expansion
+Clement Town,Vikas Nagar,10.26,Open,0.76,20,synthetic-expansion
+Ballupur,Kandoli,3.12,Open,0.22,12,synthetic-expansion
+Kandoli,Bidholi,23.27,Open,0.42,20,synthetic-expansion
+Vikas Nagar,Kandoli,20.68,Damaged,0.0,12,synthetic-expansion
+Rishikesh,Vikas Nagar,21.75,Open,0.66,8,synthetic-expansion
+Suddhowala,Rajpur Road,12.23,Damaged,0.57,4,synthetic-expansion
+Rajpur Road,Dalanwala,3.81,Blocked,0.23,2,synthetic-expansion
+Suddhowala,Raipur,10.17,Damaged,0.11,4,synthetic-expansion
+Dalanwala,Kandoli,17.74,Open,0.71,12,synthetic-expansion
+Dalanwala,Sahastradhara,21.67,Open,0.37,4,synthetic-expansion
+Bidholi,Raipur,21.82,Open,0.05,4,synthetic-expansion
+Ballupur,Prem Nagar,4.12,Open,0.79,4,synthetic-expansion
+Sahastradhara,Ballupur,1.07,Open,0.86,4,synthetic-expansion
+Sahastradhara,Rajpur Road,23.83,Open,0.26,12,synthetic-expansion
+Suddhowala,Raipur,7.28,Damaged,0.92,8,synthetic-expansion
+Ballupur,Clement Town,8.71,Damaged,0.77,12,synthetic-expansion
+Suddhowala,Mussoorie Diversion,20.66,Damaged,0.26,8,synthetic-expansion
+Doiwala,Mussoorie Diversion,1.39,Open,0.09,12,synthetic-expansion
+Suddhowala,Bidholi,13.57,Open,0.87,8,synthetic-expansion
+Vikas Nagar,ISBT,13.64,Damaged,0.97,20,synthetic-expansion
+Ballupur,ISBT,19.82,Damaged,0.51,4,synthetic-expansion
+Rajpur Road,Sahastradhara,1.19,Damaged,0.35,20,synthetic-expansion
+Clement Town,Clock Tower,20.75,Open,0.8,8,synthetic-expansion
+Rajpur Road,Raipur,22.77,Open,0.37,2,synthetic-expansion
+Ballupur,Mussoorie Diversion,15.52,Open,0.84,4,synthetic-expansion
+Doiwala,Rishikesh,5.49,Open,0.97,12,synthetic-expansion
+Clock Tower,ISBT,21.7,Blocked,0.89,12,synthetic-expansion
+Mussoorie Diversion,Kandoli,17.54,Open,0.07,20,synthetic-expansion
+Clock Tower,Suddhowala,22.21,Open,0.96,2,synthetic-expansion
+Doiwala,Kandoli,4.14,Damaged,0.76,4,synthetic-expansion
+Sahastradhara,Rishikesh,4.5,Open,0.59,4,synthetic-expansion
+Raipur,Bidholi,6.05,Blocked,0.14,12,synthetic-expansion
+Suddhowala,Raipur,17.96,Blocked,0.15,12,synthetic-expansion
+Clement Town,Mussoorie Diversion,7.19,Open,0.64,20,synthetic-expansion
+Clock Tower,Dalanwala,3.18,Open,0.47,12,synthetic-expansion
+Clock Tower,Doiwala,3.7,Damaged,0.45,2,synthetic-expansion
+Mussoorie Diversion,Vikas Nagar,7.11,Blocked,0.38,8,synthetic-expansion
+Suddhowala,Mussoorie Diversion,11.62,Open,0.88,12,synthetic-expansion
+Clock Tower,Suddhowala,12.93,Open,0.73,20,synthetic-expansion
+Raipur,Suddhowala,20.97,Open,0.84,12,synthetic-expansion
+Doiwala,Prem Nagar,15.6,Damaged,0.28,8,synthetic-expansion
+Dalanwala,Mussoorie Diversion,12.58,Open,0.84,8,synthetic-expansion
+Kandoli,Prem Nagar,3.15,Damaged,0.24,12,synthetic-expansion
+Rajpur Road,Clock Tower,10.86,Open,1.0,12,synthetic-expansion
+Sahastradhara,Clock Tower,12.84,Damaged,0.38,20,synthetic-expansion
+Suddhowala,Clock Tower,20.25,Open,0.1,2,synthetic-expansion
+Suddhowala,Sahastradhara,6.34,Open,0.71,20,synthetic-expansion
+Doiwala,Rishikesh,9.93,Damaged,0.35,12,synthetic-expansion
+Vikas Nagar,Clock Tower,20.83,Open,0.4,12,synthetic-expansion
+Prem Nagar,Suddhowala,13.95,Open,0.95,2,synthetic-expansion
+Clock Tower,Vikas Nagar,10.36,Open,0.46,8,synthetic-expansion
+Raipur,Doiwala,16.65,Open,0.97,8,synthetic-expansion
+Vikas Nagar,Sahastradhara,1.91,Open,0.99,8,synthetic-expansion
+Ballupur,Suddhowala,13.76,Damaged,0.65,12,synthetic-expansion
+Raipur,Sahastradhara,19.72,Damaged,0.86,8,synthetic-expansion
+Raipur,Clock Tower,13.29,Damaged,0.97,8,synthetic-expansion
+Clock Tower,Bidholi,22.01,Open,0.41,20,synthetic-expansion
+Rishikesh,Mussoorie Diversion,5.12,Open,0.26,12,synthetic-expansion
+Raipur,Ballupur,19.5,Damaged,0.75,4,synthetic-expansion
+Mussoorie Diversion,Prem Nagar,3.39,Open,0.91,20,synthetic-expansion
+Clock Tower,Sahastradhara,13.79,Open,0.62,2,synthetic-expansion
+ISBT,Bidholi,2.9,Open,0.88,12,synthetic-expansion
+Dalanwala,Kandoli,17.41,Open,0.4,12,synthetic-expansion
+Suddhowala,Doiwala,22.98,Damaged,0.89,8,synthetic-expansion
+Kandoli,Ballupur,23.99,Open,0.04,20,synthetic-expansion
+Clement Town,Mussoorie Diversion,23.83,Open,0.22,4,synthetic-expansion
+Rajpur Road,Vikas Nagar,6.04,Open,0.22,2,synthetic-expansion
+Clock Tower,Suddhowala,23.18,Damaged,0.48,12,synthetic-expansion
+Doiwala,Dalanwala,13.59,Open,0.41,20,synthetic-expansion
+Sahastradhara,Mussoorie Diversion,14.15,Damaged,0.39,8,synthetic-expansion
+Raipur,Sahastradhara,19.4,Open,0.36,4,synthetic-expansion
+Mussoorie Diversion,Dalanwala,9.08,Blocked,0.13,4,synthetic-expansion
+Clement Town,Bidholi,23.56,Damaged,0.51,12,synthetic-expansion
+Mussoorie Diversion,Bidholi,19.53,Open,0.72,20,synthetic-expansion
+Rajpur Road,Rishikesh,7.04,Damaged,0.46,12,synthetic-expansion
+Rishikesh,Clock Tower,10.92,Blocked,0.17,20,synthetic-expansion
+Vikas Nagar,Dalanwala,15.89,Damaged,0.48,4,synthetic-expansion
+Kandoli,Mussoorie Diversion,9.02,Blocked,0.28,8,synthetic-expansion
+Prem Nagar,Raipur,14.67,Open,0.76,4,synthetic-expansion
+Sahastradhara,Suddhowala,16.15,Open,0.7,8,synthetic-expansion
+Mussoorie Diversion,Suddhowala,14.02,Damaged,0.95,4,synthetic-expansion
+Mussoorie Diversion,Doiwala,0.96,Open,0.71,8,synthetic-expansion
+Suddhowala,Sahastradhara,23.47,Open,0.53,4,synthetic-expansion
+ISBT,Suddhowala,23.53,Damaged,0.99,4,synthetic-expansion
+Prem Nagar,Mussoorie Diversion,22.35,Damaged,0.33,2,synthetic-expansion
+Sahastradhara,Clock Tower,17.06,Open,0.8,12,synthetic-expansion
+Rishikesh,Kandoli,20.46,Open,0.31,4,synthetic-expansion
+Doiwala,Vikas Nagar,6.65,Open,0.26,4,synthetic-expansion
+Rajpur Road,Ballupur,23.67,Open,0.34,2,synthetic-expansion
+Dalanwala,Prem Nagar,21.2,Open,0.56,8,synthetic-expansion
+Suddhowala,Kandoli,0.84,Blocked,0.01,8,synthetic-expansion
+Sahastradhara,Clement Town,1.44,Damaged,0.56,2,synthetic-expansion
+Ballupur,Suddhowala,15.57,Open,0.54,8,synthetic-expansion
+Suddhowala,Doiwala,16.65,Open,0.37,4,synthetic-expansion
+Vikas Nagar,Raipur,20.43,Damaged,0.51,12,synthetic-expansion
+Prem Nagar,Clock Tower,1.7,Open,0.96,2,synthetic-expansion
+Clock Tower,Vikas Nagar,7.56,Open,0.18,20,synthetic-expansion
+Ballupur,Vikas Nagar,3.11,Open,0.16,20,synthetic-expansion
+Mussoorie Diversion,Rajpur Road,22.34,Open,0.39,12,synthetic-expansion
+Suddhowala,Mussoorie Diversion,13.66,Open,0.37,4,synthetic-expansion
+Rishikesh,Suddhowala,19.22,Open,0.06,12,synthetic-expansion
+Suddhowala,Doiwala,12.86,Open,0.32,20,synthetic-expansion
+Sahastradhara,Rishikesh,13.48,Open,0.32,12,synthetic-expansion
+ISBT,Clement Town,22.71,Open,0.44,2,synthetic-expansion
+Rishikesh,Prem Nagar,12.2,Open,0.48,12,synthetic-expansion
+Clock Tower,Rajpur Road,23.82,Damaged,0.77,2,synthetic-expansion
+Bidholi,Suddhowala,22.77,Open,0.59,20,synthetic-expansion
+Ballupur,Mussoorie Diversion,8.08,Open,0.03,8,synthetic-expansion
+Sahastradhara,Suddhowala,8.96,Open,0.82,12,synthetic-expansion
+Ballupur,Dalanwala,9.4,Open,0.91,2,synthetic-expansion
+Vikas Nagar,Kandoli,21.5,Open,0.07,4,synthetic-expansion
+Rishikesh,Suddhowala,14.05,Open,0.05,12,synthetic-expansion
+ISBT,Vikas Nagar,16.79,Damaged,0.0,4,synthetic-expansion
+Mussoorie Diversion,Kandoli,23.7,Damaged,0.37,12,synthetic-expansion
+Bidholi,Kandoli,4.09,Open,0.67,12,synthetic-expansion
+Clock Tower,Suddhowala,22.61,Open,0.91,12,synthetic-expansion
+Prem Nagar,ISBT,19.91,Open,0.84,4,synthetic-expansion
+Rishikesh,Clement Town,14.72,Open,0.4,12,synthetic-expansion
+Clement Town,Mussoorie Diversion,16.8,Open,0.11,4,synthetic-expansion
+Rishikesh,Bidholi,5.05,Open,0.94,8,synthetic-expansion
+Sahastradhara,Clement Town,13.24,Open,0.57,2,synthetic-expansion
+Suddhowala,ISBT,19.89,Damaged,0.95,20,synthetic-expansion
+Rishikesh,Suddhowala,3.75,Blocked,0.47,2,synthetic-expansion
+Suddhowala,Rishikesh,1.68,Open,0.08,2,synthetic-expansion
+Rajpur Road,ISBT,15.08,Open,0.14,20,synthetic-expansion
+Bidholi,Mussoorie Diversion,22.46,Damaged,0.19,4,synthetic-expansion
+Mussoorie Diversion,Prem Nagar,14.0,Blocked,0.34,8,synthetic-expansion
+Ballupur,Rishikesh,11.52,Damaged,0.06,12,synthetic-expansion
+Clement Town,Rishikesh,12.53,Open,0.63,8,synthetic-expansion
+Vikas Nagar,Prem Nagar,21.02,Open,0.25,20,synthetic-expansion
+Clock Tower,Dalanwala,4.54,Open,0.32,2,synthetic-expansion
+Kandoli,ISBT,12.82,Open,0.72,8,synthetic-expansion
+Raipur,Prem Nagar,4.13,Open,0.23,12,synthetic-expansion
+Prem Nagar,Clock Tower,2.16,Open,0.57,4,synthetic-expansion
+Bidholi,Clock Tower,13.46,Open,0.82,12,synthetic-expansion
+Sahastradhara,Clement Town,16.71,Open,0.91,4,synthetic-expansion
+Rishikesh,Clock Tower,6.6,Blocked,0.64,12,synthetic-expansion
+Clement Town,Rajpur Road,13.25,Open,0.14,4,synthetic-expansion
+Sahastradhara,Clement Town,21.26,Open,0.02,8,synthetic-expansion
+Clement Town,Prem Nagar,11.47,Open,0.54,4,synthetic-expansion
+Sahastradhara,Kandoli,20.29,Open,0.94,12,synthetic-expansion
+Doiwala,Rajpur Road,17.82,Open,0.39,8,synthetic-expansion
+Mussoorie Diversion,Ballupur,16.24,Open,0.53,4,synthetic-expansion
+ISBT,Raipur,5.23,Open,0.87,20,synthetic-expansion
+Raipur,Vikas Nagar,11.55,Damaged,0.79,8,synthetic-expansion
+Clock Tower,Suddhowala,9.91,Open,0.54,12,synthetic-expansion
+Clock Tower,Vikas Nagar,20.12,Damaged,0.62,2,synthetic-expansion
+ISBT,Suddhowala,8.63,Damaged,0.66,20,synthetic-expansion
+Doiwala,Kandoli,22.68,Open,0.21,20,synthetic-expansion
+Ballupur,Clement Town,23.62,Open,0.77,12,synthetic-expansion
+ISBT,Kandoli,10.34,Open,0.87,4,synthetic-expansion
+Rishikesh,Ballupur,14.96,Damaged,0.53,2,synthetic-expansion
+Suddhowala,Sahastradhara,2.32,Open,0.92,2,synthetic-expansion
+Mussoorie Diversion,Doiwala,2.89,Damaged,0.36,4,synthetic-expansion
+ISBT,Clement Town,20.3,Open,0.91,20,synthetic-expansion
+Vikas Nagar,Rajpur Road,8.66,Open,0.3,20,synthetic-expansion
+Ballupur,Vikas Nagar,21.23,Open,0.12,20,synthetic-expansion
+Doiwala,Kandoli,13.83,Open,0.7,8,synthetic-expansion
+Rajpur Road,Bidholi,16.2,Open,0.44,2,synthetic-expansion
+Clement Town,Vikas Nagar,9.64,Open,0.17,2,synthetic-expansion
+Raipur,Vikas Nagar,11.03,Open,0.45,2,synthetic-expansion
+Rishikesh,Mussoorie Diversion,13.95,Damaged,0.99,8,synthetic-expansion
+Kandoli,Rishikesh,3.93,Open,0.39,4,synthetic-expansion
+Suddhowala,Vikas Nagar,19.15,Open,0.96,8,synthetic-expansion
+Clock Tower,Raipur,19.19,Damaged,0.35,12,synthetic-expansion
+Prem Nagar,Clock Tower,21.47,Open,0.17,8,synthetic-expansion
+ISBT,Dalanwala,7.3,Open,0.92,12,synthetic-expansion
+Mussoorie Diversion,Vikas Nagar,4.67,Open,0.7,8,synthetic-expansion
+Vikas Nagar,ISBT,8.63,Open,1.0,12,synthetic-expansion
+Kandoli,Ballupur,13.59,Open,0.98,20,synthetic-expansion
+Prem Nagar,Raipur,14.11,Open,0.2,12,synthetic-expansion
+Sahastradhara,ISBT,1.63,Open,0.7,8,synthetic-expansion
+Raipur,Sahastradhara,12.69,Blocked,0.42,8,synthetic-expansion
+Clement Town,Ballupur,17.48,Open,0.49,8,synthetic-expansion
+Kandoli,Vikas Nagar,11.24,Open,0.81,8,synthetic-expansion
+Suddhowala,Prem Nagar,19.61,Damaged,0.11,2,synthetic-expansion
+Ballupur,Rishikesh,2.31,Open,0.24,2,synthetic-expansion
+Kandoli,Prem Nagar,17.58,Damaged,0.34,20,synthetic-expansion
+Kandoli,Rishikesh,14.32,Blocked,0.97,8,synthetic-expansion
+Suddhowala,Clock Tower,3.63,Open,0.2,2,synthetic-expansion
+Ballupur,Bidholi,17.46,Open,0.43,4,synthetic-expansion
+ISBT,Prem Nagar,17.43,Open,0.63,4,synthetic-expansion
+Rishikesh,Doiwala,5.38,Blocked,0.61,4,synthetic-expansion
+Rishikesh,Clement Town,17.77,Open,0.86,12,synthetic-expansion
+Ballupur,Dalanwala,0.95,Open,0.2,4,synthetic-expansion
+ISBT,Raipur,3.68,Damaged,0.19,8,synthetic-expansion
+Rajpur Road,Kandoli,9.96,Damaged,0.3,12,synthetic-expansion
+Clock Tower,Suddhowala,10.7,Damaged,0.74,20,synthetic-expansion
+Prem Nagar,Mussoorie Diversion,21.46,Open,0.28,4,synthetic-expansion
+Kandoli,Prem Nagar,2.26,Open,0.73,20,synthetic-expansion
+Doiwala,Bidholi,16.44,Damaged,0.45,2,synthetic-expansion
+Mussoorie Diversion,Clock Tower,18.7,Damaged,0.7,20,synthetic-expansion
+Kandoli,Clock Tower,6.89,Damaged,0.45,12,synthetic-expansion
+Raipur,Rajpur Road,7.77,Open,0.55,4,synthetic-expansion
+Rajpur Road,Clock Tower,4.76,Open,0.41,12,synthetic-expansion
+Mussoorie Diversion,Vikas Nagar,19.27,Blocked,0.4,12,synthetic-expansion
+Vikas Nagar,Kandoli,4.1,Damaged,0.42,2,synthetic-expansion
+Clement Town,Sahastradhara,8.15,Blocked,0.63,12,synthetic-expansion
+Raipur,Prem Nagar,10.88,Damaged,0.91,4,synthetic-expansion
+Ballupur,Suddhowala,3.0,Open,0.15,8,synthetic-expansion
+ISBT,Prem Nagar,12.34,Open,0.83,20,synthetic-expansion
+Dalanwala,Suddhowala,5.21,Open,0.5,12,synthetic-expansion
+Ballupur,Rajpur Road,23.28,Open,0.96,2,synthetic-expansion
+Mussoorie Diversion,Raipur,11.86,Open,0.24,12,synthetic-expansion
+ISBT,Rishikesh,12.18,Blocked,0.63,8,synthetic-expansion
+Clock Tower,Mussoorie Diversion,15.15,Open,0.6,20,synthetic-expansion
+Clock Tower,Ballupur,17.61,Damaged,0.86,8,synthetic-expansion
+Rishikesh,Bidholi,1.21,Open,0.25,8,synthetic-expansion
+Rajpur Road,Vikas Nagar,21.03,Open,0.92,12,synthetic-expansion
+Dalanwala,Rishikesh,8.71,Damaged,0.7,4,synthetic-expansion
+Mussoorie Diversion,Sahastradhara,15.48,Blocked,0.23,20,synthetic-expansion
+Rajpur Road,Doiwala,19.82,Open,0.47,2,synthetic-expansion
+Mussoorie Diversion,Dalanwala,21.23,Open,0.15,8,synthetic-expansion
+Kandoli,Dalanwala,12.19,Open,0.89,8,synthetic-expansion
+Kandoli,Rajpur Road,9.84,Open,0.77,4,synthetic-expansion
+Raipur,Doiwala,18.84,Open,0.22,2,synthetic-expansion
+Mussoorie Diversion,Ballupur,19.94,Open,0.15,8,synthetic-expansion
+Mussoorie Diversion,Rajpur Road,23.66,Open,0.54,4,synthetic-expansion
+Suddhowala,Clement Town,17.82,Damaged,0.19,20,synthetic-expansion
+Clock Tower,Suddhowala,19.14,Open,0.82,2,synthetic-expansion
+Clock Tower,Clement Town,5.54,Open,0.03,12,synthetic-expansion
+Kandoli,Ballupur,11.59,Damaged,0.15,12,synthetic-expansion
+Ballupur,Clock Tower,11.1,Open,0.94,12,synthetic-expansion
+Dalanwala,Suddhowala,17.19,Open,0.16,4,synthetic-expansion
+Mussoorie Diversion,Prem Nagar,3.67,Damaged,0.55,8,synthetic-expansion
+Clement Town,Ballupur,20.1,Open,0.03,12,synthetic-expansion
+Mussoorie Diversion,ISBT,4.93,Open,0.76,8,synthetic-expansion
+Mussoorie Diversion,Clock Tower,18.35,Open,0.51,4,synthetic-expansion
+Rishikesh,Bidholi,22.31,Open,0.1,4,synthetic-expansion
+Rajpur Road,Bidholi,18.31,Blocked,0.34,12,synthetic-expansion
+Mussoorie Diversion,Sahastradhara,2.41,Open,0.06,12,synthetic-expansion
+Sahastradhara,Raipur,4.4,Damaged,0.81,12,synthetic-expansion
+Ballupur,Bidholi,18.5,Damaged,0.23,2,synthetic-expansion
+Prem Nagar,Rishikesh,15.72,Open,0.48,2,synthetic-expansion
+Rajpur Road,Sahastradhara,6.2,Open,0.87,20,synthetic-expansion
+Mussoorie Diversion,Ballupur,9.79,Open,0.4,20,synthetic-expansion
+Clock Tower,Rajpur Road,1.35,Open,0.41,2,synthetic-expansion
+Bidholi,Suddhowala,14.48,Open,0.58,2,synthetic-expansion
+Raipur,Rishikesh,2.67,Damaged,0.51,4,synthetic-expansion
+Sahastradhara,Suddhowala,4.33,Open,0.63,20,synthetic-expansion
+Clock Tower,Clement Town,13.71,Open,0.16,4,synthetic-expansion
+Dalanwala,Ballupur,5.34,Damaged,0.39,8,synthetic-expansion
+Vikas Nagar,Prem Nagar,11.14,Blocked,0.67,12,synthetic-expansion
+ISBT,Kandoli,3.41,Open,0.11,4,synthetic-expansion
+ISBT,Sahastradhara,14.03,Damaged,0.83,4,synthetic-expansion
+Clock Tower,Ballupur,11.56,Open,0.23,8,synthetic-expansion
+ISBT,Dalanwala,1.35,Open,0.83,8,synthetic-expansion
+ISBT,Rajpur Road,22.77,Open,0.33,12,synthetic-expansion
+Ballupur,Vikas Nagar,12.21,Open,0.29,4,synthetic-expansion
